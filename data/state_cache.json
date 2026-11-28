@@ -1,6 +1,92 @@
 {
   "active_events": {
     "geo": {
+      "geo:missile_strike:04aaf49312": {
+        "id": "geo:missile_strike:04aaf49312",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+        "severity": 55.0,
+        "score": 44.0,
+        "countries": [
+          "myanmar"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-28T20:15:54Z",
+        "last_seen": "2026-11-28T20:15:54Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:0c5abc2fdb": {
+        "id": "geo:conflict:0c5abc2fdb",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+        "severity": 30.0,
+        "score": 24.0,
+        "countries": [
+          "israel",
+          "palestine",
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-11-28T20:15:54Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
       "geo:conflict:f2c3399e67": {
         "id": "geo:conflict:f2c3399e67",
         "pillar": "geo",
@@ -28,7 +114,7 @@
           "BBC World"
         ],
         "first_seen": "2026-11-28T07:59:06Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -42,7 +128,7 @@
         "category_en": "Armed conflict",
         "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
         "severity": 30.0,
-        "score": 22.3,
+        "score": 20.5,
         "countries": [
           "ukraine",
           "russia"
@@ -71,7 +157,157 @@
           "BBC World"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:energy_infra:a59ee23b9a": {
+        "id": "geo:energy_infra:a59ee23b9a",
+        "pillar": "geo",
+        "category": "energy_infra",
+        "category_th": "การโจมตีโครงสร้างพื้นฐานพลังงาน",
+        "category_en": "Attack on energy infrastructure",
+        "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+        "severity": 75.0,
+        "score": 45.0,
+        "countries": [
+          "russia",
+          "ukraine"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-28T20:15:54Z",
+        "last_seen": "2026-11-28T20:15:54Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:04aaf49312": {
+        "id": "geo:conflict:04aaf49312",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Dozens reported killed in series of Myanmar air attacks",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "myanmar"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-28T20:15:54Z",
+        "last_seen": "2026-11-28T20:15:54Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:73ae71ea05": {
+        "id": "geo:conflict:73ae71ea05",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "nypost.com",
+          "truthout.org",
+          "wfmz.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-02T07:08:00Z",
+        "last_seen": "2026-11-28T20:15:54Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:0c5abc2fdb": {
+        "id": "geo:missile_strike:0c5abc2fdb",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - The Standard (HK)",
+        "severity": 55.0,
+        "score": 33.0,
+        "countries": [
+          "israel",
+          "palestine"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "bakersfieldnow.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFNSbGprWjRJc09ja2lxdVdXRnRqMllaVFNxRWNJU01vVXpmWXp4a2syTldrQ2x3Rm9kOWlJTm45RnpFVUQ2WVFsVVc3VGN4WlhpN1JqMk5VdUZWdFJEZHVWckRGcUk5UUpGNlBlazV0RGwyUGNaWC1xVmU2OU9pQ2g4c21na2g4LVBrbDM0bDF6ZXZZenlEZGNBX25jeUdLY1BFdjVkS2ZBbU9VNS1OQlgxdDJPWmg5ODhQOFh5eEhxMnNkT1BjWW9lYU11ZDFH?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFNSbGprWjRJc09ja2lxdVdXRnRqMllaVFNxRWNJU01vVXpmWXp4a2syTldrQ2x3Rm9kOWlJTm45RnpFVUQ2WVFsVVc3VGN4WlhpN1JqMk5VdUZWdFJEZHVWckRGcUk5UUpGNlBlazV0RGwyUGNaWC1xVmU2OU9pQ2g4c21na2g4LVBrbDM0bDF6ZXZZenlEZGNBX25jeUdLY1BFdjVkS2ZBbU9VNS1OQlgxdDJPWmg5ODhQOFh5eEhxMnNkT1BjWW9lYU11ZDFH?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-12T20:03:49Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -139,46 +375,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-11-23T07:50:36Z",
-        "last_seen": "2026-11-28T07:59:06Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:73ae71ea05": {
-        "id": "geo:conflict:73ae71ea05",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Iran war live: Italy says drone in deadly Kuwait attack was made in Iran",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "iran"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "nypost.com",
-          "truthout.org",
-          "wfmz.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T07:08:00Z",
         "last_seen": "2026-11-28T07:59:06Z",
         "is_local": false,
         "location": null,
@@ -397,45 +593,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:missile_strike:0c5abc2fdb": {
-        "id": "geo:missile_strike:0c5abc2fdb",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Jerusalem Daily: Kushner calls Gaza rebuilding ‘act of kindness’",
-        "severity": 55.0,
-        "score": 36.5,
-        "countries": [
-          "palestine",
-          "israel"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "bakersfieldnow.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/11/27/jerusalem-daily-kushner-calls-gaza-rebuilding-act-of?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/jerusalem-daily-kushner-calls-gaza-rebuilding-act-of?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-12T20:03:49Z",
-        "last_seen": "2026-11-27T21:26:13Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:conflict:de2d47ef1a": {
         "id": "geo:conflict:de2d47ef1a",
         "pillar": "geo",
@@ -473,43 +630,6 @@
           "Reuters (Google News)"
         ],
         "first_seen": "2026-11-26T21:41:10Z",
-        "last_seen": "2026-11-27T08:45:16Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:0c5abc2fdb": {
-        "id": "geo:conflict:0c5abc2fdb",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-        "severity": 30.0,
-        "score": 22.3,
-        "countries": [
-          "palestine",
-          "israel"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
         "last_seen": "2026-11-27T08:45:16Z",
         "is_local": false,
         "location": null,
@@ -3580,42 +3700,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:sanctions:1e7073f4ea": {
-        "id": "geo:sanctions:1e7073f4ea",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "Canada’s PM calls out ‘lying’ Putin for downplaying sanctions",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "canada",
-          "russia"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/11/18/canadas-pm-calls-out-lying-putin-for-downplaying-sanctions?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/18/canadas-pm-calls-out-lying-putin-for-downplaying-sanctions?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-18T20:39:47Z",
-        "last_seen": "2026-11-18T20:39:47Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:sanctions:487249a1b7": {
         "id": "geo:sanctions:487249a1b7",
         "pillar": "geo",
@@ -3804,41 +3888,6 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "geo:chokepoint:afa09db868": {
-        "id": "geo:chokepoint:afa09db868",
-        "pillar": "geo",
-        "category": "chokepoint",
-        "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-        "category_en": "Shipping chokepoint threat",
-        "title": "32 passengers taken to hospital after tanker hits river cruise boat in US",
-        "severity": 85.0,
-        "score": 51.0,
-        "countries": [
-          "united states"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/11/13/rescue-efforts-under-way-after-tanker-strikes-river-cruise-boat-in-us?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/11/13/rescue-efforts-under-way-after-tanker-strikes-river-cruise-boat-in-us?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-14T06:38:49Z",
-        "last_seen": "2026-11-14T06:38:49Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     },
     "bio_infra": {
@@ -3871,7 +3920,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": true,
         "location": "สหรัฐฯ",
         "location_en": "US",
@@ -3906,7 +3955,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3942,7 +3991,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3975,7 +4024,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4008,7 +4057,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4041,7 +4090,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4074,7 +4123,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4107,7 +4156,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4140,7 +4189,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-19T20:45:23Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4173,7 +4222,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-19T20:45:23Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4206,7 +4255,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-19T20:45:23Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4239,7 +4288,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4272,7 +4321,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4305,7 +4354,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4338,7 +4387,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4371,7 +4420,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4404,7 +4453,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4437,7 +4486,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4470,7 +4519,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4503,7 +4552,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4536,7 +4585,40 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-28T07:59:06Z",
+        "last_seen": "2026-11-28T20:15:54Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:cyber_incident:18f18656c7": {
+        "id": "bio_infra:cyber_incident:18f18656c7",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "Hackers reportedly breach US air force’s flagship cloud computing platform - The Guardian",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMimgFBVV95cUxORnhNTjh0Z3RySDVSMFg1OEFIZkhGdnpRVmRCUEFLUUM1dEh0SHFacjZHeXZJVXFqdjRLd0Ryd2FGc2FqX0dKWmpOSzBtSEN5cmlWN3NMcnJhZG84R2RQY0wtaUdnQVZmSkxvUnp0SXlLRWd5SmZOSDZqa2dscGQtai1LTXY5VnNJdk85aDhJN0pZM3AtRlc2YS1R?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORnhNTjh0Z3RySDVSMFg1OEFIZkhGdnpRVmRCUEFLUUM1dEh0SHFacjZHeXZJVXFqdjRLd0Ryd2FGc2FqX0dKWmpOSzBtSEN5cmlWN3NMcnJhZG84R2RQY0wtaUdnQVZmSkxvUnp0SXlLRWd5SmZOSDZqa2dscGQtai1LTXY5VnNJdk85aDhJN0pZM3AtRlc2YS1R?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-27T21:26:13Z",
+        "last_seen": "2026-11-28T20:15:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4577,39 +4659,6 @@
         "location": "คองโก",
         "location_en": "DR Congo",
         "raw_score": 27.0
-      },
-      "bio_infra:cyber_incident:18f18656c7": {
-        "id": "bio_infra:cyber_incident:18f18656c7",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform - Reuters",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 4,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-27T21:26:13Z",
-        "last_seen": "2026-11-28T07:59:06Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       },
       "bio_infra:cyber_incident:be38e3b834": {
         "id": "bio_infra:cyber_incident:be38e3b834",
@@ -5084,124 +5133,25 @@
         "location": "สหรัฐฯ",
         "location_en": "US",
         "raw_score": 40.0
-      },
-      "bio_infra:high_consequence:1c5bb4c609": {
-        "id": "bio_infra:high_consequence:1c5bb4c609",
-        "pillar": "bio_infra",
-        "category": "high_consequence",
-        "category_th": "โรคติดต่อร้ายแรง",
-        "category_en": "High-consequence disease",
-        "title": "Largest US egg producer to cull 1.8 million birds after bird flu outbreak",
-        "severity": 45.0,
-        "score": 25.0,
-        "countries": [],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/economy/2026/11/18/largest-us-egg-producer-to-cull-1-8-million-birds-after-bird-flu-outbreak?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/economy/2026/11/18/largest-us-egg-producer-to-cull-1-8-million-birds-after-bird-flu-outbreak?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-18T20:39:47Z",
-        "last_seen": "2026-11-18T20:39:47Z",
-        "is_local": true,
-        "location": null,
-        "location_en": null,
-        "raw_score": 27.0
-      },
-      "bio_infra:cyber_incident:d66cac47a3": {
-        "id": "bio_infra:cyber_incident:d66cac47a3",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "Governments warn Java flaw leaves computer systems open to hackers - Reuters",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRE5uQWVHVHVQV19VTmJrT29QT1lKV0xQQzhUZWp6Wk5aSWZCV3ZKbHNKZ3NBMmlhYzNsT1J6V1AxQjBxR2QzWWk2ODlfaTBEU1JCLXFVWE1adHFQU0M2Rk1fZXhYYzQ5bmczU1lyWHc5WjNFVi1SLXF0NkJSaWlMQUNGdmZfX1ZETWtxZ05UUER6VVpxRDZBaUkzUTZMSGRsWVRacEJkSTUxYkRyeVc2dGJvWUpSNVNPbGc?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRE5uQWVHVHVQV19VTmJrT29QT1lKV0xQQzhUZWp6Wk5aSWZCV3ZKbHNKZ3NBMmlhYzNsT1J6V1AxQjBxR2QzWWk2ODlfaTBEU1JCLXFVWE1adHFQU0M2Rk1fZXhYYzQ5bmczU1lyWHc5WjNFVi1SLXF0NkJSaWlMQUNGdmZfX1ZETWtxZ05UUER6VVpxRDZBaUkzUTZMSGRsWVRacEJkSTUxYkRyeVc2dGJvWUpSNVNPbGc?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-18T20:39:47Z",
-        "last_seen": "2026-11-18T20:39:47Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:global_outage:be92ee8672": {
-        "id": "bio_infra:global_outage:be92ee8672",
-        "pillar": "bio_infra",
-        "category": "global_outage",
-        "category_th": "ระบบล่มหลายประเทศ",
-        "category_en": "Multi-country system outage",
-        "title": "Microsoft restores service to Outlook and Teams after global outage - CNA",
-        "severity": 70.0,
-        "score": 42.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjhZWWdmOUhRUGZMOVlWd2tjZ3lwLVJKTjltOEpTSjJzX3F5TnQtMEd5SGFQWWJtYnl1M0FkQldINlU4dlk5VXVSWjBxVHh5RVdUZnhiQ2hqNGd1MDkwWW4zZ2lCclF6cEhTd0l6WTBsVjVCUllnNlV1VWJkZy1VRFZ3UU01Ml9yVFI5X1J0ZWctR0s5cFJySmQzNEpTTGg5Q3Z2UzBGdw?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjhZWWdmOUhRUGZMOVlWd2tjZ3lwLVJKTjltOEpTSjJzX3F5TnQtMEd5SGFQWWJtYnl1M0FkQldINlU4dlk5VXVSWjBxVHh5RVdUZnhiQ2hqNGd1MDkwWW4zZ2lCclF6cEhTd0l6WTBsVjVCUllnNlV1VWJkZy1VRFZ3UU01Ml9yVFI5X1J0ZWctR0s5cFJySmQzNEpTTGg5Q3Z2UzBGdw?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-14T18:14:22Z",
-        "last_seen": "2026-11-15T06:45:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     }
   },
   "last_valid": {
     "econ": {
       "score": 40.1,
-      "as_of": "2026-11-28T07:59:06Z"
+      "as_of": "2026-11-28T20:15:54Z"
     },
     "geo": {
-      "score": 71.2,
-      "as_of": "2026-11-28T07:59:06Z"
+      "score": 68.5,
+      "as_of": "2026-11-28T20:15:54Z"
     },
     "nat": {
-      "score": 10.9,
-      "as_of": "2026-11-28T07:59:06Z"
+      "score": 20.1,
+      "as_of": "2026-11-28T20:15:54Z"
     },
     "bio_infra": {
       "score": 57.6,
-      "as_of": "2026-11-28T07:59:06Z"
+      "as_of": "2026-11-28T20:15:54Z"
     }
   },
   "econ_indicators": {
@@ -5210,7 +5160,7 @@
       "change_pct": -33.66,
       "drawdown_pct": -33.66,
       "last_date": "2026-11-27",
-      "as_of": "2026-11-28T07:59:06Z",
+      "as_of": "2026-11-28T20:15:54Z",
       "provider": "yfinance"
     },
     "brent": {
@@ -5218,7 +5168,7 @@
       "change_pct": 3.76,
       "drawdown_pct": -19.36,
       "last_date": "2026-11-27",
-      "as_of": "2026-11-28T07:59:06Z",
+      "as_of": "2026-11-28T20:15:54Z",
       "provider": "yfinance"
     },
     "gold": {
@@ -5226,7 +5176,7 @@
       "change_pct": -1.25,
       "drawdown_pct": -31.57,
       "last_date": "2026-11-27",
-      "as_of": "2026-11-28T07:59:06Z",
+      "as_of": "2026-11-28T20:15:54Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -5234,7 +5184,7 @@
       "change_pct": 1.7,
       "drawdown_pct": -6.67,
       "last_date": "2026-11-27",
-      "as_of": "2026-11-28T07:59:06Z",
+      "as_of": "2026-11-28T20:15:54Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -5242,7 +5192,7 @@
       "change_pct": -2.81,
       "drawdown_pct": -38.59,
       "last_date": "2026-11-27",
-      "as_of": "2026-11-28T07:59:06Z",
+      "as_of": "2026-11-28T20:15:54Z",
       "provider": "yfinance"
     }
   },
@@ -5250,14 +5200,15 @@
     "source": "gemini",
     "model": "gemini-2.5-flash",
     "prompt_version": 4,
-    "events_hash": "4ea6732143395671",
+    "events_hash": "216b23e80f8f8887",
     "event_ids": [
       "bio_infra:high_consequence:08ddd752fb",
-      "geo:chokepoint:487249a1b7",
       "geo:chokepoint:73ae71ea05",
       "geo:chokepoint:c4e7ac099d",
       "geo:energy_infra:8dfd5ff85f",
+      "geo:energy_infra:a59ee23b9a",
       "geo:energy_infra:ec9f74ca51",
+      "geo:missile_strike:04aaf49312",
       "geo:missile_strike:0c5abc2fdb",
       "geo:missile_strike:8dfd5ff85f",
       "geo:missile_strike:fee3775c0e",
@@ -5265,20 +5216,20 @@
     ],
     "econ_score": 40.1,
     "summary": {
-      "executive_summary_th": "ความเสี่ยงทั่วโลกในปัจจุบันเกิดจากความตึงเครียดทางภูมิรัฐศาสตร์ที่เพิ่มขึ้น โดยเฉพาะอย่างยิ่งเกี่ยวกับจุดยุทธศาสตร์ทางการเดินเรือและการโจมตีโครงสร้างพื้นฐานด้านพลังงานในตะวันออกกลาง ควบคู่ไปกับเหตุการณ์โจมตีทางไซเบอร์ต่อเครือข่ายทางทหารและการระบาดของโรคอย่างต่อเนื่อง",
+      "executive_summary_th": "ความเสี่ยงทั่วโลกในปัจจุบันได้รับแรงผลักดันจากความตึงเครียดทางภูมิรัฐศาสตร์ที่ทวีความรุนแรงขึ้น โดยเฉพาะอย่างยิ่งภัยคุกคามต่อเส้นทางเดินเรือสำคัญและการโจมตีโครงสร้างพื้นฐานด้านพลังงานในหลายภูมิภาค นอกจากนี้ ความขัดแย้งที่ดำเนินอยู่และการระบาดของโรคใหม่ยังเป็นปัจจัยที่เพิ่มความไม่มั่นคงโดยรวม",
       "early_warnings_th": [
         {
-          "title": "ความตึงเครียดทางภูมิรัฐศาสตร์ที่เพิ่มขึ้นและความเสี่ยงด้านอุปทานพลังงาน",
+          "title": "ความขัดแย้งทางภูมิรัฐศาสตร์ที่ทวีความรุนแรงขึ้นและความเสี่ยงด้านอุปทานพลังงาน",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "ความตึงเครียดเพิ่มขึ้นจากการที่สหรัฐฯ ยับยั้งเรือที่พยายามฝ่าการปิดล้อมของอิหร่าน การโจมตีโรงกลั่นน้ำมันของซาอุดีอาระเบียที่ทำให้การดำเนินงานหยุดชะงัก และเกาหลีเหนือประกาศขยายการติดตั้งอาวุธนิวเคลียร์ทางยุทธวิธี",
+          "evidence_summary": "มีการโจมตีโครงสร้างพื้นฐานด้านพลังงานหลายครั้งในรัสเซีย ยูเครน และซาอุดีอาระเบีย ควบคู่ไปกับภัยคุกคามต่อเส้นทางเดินเรือสำคัญ เช่น การปิดล้อมของอิหร่านและการปิดล้อมกาซา",
           "refs": [
             {
               "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
               "source": "Al Jazeera"
             },
             {
-              "url": "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
               "source": "Al Jazeera"
             },
             {
@@ -5288,30 +5239,30 @@
           ]
         },
         {
-          "title": "ภัยคุกคามทางไซเบอร์ต่อเครือข่ายทหารและโครงสร้างพื้นฐานที่สำคัญอย่างต่อเนื่อง",
-          "signal_strength": "เฝ้าระวัง",
-          "timeframe": "1-3 เดือน",
-          "evidence_summary": "รายงานหลายฉบับยืนยันว่าแฮกเกอร์ได้เจาะเครือข่ายคลาวด์ของกองทัพสหรัฐฯ ซึ่งกระทบต่อข้อมูลที่เกี่ยวข้องกับอากาศยาน ขีปนาวุธ และบุคลากร",
+          "title": "ความไม่มั่นคงในภูมิภาคที่แพร่หลายและการบาดเจ็บล้มตายของพลเรือน",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-4 สัปดาห์",
+          "evidence_summary": "การโจมตีทางทหารส่งผลให้มีพลเรือนเสียชีวิตในเมียนมาและกาซา ในขณะที่ความขัดแย้งในยูเครนและเยเมนยังคงดำเนินอยู่ และเกาหลีเหนือได้ประกาศเจตนาที่จะขยายการติดตั้งอาวุธนิวเคลียร์ทางยุทธวิธี",
           "refs": [
             {
-              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZnllY1RVZTZKWC16Q0lLSHpLMEh6RzVtZ0ExUkVqbVBLb0lQQ2k0MHFObTZ1dkRMOEJrb284RnFhSlZ5S1VULUhGMWEzQWZ0dFJvckZRdVV2OWNRUDhJVFA2R1diS1J4aW8ySDNmQzNqVVpxWlhNYWk4NUN3TGJzXy1oZmUtdW1TeEN1d0dUd2k1WXlWZElnWS1QdXhST0dhdGRnTDd2dlU1X3lPLWFILXJrUXc5LURDM1JUZTlwR0gyTGtxZTRwRi1QYzNXdFpaRVcwSkFhZkxSMzVWakhXekdhak92RWRhT21OaGxQRQ?oc=5",
-              "source": "Reuters (Google News)"
+              "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+              "source": "Al Jazeera"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5",
-              "source": "Reuters (Google News)"
+              "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakdCSExjV3ctTmItY3FrWDYzZ2ZaYTdRcjhSNFN6MnJfWUpObzNKQWRpeWhfR083aXlWSFEzZ1h0VE9pTmdwRUZRaC1BcDlMQnA4R0s0Nkg3Rkg1dDdGUlRlM3N4eVZWWmN6TktwakhTTmdoaGt2bkg3VjhLN2NzSkhheFlWTHpzUmRuZ1R6MFlka1Roa2pqUlFFbw?oc=5",
-              "source": "Reuters (Google News)"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+              "source": "Al Jazeera"
             }
           ]
         },
         {
-          "title": "การระบาดของโรคอุบัติใหม่และโรคที่กลับมาแพร่ระบาด",
+          "title": "การกลับมาของโรคที่มีผลกระทบรุนแรง",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-3 เดือน",
-          "evidence_summary": "การระบาดของอีโบลาในแอฟริกา โปลิโอในซีเรีย และชิคุนกุนยาในสวิตเซอร์แลนด์ เน้นย้ำถึงความท้าทายด้านสาธารณสุขทั่วโลกที่กำลังดำเนินอยู่",
+          "evidence_summary": "มีรายงานการระบาดใหม่ของโรคอีโบลาที่เกิดจากเชื้อไวรัส Bundibugyo, ไวรัสโปลิโอชนิดที่ 1 ที่กลายพันธุ์จากวัคซีน และโรคไข้ปวดข้อยุงลายในหลายประเทศ",
           "refs": [
             {
               "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
@@ -5329,23 +5280,23 @@
         }
       ],
       "local_notes_th": [
-        "มีการรายงานการระบาดของไข้หวัดใหญ่ A(H5N1) ในสหรัฐอเมริกา",
-        "มีการรายงานการระบาดของโรคทางเดินหายใจตะวันออกกลาง (MERS) ในกาตาร์"
+        "มีการระบาดของไข้หวัดใหญ่ A(H5N1) ในสหรัฐอเมริกา",
+        "มีการระบาดของโรคทางเดินหายใจตะวันออกกลาง (MERS) ในกาตาร์"
       ],
-      "executive_summary_en": "Global risk is currently driven by escalating geopolitical tensions, particularly concerning shipping chokepoints and attacks on energy infrastructure in the Middle East, alongside persistent cyber incidents targeting military networks and ongoing disease outbreaks.",
+      "executive_summary_en": "Global risk is currently driven by escalating geopolitical tensions, particularly concerning threats to shipping chokepoints and attacks on energy infrastructure in various regions. Additionally, ongoing conflicts and new disease outbreaks contribute to the overall instability.",
       "early_warnings_en": [
         {
-          "title": "Escalating Geopolitical Tensions and Energy Supply Risks",
+          "title": "Escalating Geopolitical Conflicts and Energy Supply Risks",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "Tensions are high with the US disabling a ship near an Iran blockade, attacks on Saudi oil refineries disrupting operations, and North Korea's stated intent to widen tactical nuclear deployment.",
+          "evidence_summary": "Multiple attacks on energy infrastructure have occurred in Russia, Ukraine, and Saudi Arabia, alongside threats to critical shipping chokepoints such as the Iran blockade and the Gaza blockade.",
           "refs": [
             {
               "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
               "source": "Al Jazeera"
             },
             {
-              "url": "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
               "source": "Al Jazeera"
             },
             {
@@ -5355,30 +5306,30 @@
           ]
         },
         {
-          "title": "Persistent Cyber Threats to Military and Critical Infrastructure",
-          "signal_strength": "เฝ้าระวัง",
-          "timeframe": "1-3 months",
-          "evidence_summary": "Multiple reports confirm hackers have breached US military cloud networks, compromising data related to aircraft, missiles, and personnel.",
+          "title": "Widespread Regional Instability and Civilian Casualties",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-4 weeks",
+          "evidence_summary": "Military strikes have resulted in civilian deaths in Myanmar and Gaza, while ongoing conflicts in Ukraine and Yemen continue, and North Korea has stated its intention to widen the deployment of tactical nukes.",
           "refs": [
             {
-              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZnllY1RVZTZKWC16Q0lLSHpLMEh6RzVtZ0ExUkVqbVBLb0lQQ2k0MHFObTZ1dkRMOEJrb284RnFhSlZ5S1VULUhGMWEzQWZ0dFJvckZRdVV2OWNRUDhJVFA2R1diS1J4aW8ySDNmQzNqVVpxWlhNYWk4NUN3TGJzXy1oZmUtdW1TeEN1d0dUd2k1WXlWZElnWS1QdXhST0dhdGRnTDd2dlU1X3lPLWFILXJrUXc5LURDM1JUZTlwR0gyTGtxZTRwRi1QYzNXdFpaRVcwSkFhZkxSMzVWakhXekdhak92RWRhT21OaGxQRQ?oc=5",
-              "source": "Reuters (Google News)"
+              "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+              "source": "Al Jazeera"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5",
-              "source": "Reuters (Google News)"
+              "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakdCSExjV3ctTmItY3FrWDYzZ2ZaYTdRcjhSNFN6MnJfWUpObzNKQWRpeWhfR083aXlWSFEzZ1h0VE9pTmdwRUZRaC1BcDlMQnA4R0s0Nkg3Rkg1dDdGUlRlM3N4eVZWWmN6TktwakhTTmdoaGt2bkg3VjhLN2NzSkhheFlWTHpzUmRuZ1R6MFlka1Roa2pqUlFFbw?oc=5",
-              "source": "Reuters (Google News)"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+              "source": "Al Jazeera"
             }
           ]
         },
         {
-          "title": "Emerging and Resurfacing Disease Outbreaks",
+          "title": "Resurgence of High-Consequence Diseases",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-3 months",
-          "evidence_summary": "New outbreaks of Ebola in Africa, polio in Syria, and Chikungunya in Switzerland highlight ongoing global public health challenges.",
+          "evidence_summary": "New outbreaks of Ebola disease caused by Bundibugyo virus, circulating vaccine-derived poliovirus type 1, and Chikungunya virus disease have been reported in various countries.",
           "refs": [
             {
               "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
@@ -5400,8 +5351,8 @@
         "Middle East respiratory syndrome (MERS) outbreak reported in Qatar."
       ]
     },
-    "generated_at": "2026-11-28T07:59:06Z"
+    "generated_at": "2026-11-28T20:15:54Z"
   },
-  "updated_at": "2026-11-28T07:59:06Z",
+  "updated_at": "2026-11-28T20:15:54Z",
   "version": 1
 }
