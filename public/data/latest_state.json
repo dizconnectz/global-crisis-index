@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T20:15:54Z",
-  "global_score": 50,
+  "generated_at": "2026-11-29T07:39:19Z",
+  "global_score": 48,
   "band": {
     "key": "high",
     "min": 46,
@@ -11,18 +11,18 @@
     "color": "orange"
   },
   "formula": {
-    "base": 49.66,
+    "base": 47.69,
     "boost": 0.0,
     "cross_confirmed": false,
-    "max1": 68.5,
-    "max2": 57.6,
+    "max1": 65.0,
+    "max2": 57.5,
     "max1_pillar": "geo"
   },
   "pillars": {
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 40.1,
+      "score": 38.6,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "market_closed",
@@ -45,21 +45,21 @@
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 95.44,
+          "value": 90.84,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
-          "hint": "+3.8% (5 วันทำการ)",
-          "hint_en": "+3.8% (5 trading days)"
+          "hint": "-1.2% (5 วันทำการ)",
+          "hint_en": "-1.2% (5 trading days)"
         },
         {
           "key": "gold",
           "label_th": "ทองคำ (Safe Haven)",
           "label_en": "Gold (safe haven)",
-          "value": 3639.6,
+          "value": 3668.5,
           "unit": "USD/ออนซ์",
           "unit_en": "USD/oz",
-          "hint": "-1.2% (5 วันทำการ)",
-          "hint_en": "-1.2% (5 trading days)"
+          "hint": "-0.5% (5 วันทำการ)",
+          "hint_en": "-0.5% (5 trading days)"
         },
         {
           "key": "spx",
@@ -107,10 +107,10 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 95.44,
-          "change_pct": 3.76,
-          "drawdown_pct": -19.36,
-          "score": 36.8,
+          "value": 90.84,
+          "change_pct": -1.24,
+          "drawdown_pct": -23.24,
+          "score": 31.0,
           "status": "market_closed",
           "last_date": "2026-11-27",
           "provider": "yfinance"
@@ -123,9 +123,9 @@
           "unit_en": "USD/oz",
           "ticker": "GC=F",
           "weight": 0.1,
-          "value": 3639.6,
-          "change_pct": -1.25,
-          "drawdown_pct": -31.57,
+          "value": 3668.5,
+          "change_pct": -0.46,
+          "drawdown_pct": -31.02,
           "score": 5.0,
           "status": "market_closed",
           "last_date": "2026-11-27",
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 68.5,
+      "score": 65.0,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -185,7 +185,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "US disables ship attempting to breach Iran blockade",
           "severity": 85.0,
-          "score": 48.3,
+          "score": 44.7,
           "countries": [
             "iran"
           ],
@@ -227,7 +227,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "WHO chief calls on U . S . to lift oil blockade on Cuba , citing health impact",
           "severity": 85.0,
-          "score": 48.3,
+          "score": 44.7,
           "countries": [
             "cuba"
           ],
@@ -282,7 +282,7 @@
           "category_en": "Attack on energy infrastructure",
           "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
           "severity": 75.0,
-          "score": 45.0,
+          "score": 41.7,
           "countries": [
             "russia",
             "ukraine"
@@ -318,7 +318,7 @@
           "category_en": "Air / missile strikes",
           "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
           "severity": 55.0,
-          "score": 44.0,
+          "score": 40.7,
           "countries": [
             "myanmar"
           ],
@@ -326,27 +326,21 @@
             "Al Jazeera",
             "BBC World"
           ],
-          "article_count": 2,
+          "article_count": 1,
           "links": [
-            "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-            "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+            "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
           ],
           "refs": [
             {
               "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
-            },
-            {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-              "source": "Al Jazeera"
             }
           ],
           "link_sources": [
-            "BBC World",
-            "Al Jazeera"
+            "BBC World"
           ],
           "first_seen": "2026-11-28T20:15:54Z",
-          "last_seen": "2026-11-28T20:15:54Z",
+          "last_seen": "2026-11-29T07:39:19Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -360,7 +354,7 @@
           "category_en": "Nuclear threat",
           "title": "Kim Jong Un says North Korea should widen deployment of tactical nukes",
           "severity": 95.0,
-          "score": 38.0,
+          "score": 35.2,
           "countries": [
             "north korea"
           ],
@@ -393,7 +387,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 106,
+          "value": 101,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -403,7 +397,7 @@
           "key": "new_events",
           "label_th": "เหตุการณ์ใหม่รอบนี้",
           "label_en": "New events this run",
-          "value": 2,
+          "value": 0,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -413,18 +407,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 63,
+          "value": 74,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 8 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 8 event clusters"
+          "hint": "ยุบรวมเหลือ 7 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 7 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 20.1,
+      "score": 18.7,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -467,7 +461,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 119,
+          "value": 115,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -478,7 +472,7 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 57.6,
+      "score": 57.5,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -516,7 +510,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-11-28T20:15:54Z",
+          "last_seen": "2026-11-29T07:39:19Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -551,7 +545,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-11-24T22:33:48Z",
-          "last_seen": "2026-11-28T20:15:54Z",
+          "last_seen": "2026-11-29T07:39:19Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -584,7 +578,40 @@
             "WHO DON"
           ],
           "first_seen": "2026-11-18T07:40:05Z",
-          "last_seen": "2026-11-28T20:15:54Z",
+          "last_seen": "2026-11-29T07:39:19Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "bio_infra:cyber_incident:5950bb058c",
+          "pillar": "bio_infra",
+          "category": "cyber_incident",
+          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+          "category_en": "Actual cyber incident",
+          "title": "Hackers breach US Air Force Cloud One platform, media reports - CGTN",
+          "severity": 40.0,
+          "score": 24.0,
+          "countries": [],
+          "sources": [
+            "Reuters (Google News)"
+          ],
+          "article_count": 2,
+          "links": [
+            "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcXZxMU5lS3JCQk1zVktvNnNobFYwOWEwb1NCODhHdUNHV2hqNXJ2cnJKdl9zV1VNbi1SbUl3ZjNJNENSaVJyU3Z5SFFTck5hc05YbWpTS2Eydzg0N3AwTHBRMVlIMFNOeENjb2xBRlFEV1dySFdqcDZQeUV0SmJlQWEtRXJOZUJrdEUxcUV0Y3h4dDRGYWhCeTVsVEh1cEZoVmJVSDAyTzE1b2hnT1VJN3g0OG1WaUJNVXc0WlgtYjFoX0k?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcXZxMU5lS3JCQk1zVktvNnNobFYwOWEwb1NCODhHdUNHV2hqNXJ2cnJKdl9zV1VNbi1SbUl3ZjNJNENSaVJyU3Z5SFFTck5hc05YbWpTS2Eydzg0N3AwTHBRMVlIMFNOeENjb2xBRlFEV1dySFdqcDZQeUV0SmJlQWEtRXJOZUJrdEUxcUV0Y3h4dDRGYWhCeTVsVEh1cEZoVmJVSDAyTzE1b2hnT1VJN3g0OG1WaUJNVXc0WlgtYjFoX0k?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-11-29T07:39:19Z",
+          "last_seen": "2026-11-29T07:39:19Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -598,7 +625,7 @@
           "category_en": "Actual cyber incident",
           "title": "Hackers reportedly breach US air force’s flagship cloud computing platform - The Guardian",
           "severity": 40.0,
-          "score": 24.0,
+          "score": 22.2,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -618,39 +645,6 @@
           ],
           "first_seen": "2026-11-27T21:26:13Z",
           "last_seen": "2026-11-28T20:15:54Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "bio_infra:cyber_incident:be38e3b834",
-          "pillar": "bio_infra",
-          "category": "cyber_incident",
-          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-          "category_en": "Actual cyber incident",
-          "title": "Reuters, NBC report hackers breached Defense Department platform - WORLD News Group",
-          "severity": 40.0,
-          "score": 22.1,
-          "countries": [],
-          "sources": [
-            "Reuters (Google News)"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakdCSExjV3ctTmItY3FrWDYzZ2ZaYTdRcjhSNFN6MnJfWUpObzNKQWRpeWhfR083aXlWSFEzZ1h0VE9pTmdwRUZRaC1BcDlMQnA4R0s0Nkg3Rkg1dDdGUlRlM3N4eVZWWmN6TktwakhTTmdoaGt2bkg3VjhLN2NzSkhheFlWTHpzUmRuZ1R6MFlka1Roa2pqUlFFbw?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakdCSExjV3ctTmItY3FrWDYzZ2ZaYTdRcjhSNFN6MnJfWUpObzNKQWRpeWhfR083aXlWSFEzZ1h0VE9pTmdwRUZRaC1BcDlMQnA4R0s0Nkg3Rkg1dDdGUlRlM3N4eVZWWmN6TktwakhTTmdoaGt2bkg3VjhLN2NzSkhheFlWTHpzUmRuZ1R6MFlka1Roa2pqUlFFbw?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-11-27T21:26:13Z",
-          "last_seen": "2026-11-28T07:59:06Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -696,8 +690,8 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 68.5,
-      "contribution": 24.0,
+      "score": 65.0,
+      "contribution": 22.8,
       "headline": "การปิด/คุกคามช่องแคบเดินเรือ: US disables ship attempting to breach Iran blockade",
       "headline_en": "Shipping chokepoint threat: US disables ship attempting to breach Iran blockade"
     },
@@ -705,8 +699,8 @@
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 40.1,
-      "contribution": 14.0,
+      "score": 38.6,
+      "contribution": 13.5,
       "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 134.07 USD",
       "headline_en": "SOXX semiconductor ETF 134.07 USD"
     },
@@ -714,7 +708,7 @@
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 57.6,
+      "score": 57.5,
       "contribution": 8.6,
       "headline": "โรคติดต่อร้ายแรง: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
       "headline_en": "High-consequence disease: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria"
@@ -855,7 +849,7 @@
       "Influenza A(H5N1) outbreak reported in the United States.",
       "Middle East respiratory syndrome (MERS) outbreak reported in Qatar."
     ],
-    "source": "gemini",
+    "source": "gemini_cached",
     "model": "gemini-2.5-flash",
     "generated_at": "2026-11-28T20:15:54Z"
   },
@@ -889,7 +883,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-24T22:33:48Z",
-      "last_seen": "2026-11-28T20:15:54Z",
+      "last_seen": "2026-11-29T07:39:19Z",
       "is_local": true,
       "location": "สหรัฐฯ",
       "location_en": "US",
@@ -903,7 +897,7 @@
       "category_en": "High-consequence disease",
       "title": "Disease Outbreak News: Middle East respiratory syndrome (MERS) – Qatar",
       "severity": 45.0,
-      "score": 19.7,
+      "score": 18.2,
       "countries": [
         "qatar"
       ],
@@ -928,7 +922,7 @@
       "is_local": true,
       "location": "กาตาร์",
       "location_en": "Qatar",
-      "raw_score": 35.4
+      "raw_score": 32.8
     }
   ],
   "data_status": {
@@ -940,7 +934,7 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-11-28T20:15:56Z",
+        "fetched_at": "2026-11-29T07:39:20Z",
         "items": 5,
         "data_as_of": "2026-11-27",
         "error": null,
@@ -951,7 +945,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-11-28T20:16:08Z",
+        "fetched_at": "2026-11-29T07:39:30Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -962,9 +956,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-11-28T20:15:54Z",
-        "items": 26,
-        "data_as_of": "2026-11-28T18:01:05Z",
+        "fetched_at": "2026-11-29T07:39:19Z",
+        "items": 22,
+        "data_as_of": "2026-11-29T07:19:21Z",
         "error": null,
         "note": null,
         "optional": false
@@ -973,9 +967,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-11-28T20:15:54Z",
+        "fetched_at": "2026-11-29T07:39:19Z",
         "items": 25,
-        "data_as_of": "2026-11-28T19:17:10Z",
+        "data_as_of": "2026-11-29T07:13:32Z",
         "error": null,
         "note": null,
         "optional": false
@@ -984,9 +978,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-11-28T20:15:55Z",
-        "items": 12,
-        "data_as_of": "2026-11-28T19:18:48Z",
+        "fetched_at": "2026-11-29T07:39:19Z",
+        "items": 27,
+        "data_as_of": "2026-11-29T05:13:44Z",
         "error": null,
         "note": null,
         "optional": false
@@ -995,7 +989,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-11-28T20:15:54Z",
+        "fetched_at": "2026-11-29T07:39:19Z",
         "items": 3,
         "data_as_of": "2026-11-28T13:15:07Z",
         "error": null,
@@ -1006,9 +1000,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-11-28T20:15:56Z",
-        "items": 145,
-        "data_as_of": "2026-11-28T20:09:02Z",
+        "fetched_at": "2026-11-29T07:39:20Z",
+        "items": 132,
+        "data_as_of": "2026-11-29T04:36:16Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1017,7 +1011,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-11-28T20:15:55Z",
+        "fetched_at": "2026-11-29T07:39:19Z",
         "items": 20,
         "data_as_of": "2026-11-24T19:00:00Z",
         "error": null,
@@ -1028,7 +1022,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-11-28T20:15:54Z",
+        "fetched_at": "2026-11-29T07:39:19Z",
         "items": 30,
         "data_as_of": "2026-11-27T12:00:00Z",
         "error": null,
