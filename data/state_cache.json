@@ -28,7 +28,40 @@
           "BBC World"
         ],
         "first_seen": "2026-11-29T07:39:19Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:4d77e98c9a": {
+        "id": "geo:conflict:4d77e98c9a",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Switzerland votes to ease strict arms export rules",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -42,7 +75,7 @@
         "category_en": "Air / missile strikes",
         "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
         "severity": 55.0,
-        "score": 40.7,
+        "score": 44.0,
         "countries": [
           "myanmar"
         ],
@@ -50,21 +83,27 @@
           "Al Jazeera",
           "BBC World"
         ],
-        "article_count": 1,
+        "article_count": 2,
         "links": [
-          "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+          "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss"
         ],
         "refs": [
           {
             "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+            "source": "Al Jazeera"
           }
         ],
         "link_sources": [
-          "BBC World"
+          "BBC World",
+          "Al Jazeera"
         ],
         "first_seen": "2026-11-28T20:15:54Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -78,7 +117,7 @@
         "category_en": "Armed conflict",
         "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
         "severity": 30.0,
-        "score": 22.2,
+        "score": 24.0,
         "countries": [
           "israel",
           "palestine"
@@ -87,21 +126,203 @@
           "Al Jazeera",
           "BBC World"
         ],
-        "article_count": 1,
+        "article_count": 3,
         "links": [
-          "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+          "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss"
         ],
         "refs": [
           {
             "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+            "source": "Al Jazeera"
           }
         ],
         "link_sources": [
-          "BBC World"
+          "BBC World",
+          "Al Jazeera"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:terror:088e4a2e6f": {
+        "id": "geo:terror:088e4a2e6f",
+        "pillar": "geo",
+        "category": "terror",
+        "category_th": "การก่อการร้าย",
+        "category_en": "Terrorism",
+        "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+        "severity": 35.0,
+        "score": 21.0,
+        "countries": [
+          "pakistan"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-29T20:39:50Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:coup_unrest:6bf62ff509": {
+        "id": "geo:coup_unrest:6bf62ff509",
+        "pillar": "geo",
+        "category": "coup_unrest",
+        "category_th": "รัฐประหาร/ความไม่สงบทางการเมือง",
+        "category_en": "Coup / political unrest",
+        "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+        "severity": 35.0,
+        "score": 21.0,
+        "countries": [],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-29T20:39:50Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:8dfd5ff85f": {
+        "id": "geo:conflict:8dfd5ff85f",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Saudi-led coalition urges Houthis to return to negotiations",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "saudi arabia",
+          "yemen"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-29T20:39:50Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:ab65d8b961": {
+        "id": "geo:sanctions:ab65d8b961",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Canadian FM: We’re entering this new world in a position of strength",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "canada"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-08T06:15:12Z",
+        "last_seen": "2026-11-29T20:39:50Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:mobilization:94149e0675": {
+        "id": "geo:mobilization:94149e0675",
+        "pillar": "geo",
+        "category": "mobilization",
+        "category_th": "การเคลื่อนกำลังพล",
+        "category_en": "Military mobilisation",
+        "title": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
+        "severity": 45.0,
+        "score": 27.0,
+        "countries": [
+          "pakistan",
+          "saudi arabia"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3478,42 +3699,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:sanctions:ab65d8b961": {
-        "id": "geo:sanctions:ab65d8b961",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "Canada sees little US movement on tariff relief, sources say - Reuters",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "canada"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNl8xcFNUUzg5MHNEdmx3QmtiV2hJRXhEVW9ETVVSYnBJTFFDLXcxOEgyVUJWdUVsOXk4S0JKaDRoN1BIQk15UzBBWjdrQ3EzWi1BV2VLRHdCX1Rvdm9hRHg2VWRvNDF0QmpvaF9WZzFrS2VFMXY3VXgxNHpzYjA3cGF1QzRHd2RGNjlmZ285eHZHNUM3S2FIUnF6R2cycnVCbzdqZWRvbWJ6ZzlYR2IwNGdR?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNl8xcFNUUzg5MHNEdmx3QmtiV2hJRXhEVW9ETVVSYnBJTFFDLXcxOEgyVUJWdUVsOXk4S0JKaDRoN1BIQk15UzBBWjdrQ3EzWi1BV2VLRHdCX1Rvdm9hRHg2VWRvNDF0QmpvaF9WZzFrS2VFMXY3VXgxNHpzYjA3cGF1QzRHd2RGNjlmZ285eHZHNUM3S2FIUnF6R2cycnVCbzdqZWRvbWJ6ZzlYR2IwNGdR?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-08T06:15:12Z",
-        "last_seen": "2026-11-20T07:27:30Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:mobilization:e2e678a7ab": {
         "id": "geo:mobilization:e2e678a7ab",
         "pillar": "geo",
@@ -3545,52 +3730,6 @@
         ],
         "first_seen": "2026-11-19T20:45:23Z",
         "last_seen": "2026-11-19T20:45:23Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:487249a1b7": {
-        "id": "geo:sanctions:487249a1b7",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "UK sanctions firms over Israeli West Bank settlements",
-        "severity": 40.0,
-        "score": 32.0,
-        "countries": [
-          "united kingdom",
-          "israel",
-          "palestine",
-          "australia"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "en.shafaqna.com"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cvglr977x3z0o?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/video/newsfeed/2026/11/18/australia-issues-sanctions-targeting-israeli-settlers?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cvglr977x3z0o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/18/australia-issues-sanctions-targeting-israeli-settlers?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "BBC World",
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-15T18:56:48Z",
-        "last_seen": "2026-11-18T07:40:05Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3732,7 +3871,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": true,
         "location": "สหรัฐฯ",
         "location_en": "US",
@@ -3767,7 +3906,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3803,7 +3942,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3836,7 +3975,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3869,7 +4008,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3902,7 +4041,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3935,7 +4074,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3968,7 +4107,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4001,7 +4140,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-19T20:45:23Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4034,7 +4173,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-19T20:45:23Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4067,7 +4206,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-19T20:45:23Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4100,7 +4239,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4133,7 +4272,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4166,7 +4305,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4199,7 +4338,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4232,7 +4371,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4265,7 +4404,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4298,7 +4437,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4331,7 +4470,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4364,7 +4503,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4397,7 +4536,76 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T07:39:19Z",
+        "last_seen": "2026-11-29T20:39:50Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:high_consequence:6179c355b9": {
+        "id": "bio_infra:high_consequence:6179c355b9",
+        "pillar": "bio_infra",
+        "category": "high_consequence",
+        "category_th": "โรคติดต่อร้ายแรง",
+        "category_en": "High-consequence disease",
+        "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+        "severity": 45.0,
+        "score": 25.0,
+        "countries": [
+          "dr congo"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-11-29T20:39:50Z",
+        "is_local": true,
+        "location": "คองโก",
+        "location_en": "DR Congo",
+        "raw_score": 27.0
+      },
+      "bio_infra:cyber_incident:a852f2b30c": {
+        "id": "bio_infra:cyber_incident:a852f2b30c",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "Cyberattack on SAT administrator College Board exposed user data, organization says - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4468,42 +4676,6 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "bio_infra:high_consequence:6179c355b9": {
-        "id": "bio_infra:high_consequence:6179c355b9",
-        "pillar": "bio_infra",
-        "category": "high_consequence",
-        "category_th": "โรคติดต่อร้ายแรง",
-        "category_en": "High-consequence disease",
-        "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
-        "severity": 45.0,
-        "score": 25.0,
-        "countries": [
-          "dr congo"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-11-28T07:59:06Z",
-        "is_local": true,
-        "location": "คองโก",
-        "location_en": "DR Congo",
-        "raw_score": 27.0
       },
       "bio_infra:cyber_incident:be38e3b834": {
         "id": "bio_infra:cyber_incident:be38e3b834",
@@ -4949,19 +5121,19 @@
   "last_valid": {
     "econ": {
       "score": 38.6,
-      "as_of": "2026-11-29T07:39:19Z"
+      "as_of": "2026-11-29T20:39:50Z"
     },
     "geo": {
-      "score": 65.0,
-      "as_of": "2026-11-29T07:39:19Z"
+      "score": 63.3,
+      "as_of": "2026-11-29T20:39:50Z"
     },
     "nat": {
-      "score": 18.7,
-      "as_of": "2026-11-29T07:39:19Z"
+      "score": 17.3,
+      "as_of": "2026-11-29T20:39:50Z"
     },
     "bio_infra": {
-      "score": 57.5,
-      "as_of": "2026-11-29T07:39:19Z"
+      "score": 57.6,
+      "as_of": "2026-11-29T20:39:50Z"
     }
   },
   "econ_indicators": {
@@ -4970,7 +5142,7 @@
       "change_pct": -33.66,
       "drawdown_pct": -33.66,
       "last_date": "2026-11-27",
-      "as_of": "2026-11-29T07:39:19Z",
+      "as_of": "2026-11-29T20:39:50Z",
       "provider": "yfinance"
     },
     "brent": {
@@ -4978,7 +5150,7 @@
       "change_pct": -1.24,
       "drawdown_pct": -23.24,
       "last_date": "2026-11-27",
-      "as_of": "2026-11-29T07:39:19Z",
+      "as_of": "2026-11-29T20:39:50Z",
       "provider": "yfinance"
     },
     "gold": {
@@ -4986,7 +5158,7 @@
       "change_pct": -0.46,
       "drawdown_pct": -31.02,
       "last_date": "2026-11-27",
-      "as_of": "2026-11-29T07:39:19Z",
+      "as_of": "2026-11-29T20:39:50Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -4994,7 +5166,7 @@
       "change_pct": 1.7,
       "drawdown_pct": -6.67,
       "last_date": "2026-11-27",
-      "as_of": "2026-11-29T07:39:19Z",
+      "as_of": "2026-11-29T20:39:50Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -5002,7 +5174,7 @@
       "change_pct": -2.81,
       "drawdown_pct": -38.59,
       "last_date": "2026-11-27",
-      "as_of": "2026-11-29T07:39:19Z",
+      "as_of": "2026-11-29T20:39:50Z",
       "provider": "yfinance"
     }
   },
@@ -5163,6 +5335,6 @@
     },
     "generated_at": "2026-11-28T20:15:54Z"
   },
-  "updated_at": "2026-11-29T07:39:19Z",
+  "updated_at": "2026-11-29T20:39:50Z",
   "version": 1
 }
