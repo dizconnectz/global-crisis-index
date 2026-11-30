@@ -1,34 +1,287 @@
 {
   "active_events": {
     "geo": {
-      "geo:conflict:a00bcbd51d": {
-        "id": "geo:conflict:a00bcbd51d",
+      "geo:chokepoint:73ae71ea05": {
+        "id": "geo:chokepoint:73ae71ea05",
+        "pillar": "geo",
+        "category": "chokepoint",
+        "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
+        "category_en": "Shipping chokepoint threat",
+        "title": "CENTCOM destroys IRGC drone boat attempting to mine Strait of Hormuz",
+        "severity": 85.0,
+        "score": 85.0,
+        "countries": [
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "Reuters (Google News)",
+          "article.wn.com",
+          "bignewsnetwork.com",
+          "enca.com",
+          "euronews.com",
+          "hngn.com",
+          "jpost.com"
+        ],
+        "article_count": 4,
+        "links": [
+          "https://www.jpost.com/middle-east/iran-news/article-916548",
+          "https://www.ynetnews.com/article/h1b1h9fjmx",
+          "https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm"
+        ],
+        "refs": [
+          {
+            "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
+            "source": "jpost.com"
+          },
+          {
+            "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
+            "source": "ynetnews.com"
+          },
+          {
+            "url": "https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm",
+            "source": "hngn.com"
+          }
+        ],
+        "link_sources": [
+          "jpost.com",
+          "ynetnews.com",
+          "hngn.com",
+          "article.wn.com"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-11-30T08:38:40Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:94149e0675": {
+        "id": "geo:conflict:94149e0675",
         "pillar": "geo",
         "category": "conflict",
         "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
         "category_en": "Armed conflict",
-        "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+        "title": "Pakistan to send troops to support Saudi Arabia",
+        "severity": 30.0,
+        "score": 30.0,
+        "countries": [
+          "pakistan",
+          "saudi arabia",
+          "yemen"
+        ],
+        "sources": [
+          "Reuters (Google News)",
+          "abcnews.com",
+          "asiaone.com",
+          "clickondetroit.com",
+          "clickorlando.com",
+          "houstonpublicmedia.org",
+          "hurriyetdailynews.com",
+          "interlochenpublicradio.org"
+        ],
+        "article_count": 38,
+        "links": [
+          "https://morningstaronline.co.uk/article/pakistan-send-troops-support-saudi-arabia",
+          "https://www.newsday.com/news/nation/pakistan-saudi-arabia-iran-war-troops-n90935",
+          "https://www.ksat.com/news/2026/11/29/pakistan-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks/"
+        ],
+        "refs": [
+          {
+            "url": "https://morningstaronline.co.uk/article/pakistan-send-troops-support-saudi-arabia",
+            "source": "morningstaronline.co.uk"
+          },
+          {
+            "url": "https://www.newsday.com/news/nation/pakistan-saudi-arabia-iran-war-troops-n90935",
+            "source": "newsday.com"
+          },
+          {
+            "url": "https://www.ksat.com/news/2026/11/29/pakistan-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks/",
+            "source": "ksat.com"
+          }
+        ],
+        "link_sources": [
+          "morningstaronline.co.uk",
+          "newsday.com",
+          "ksat.com",
+          "asiaone.com",
+          "clickondetroit.com"
+        ],
+        "first_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-11-30T08:38:40Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:29886bc41b": {
+        "id": "geo:conflict:29886bc41b",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Article : Neither War Nor Peace : Iran Is Running Out of Patience",
+        "severity": 30.0,
+        "score": 24.0,
+        "countries": [
+          "iran",
+          "yemen",
+          "saudi arabia"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "opednews.com"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.opednews.com/populum/page.php?f=Neither-War-Nor-Peace-Ira-Decision-making_Economic_Economy_IRAN-NO-NUKES-261129-959.html",
+          "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.opednews.com/populum/page.php?f=Neither-War-Nor-Peace-Ira-Decision-making_Economic_Economy_IRAN-NO-NUKES-261129-959.html",
+            "source": "opednews.com"
+          },
+          {
+            "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "opednews.com",
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-22T07:01:56Z",
+        "last_seen": "2026-11-30T08:38:40Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:mobilization:94149e0675": {
+        "id": "geo:mobilization:94149e0675",
+        "pillar": "geo",
+        "category": "mobilization",
+        "category_th": "การเคลื่อนกำลังพล",
+        "category_en": "Military mobilisation",
+        "title": "Pakistan deploys troops in Saudi Arabia , army says",
+        "severity": 45.0,
+        "score": 45.0,
+        "countries": [
+          "pakistan",
+          "saudi arabia"
+        ],
+        "sources": [
+          "Reuters (Google News)",
+          "al-monitor.com",
+          "freemalaysiatoday.com",
+          "straitstimes.com",
+          "thejakartapost.com"
+        ],
+        "article_count": 4,
+        "links": [
+          "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says",
+          "http://www.thejakartapost.com/world/2026/11/29/pakistan-deploys-troops-in-saudi-arabia",
+          "https://www.freemalaysiatoday.com/category/world/2026/11/29/pakistan-deploys-troops-in-saudi-arabia-army-says"
+        ],
+        "refs": [
+          {
+            "url": "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says",
+            "source": "straitstimes.com"
+          },
+          {
+            "url": "http://www.thejakartapost.com/world/2026/11/29/pakistan-deploys-troops-in-saudi-arabia",
+            "source": "thejakartapost.com"
+          },
+          {
+            "url": "https://www.freemalaysiatoday.com/category/world/2026/11/29/pakistan-deploys-troops-in-saudi-arabia-army-says",
+            "source": "freemalaysiatoday.com"
+          }
+        ],
+        "link_sources": [
+          "straitstimes.com",
+          "thejakartapost.com",
+          "freemalaysiatoday.com",
+          "al-monitor.com"
+        ],
+        "first_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:b0e35d93a1": {
+        "id": "geo:conflict:b0e35d93a1",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Trump has 60 days to avoid global economic firestorm and US recession : war expert",
         "severity": 30.0,
         "score": 18.0,
         "countries": [],
         "sources": [
-          "BBC World"
+          "rawstory.com"
         ],
         "article_count": 1,
         "links": [
-          "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
+          "https://www.rawstory.com/trump-iran-2678567013/"
         ],
         "refs": [
           {
-            "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
+            "url": "https://www.rawstory.com/trump-iran-2678567013/",
+            "source": "rawstory.com"
           }
         ],
         "link_sources": [
-          "BBC World"
+          "rawstory.com"
         ],
-        "first_seen": "2026-11-29T07:39:19Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "first_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-11-30T08:38:40Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:a59ee23b9a": {
+        "id": "geo:conflict:a59ee23b9a",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Six killed in Ukraine and Russia attacks as Moscow says it downed 1 , 000 drones",
+        "severity": 30.0,
+        "score": 20.3,
+        "countries": [
+          "ukraine",
+          "russia"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "abcnews.com",
+          "aol.co.uk",
+          "channelnewsasia.com",
+          "edp24.co.uk",
+          "freerepublic.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.edp24.co.uk/news/national/26772179.six-killed-ukraine-russia-attacks-moscow-says-downed-1-000-drones/"
+        ],
+        "refs": [
+          {
+            "url": "https://www.edp24.co.uk/news/national/26772179.six-killed-ukraine-russia-attacks-moscow-says-downed-1-000-drones/",
+            "source": "edp24.co.uk"
+          }
+        ],
+        "link_sources": [
+          "edp24.co.uk"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -61,6 +314,105 @@
           "BBC World"
         ],
         "first_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:98b7c910a1": {
+        "id": "geo:conflict:98b7c910a1",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "COMMENTARY: LNG glut offers a bargain war-scarred buyers can’t ignore - Reuters",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1o1MmxORkZ6dWlqdHB6OV9GTGVJZk1OWUY1Wk1kRGhBdEJzNHFCejRiLWhqZHQ5a1oyYmZOcEQ0NmNtdXNMNWlIWGEtNTd6cHVVbUV3VjJOelZMSGx6YUJ3VHhxaWFnUmkzdmZMM29kVThXOUQyb2RQLW1LUlVfbHp4SEJ2WXEzQ0xyeGJWOTd1YjVWYWZEcWJ1UjFDeDJBdkxzTXJuaHJkVF9pc2t6OVVPTk1WN3owWERWQV9kekw?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1o1MmxORkZ6dWlqdHB6OV9GTGVJZk1OWUY1Wk1kRGhBdEJzNHFCejRiLWhqZHQ5a1oyYmZOcEQ0NmNtdXNMNWlIWGEtNTd6cHVVbUV3VjJOelZMSGx6YUJ3VHhxaWFnUmkzdmZMM29kVThXOUQyb2RQLW1LUlVfbHp4SEJ2WXEzQ0xyeGJWOTd1YjVWYWZEcWJ1UjFDeDJBdkxzTXJuaHJkVF9pc2t6OVVPTk1WN3owWERWQV9kekw?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-11-30T08:38:40Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:a318ea0005": {
+        "id": "geo:sanctions:a318ea0005",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "International Criminal Court meets under cloud of US sanctions - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-11-30T08:38:40Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:a00bcbd51d": {
+        "id": "geo:conflict:a00bcbd51d",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-11-29T07:39:19Z",
         "last_seen": "2026-11-29T20:39:50Z",
         "is_local": false,
         "location": null,
@@ -287,127 +639,6 @@
         ],
         "first_seen": "2026-11-08T06:15:12Z",
         "last_seen": "2026-11-29T20:39:50Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:mobilization:94149e0675": {
-        "id": "geo:mobilization:94149e0675",
-        "pillar": "geo",
-        "category": "mobilization",
-        "category_th": "การเคลื่อนกำลังพล",
-        "category_en": "Military mobilisation",
-        "title": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
-        "severity": 45.0,
-        "score": 27.0,
-        "countries": [
-          "pakistan",
-          "saudi arabia"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-29T20:39:50Z",
-        "last_seen": "2026-11-29T20:39:50Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:a59ee23b9a": {
-        "id": "geo:conflict:a59ee23b9a",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-        "severity": 30.0,
-        "score": 24.0,
-        "countries": [
-          "ukraine",
-          "russia"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "abcnews.com",
-          "aol.co.uk",
-          "channelnewsasia.com",
-          "freerepublic.com",
-          "idahopress.com"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "BBC World",
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-11-29T07:39:19Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:29886bc41b": {
-        "id": "geo:conflict:29886bc41b",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "LIVE: Iran says US drone struck boat; fighting rages in Yemen",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "iran",
-          "yemen"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-22T07:01:56Z",
-        "last_seen": "2026-11-29T07:39:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -728,48 +959,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-11-23T07:50:36Z",
-        "last_seen": "2026-11-28T07:59:06Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:chokepoint:73ae71ea05": {
-        "id": "geo:chokepoint:73ae71ea05",
-        "pillar": "geo",
-        "category": "chokepoint",
-        "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-        "category_en": "Shipping chokepoint threat",
-        "title": "US disables ship attempting to breach Iran blockade",
-        "severity": 85.0,
-        "score": 52.5,
-        "countries": [
-          "iran"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "Reuters (Google News)",
-          "bignewsnetwork.com",
-          "enca.com",
-          "euronews.com",
-          "hngn.com",
-          "jpost.com",
-          "manilatimes.net"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
         "last_seen": "2026-11-28T07:59:06Z",
         "is_local": false,
         "location": null,
@@ -3699,75 +3888,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:mobilization:e2e678a7ab": {
-        "id": "geo:mobilization:e2e678a7ab",
-        "pillar": "geo",
-        "category": "mobilization",
-        "category_th": "การเคลื่อนกำลังพล",
-        "category_en": "Military mobilisation",
-        "title": "Iraq reaches compromise with Kataib Hezbollah over armed group’s stronghold",
-        "severity": 45.0,
-        "score": 27.0,
-        "countries": [
-          "iraq",
-          "lebanon"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/11/19/iraq-reaches-compromise-with-kataib-hezbollah-over-armed-group-stronghold?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/11/19/iraq-reaches-compromise-with-kataib-hezbollah-over-armed-group-stronghold?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-19T20:45:23Z",
-        "last_seen": "2026-11-19T20:45:23Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:missile_strike:e2c2b01abc": {
-        "id": "geo:missile_strike:e2c2b01abc",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Ecuadorian fishermen sue Trump administration over drone strike",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/11/18/ecuadorian-fishermen-sue-trump-administration-over-drone-strike?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/11/18/ecuadorian-fishermen-sue-trump-administration-over-drone-strike?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-18T07:40:05Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:chokepoint:2ccc9c3da2": {
         "id": "geo:chokepoint:2ccc9c3da2",
         "pillar": "geo",
@@ -3799,42 +3919,6 @@
         ],
         "first_seen": "2026-11-17T08:04:10Z",
         "last_seen": "2026-11-17T08:04:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:chokepoint:ed9a73c4e5": {
-        "id": "geo:chokepoint:ed9a73c4e5",
-        "pillar": "geo",
-        "category": "chokepoint",
-        "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-        "category_en": "Shipping chokepoint threat",
-        "title": "IRAN SHOWDOWN : Trump Weighs Halting New Strikes Despite Israeli Pressure As U . S . Tightens Economic Blockade",
-        "severity": 85.0,
-        "score": 51.0,
-        "countries": [
-          "iran",
-          "israel"
-        ],
-        "sources": [
-          "theyeshivaworld.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.theyeshivaworld.com/news/israel-news/2623104/iran-showdown-trump-weighs-halting-new-strikes-despite-israeli-pressure-as-u-s-tightens-economic-blockade.html"
-        ],
-        "refs": [
-          {
-            "url": "https://www.theyeshivaworld.com/news/israel-news/2623104/iran-showdown-trump-weighs-halting-new-strikes-despite-israeli-pressure-as-u-s-tightens-economic-blockade.html",
-            "source": "theyeshivaworld.com"
-          }
-        ],
-        "link_sources": [
-          "theyeshivaworld.com"
-        ],
-        "first_seen": "2026-11-15T18:56:48Z",
-        "last_seen": "2026-11-15T18:56:48Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3871,7 +3955,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": true,
         "location": "สหรัฐฯ",
         "location_en": "US",
@@ -3906,7 +3990,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3942,7 +4026,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3975,7 +4059,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4008,7 +4092,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4041,7 +4125,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4074,7 +4158,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4107,7 +4191,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4140,7 +4224,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-19T20:45:23Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4173,7 +4257,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-19T20:45:23Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4206,7 +4290,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-19T20:45:23Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4239,7 +4323,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4272,7 +4356,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4305,7 +4389,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4338,7 +4422,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4371,7 +4455,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4404,7 +4488,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4437,7 +4521,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4470,7 +4554,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4503,7 +4587,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4536,7 +4620,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-29T20:39:50Z",
+        "last_seen": "2026-11-30T08:38:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -5079,86 +5163,50 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "bio_infra:outbreak:b8ab6557ad": {
-        "id": "bio_infra:outbreak:b8ab6557ad",
-        "pillar": "bio_infra",
-        "category": "outbreak",
-        "category_th": "การระบาดของโรค",
-        "category_en": "Disease outbreak",
-        "title": "Disease Outbreak News: Yellow fever - WHO African Region",
-        "severity": 25.0,
-        "score": 25.0,
-        "countries": [
-          "sahel",
-          "nigeria"
-        ],
-        "sources": [
-          "WHO DON"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624"
-        ],
-        "refs": [
-          {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624",
-            "source": "WHO DON"
-          }
-        ],
-        "link_sources": [
-          "WHO DON"
-        ],
-        "first_seen": "2026-11-09T22:28:51Z",
-        "last_seen": "2026-11-20T07:27:30Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     }
   },
   "last_valid": {
     "econ": {
-      "score": 38.6,
-      "as_of": "2026-11-29T20:39:50Z"
+      "score": 42.9,
+      "as_of": "2026-11-30T08:38:40Z"
     },
     "geo": {
-      "score": 63.3,
-      "as_of": "2026-11-29T20:39:50Z"
+      "score": 90.4,
+      "as_of": "2026-11-30T08:38:40Z"
     },
     "nat": {
-      "score": 17.3,
-      "as_of": "2026-11-29T20:39:50Z"
+      "score": 30.0,
+      "as_of": "2026-11-30T08:38:40Z"
     },
     "bio_infra": {
-      "score": 57.6,
-      "as_of": "2026-11-29T20:39:50Z"
+      "score": 57.5,
+      "as_of": "2026-11-30T08:38:40Z"
     }
   },
   "econ_indicators": {
     "vix": {
-      "last": 23.809999465942383,
-      "change_pct": -33.66,
-      "drawdown_pct": -33.66,
-      "last_date": "2026-11-27",
-      "as_of": "2026-11-29T20:39:50Z",
+      "last": 23.280000686645508,
+      "change_pct": -12.55,
+      "drawdown_pct": -35.14,
+      "last_date": "2026-11-30",
+      "as_of": "2026-11-30T08:38:40Z",
       "provider": "yfinance"
     },
     "brent": {
-      "last": 90.83999633789062,
-      "change_pct": -1.24,
-      "drawdown_pct": -23.24,
-      "last_date": "2026-11-27",
-      "as_of": "2026-11-29T20:39:50Z",
+      "last": 91.33999633789062,
+      "change_pct": -1.33,
+      "drawdown_pct": -22.82,
+      "last_date": "2026-11-30",
+      "as_of": "2026-11-30T08:38:40Z",
       "provider": "yfinance"
     },
     "gold": {
-      "last": 3668.5,
-      "change_pct": -0.46,
-      "drawdown_pct": -31.02,
-      "last_date": "2026-11-27",
-      "as_of": "2026-11-29T20:39:50Z",
+      "last": 3681.699951171875,
+      "change_pct": 4.73,
+      "drawdown_pct": -30.77,
+      "last_date": "2026-11-30",
+      "as_of": "2026-11-30T08:38:40Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -5166,7 +5214,7 @@
       "change_pct": 1.7,
       "drawdown_pct": -6.67,
       "last_date": "2026-11-27",
-      "as_of": "2026-11-29T20:39:50Z",
+      "as_of": "2026-11-30T08:38:40Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -5174,7 +5222,7 @@
       "change_pct": -2.81,
       "drawdown_pct": -38.59,
       "last_date": "2026-11-27",
-      "as_of": "2026-11-29T20:39:50Z",
+      "as_of": "2026-11-30T08:38:40Z",
       "provider": "yfinance"
     }
   },
@@ -5182,69 +5230,66 @@
     "source": "gemini",
     "model": "gemini-2.5-flash",
     "prompt_version": 4,
-    "events_hash": "216b23e80f8f8887",
+    "events_hash": "ad8e5e6421ee8bb9",
     "event_ids": [
       "bio_infra:high_consequence:08ddd752fb",
       "geo:chokepoint:73ae71ea05",
       "geo:chokepoint:c4e7ac099d",
-      "geo:energy_infra:8dfd5ff85f",
+      "geo:conflict:94149e0675",
       "geo:energy_infra:a59ee23b9a",
-      "geo:energy_infra:ec9f74ca51",
       "geo:missile_strike:04aaf49312",
-      "geo:missile_strike:0c5abc2fdb",
-      "geo:missile_strike:8dfd5ff85f",
-      "geo:missile_strike:fee3775c0e",
-      "geo:nuclear:2576c23d0e"
+      "geo:mobilization:94149e0675",
+      "usgs:us6000uee5"
     ],
-    "econ_score": 40.1,
+    "econ_score": 42.9,
     "summary": {
-      "executive_summary_th": "ความเสี่ยงทั่วโลกในปัจจุบันได้รับแรงผลักดันจากความตึงเครียดทางภูมิรัฐศาสตร์ที่ทวีความรุนแรงขึ้น โดยเฉพาะอย่างยิ่งภัยคุกคามต่อเส้นทางเดินเรือสำคัญและการโจมตีโครงสร้างพื้นฐานด้านพลังงานในหลายภูมิภาค นอกจากนี้ ความขัดแย้งที่ดำเนินอยู่และการระบาดของโรคใหม่ยังเป็นปัจจัยที่เพิ่มความไม่มั่นคงโดยรวม",
+      "executive_summary_th": "ความเสี่ยงเชิงระบบทั่วโลกส่วนใหญ่เกิดจากความตึงเครียดทางภูมิรัฐศาสตร์ที่ทวีความรุนแรงขึ้น โดยเฉพาะในตะวันออกกลางที่มีภัยคุกคามต่อเส้นทางเดินเรือสำคัญและการโจมตีโครงสร้างพื้นฐานด้านพลังงาน นอกจากนี้ ยังมีการระบาดของโรคติดต่อร้ายแรงหลายชนิดในหลายภูมิภาค",
       "early_warnings_th": [
         {
-          "title": "ความขัดแย้งทางภูมิรัฐศาสตร์ที่ทวีความรุนแรงขึ้นและความเสี่ยงด้านอุปทานพลังงาน",
-          "signal_strength": "ปานกลาง",
+          "title": "ความขัดแย้งทางภูมิรัฐศาสตร์ในตะวันออกกลางที่ทวีความรุนแรงขึ้น",
+          "signal_strength": "สูง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "มีการโจมตีโครงสร้างพื้นฐานด้านพลังงานหลายครั้งในรัสเซีย ยูเครน และซาอุดีอาระเบีย ควบคู่ไปกับภัยคุกคามต่อเส้นทางเดินเรือสำคัญ เช่น การปิดล้อมของอิหร่านและการปิดล้อมกาซา",
+          "evidence_summary": "CENTCOM ได้ทำลายเรือโดรนของ IRGC ที่พยายามวางทุ่นระเบิดในช่องแคบฮอร์มุซ ขณะที่มีการโจมตีโรงกลั่นน้ำมันในซาอุดีอาระเบีย และปากีสถานส่งกำลังทหารสนับสนุนซาอุดีอาระเบีย",
           "refs": [
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
+              "source": "jpost.com"
             },
             {
-              "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
+              "source": "ynetnews.com"
             },
             {
-              "url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm",
+              "source": "hngn.com"
             }
           ]
         },
         {
-          "title": "ความไม่มั่นคงในภูมิภาคที่แพร่หลายและการบาดเจ็บล้มตายของพลเรือน",
-          "signal_strength": "ปานกลาง",
+          "title": "ภัยคุกคามต่ออุปทานพลังงานและการเดินเรือทั่วโลก",
+          "signal_strength": "สูง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "การโจมตีทางทหารส่งผลให้มีพลเรือนเสียชีวิตในเมียนมาและกาซา ในขณะที่ความขัดแย้งในยูเครนและเยเมนยังคงดำเนินอยู่ และเกาหลีเหนือได้ประกาศเจตนาที่จะขยายการติดตั้งอาวุธนิวเคลียร์ทางยุทธวิธี",
+          "evidence_summary": "มีการทำลายเรือโดรนที่พยายามวางทุ่นระเบิดในช่องแคบฮอร์มุซ และการโจมตีโครงสร้างพื้นฐานด้านพลังงานในรัสเซีย ยูเครน และซาอุดีอาระเบีย",
           "refs": [
             {
-              "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
+              "source": "jpost.com"
             },
             {
-              "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
+              "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
+              "source": "ynetnews.com"
             },
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm",
+              "source": "hngn.com"
             }
           ]
         },
         {
-          "title": "การกลับมาของโรคที่มีผลกระทบรุนแรง",
+          "title": "การระบาดของโรคติดต่อร้ายแรง",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-3 เดือน",
-          "evidence_summary": "มีรายงานการระบาดใหม่ของโรคอีโบลาที่เกิดจากเชื้อไวรัส Bundibugyo, ไวรัสโปลิโอชนิดที่ 1 ที่กลายพันธุ์จากวัคซีน และโรคไข้ปวดข้อยุงลายในหลายประเทศ",
+          "evidence_summary": "มีการรายงานการระบาดของโรคอีโบลาที่เกิดจากเชื้อ Bundibugyo ในสาธารณรัฐประชาธิปไตยคองโก เคนยา และไนจีเรีย รวมถึงโปลิโอไวรัสในซีเรีย และชิคุนกุนยาในสวิตเซอร์แลนด์",
           "refs": [
             {
               "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
@@ -5262,56 +5307,56 @@
         }
       ],
       "local_notes_th": [
-        "มีการระบาดของไข้หวัดใหญ่ A(H5N1) ในสหรัฐอเมริกา",
-        "มีการระบาดของโรคทางเดินหายใจตะวันออกกลาง (MERS) ในกาตาร์"
+        "มีการรายงานการระบาดของไข้หวัดใหญ่ A(H5N1) ในสหรัฐอเมริกา",
+        "เกิดแผ่นดินไหวขนาด 7.4 ทางตะวันออกเฉียงใต้ของสถานี Attu รัฐอะแลสกา"
       ],
-      "executive_summary_en": "Global risk is currently driven by escalating geopolitical tensions, particularly concerning threats to shipping chokepoints and attacks on energy infrastructure in various regions. Additionally, ongoing conflicts and new disease outbreaks contribute to the overall instability.",
+      "executive_summary_en": "Global systemic risk is primarily driven by escalating geopolitical tensions, particularly in the Middle East with threats to shipping chokepoints and attacks on energy infrastructure. Concurrently, several high-consequence disease outbreaks are reported across multiple regions.",
       "early_warnings_en": [
         {
-          "title": "Escalating Geopolitical Conflicts and Energy Supply Risks",
-          "signal_strength": "ปานกลาง",
+          "title": "Escalating Geopolitical Conflict in the Middle East",
+          "signal_strength": "สูง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "Multiple attacks on energy infrastructure have occurred in Russia, Ukraine, and Saudi Arabia, alongside threats to critical shipping chokepoints such as the Iran blockade and the Gaza blockade.",
+          "evidence_summary": "CENTCOM destroyed an IRGC drone boat attempting to mine the Strait of Hormuz, while Saudi Arabian oil refineries were attacked, and Pakistan deployed troops to support Saudi Arabia.",
           "refs": [
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
+              "source": "jpost.com"
             },
             {
-              "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
+              "source": "ynetnews.com"
             },
             {
-              "url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm",
+              "source": "hngn.com"
             }
           ]
         },
         {
-          "title": "Widespread Regional Instability and Civilian Casualties",
-          "signal_strength": "ปานกลาง",
+          "title": "Threats to Global Energy Supply and Shipping",
+          "signal_strength": "สูง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "Military strikes have resulted in civilian deaths in Myanmar and Gaza, while ongoing conflicts in Ukraine and Yemen continue, and North Korea has stated its intention to widen the deployment of tactical nukes.",
+          "evidence_summary": "A drone boat attempting to mine the Strait of Hormuz was destroyed, and energy infrastructure in Russia, Ukraine, and Saudi Arabia was attacked.",
           "refs": [
             {
-              "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
+              "source": "jpost.com"
             },
             {
-              "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
+              "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
+              "source": "ynetnews.com"
             },
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm",
+              "source": "hngn.com"
             }
           ]
         },
         {
-          "title": "Resurgence of High-Consequence Diseases",
+          "title": "Resurgence of High-Consequence Disease Outbreaks",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-3 months",
-          "evidence_summary": "New outbreaks of Ebola disease caused by Bundibugyo virus, circulating vaccine-derived poliovirus type 1, and Chikungunya virus disease have been reported in various countries.",
+          "evidence_summary": "Ebola disease caused by Bundibugyo virus was reported in the Democratic Republic of the Congo, Kenya, and Nigeria, alongside poliovirus in the Syrian Arab Republic and Chikungunya virus disease in Switzerland.",
           "refs": [
             {
               "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
@@ -5330,11 +5375,11 @@
       ],
       "local_notes_en": [
         "Influenza A(H5N1) outbreak reported in the United States.",
-        "Middle East respiratory syndrome (MERS) outbreak reported in Qatar."
+        "A magnitude 7.4 earthquake occurred southeast of Attu Station, Alaska."
       ]
     },
-    "generated_at": "2026-11-28T20:15:54Z"
+    "generated_at": "2026-11-30T08:38:40Z"
   },
-  "updated_at": "2026-11-29T20:39:50Z",
+  "updated_at": "2026-11-30T08:38:40Z",
   "version": 1
 }
