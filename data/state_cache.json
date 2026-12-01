@@ -1,15 +1,51 @@
 {
   "active_events": {
     "geo": {
+      "geo:conflict:a034c515ad": {
+        "id": "geo:conflict:a034c515ad",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Russian tourist killed in South Africa hippo attack",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "russia",
+          "south africa"
+        ],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-01T02:29:37Z",
+        "last_seen": "2026-12-01T02:29:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
       "geo:chokepoint:73ae71ea05": {
         "id": "geo:chokepoint:73ae71ea05",
         "pillar": "geo",
         "category": "chokepoint",
         "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
         "category_en": "Shipping chokepoint threat",
-        "title": "CENTCOM destroys IRGC drone boat attempting to mine Strait of Hormuz",
+        "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
         "severity": 85.0,
-        "score": 85.0,
+        "score": 75.3,
         "countries": [
           "iran"
         ],
@@ -23,34 +59,161 @@
           "hngn.com",
           "jpost.com"
         ],
-        "article_count": 4,
+        "article_count": 1,
         "links": [
-          "https://www.jpost.com/middle-east/iran-news/article-916548",
-          "https://www.ynetnews.com/article/h1b1h9fjmx",
-          "https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm"
+          "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss"
         ],
         "refs": [
           {
-            "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
-            "source": "jpost.com"
-          },
-          {
-            "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
-            "source": "ynetnews.com"
-          },
-          {
-            "url": "https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm",
-            "source": "hngn.com"
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+            "source": "Al Jazeera"
           }
         ],
         "link_sources": [
-          "jpost.com",
-          "ynetnews.com",
-          "hngn.com",
-          "article.wn.com"
+          "Al Jazeera"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-12-01T02:29:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:f843cdaf4d": {
+        "id": "geo:conflict:f843cdaf4d",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "germany",
+          "ukraine",
+          "libya",
+          "baltics",
+          "russia"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-01T02:29:37Z",
+        "last_seen": "2026-12-01T02:29:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:38384a8522": {
+        "id": "geo:conflict:38384a8522",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "sudan"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-21T07:21:18Z",
+        "last_seen": "2026-12-01T02:29:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:fb2d232eda": {
+        "id": "geo:sanctions:fb2d232eda",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Singapore PM slams 'unjustified' US tariff hike to 20 percent - The Standard (HK)",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmVpTU1xMEU1eGNOR3dZWFdDQW9fSFNjQU9YVHB3bjlTcTR3MGNwdWVlX3NLVzJxYTFua0tOVEcxZDl0YVFOeVJXVFVyUUxTLWlFbTRkTG5zcFVwc2JwbmRXaElsckU2SFY1ZDB5ZmlGSHZ0X3VkVUMzU0Y1UjRiN29jMFpTWUVrYXlGUkhMbE85cXdOODJ3WFl1NzB3NnZQZm8tV0pmV3pBVFppNk5meA?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmVpTU1xMEU1eGNOR3dZWFdDQW9fSFNjQU9YVHB3bjlTcTR3MGNwdWVlX3NLVzJxYTFua0tOVEcxZDl0YVFOeVJXVFVyUUxTLWlFbTRkTG5zcFVwc2JwbmRXaElsckU2SFY1ZDB5ZmlGSHZ0X3VkVUMzU0Y1UjRiN29jMFpTWUVrYXlGUkhMbE85cXdOODJ3WFl1NzB3NnZQZm8tV0pmV3pBVFppNk5meA?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-01T02:29:37Z",
+        "last_seen": "2026-12-01T02:29:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:a343bcd08f": {
+        "id": "geo:sanctions:a343bcd08f",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "International Criminal Court meets under cloud of US sanctions - The Financial Express",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHdRRDhGdTFlU3ZkOVcybWpxTDVucHhvOW1qUDJhSWZWMlVIb2hnTTl1a1V1bWlvd05IeV8zb0Z0NDVaWUUzd1F6UTBrb1dHWE0wd3Buc182ank2T3prNnU1TGc4cTYwTk9peTB6d0xCeGtyR3VIcWRGa0ZVT0I1WnJ0TExSTjZXcWN6TC1fcEE5WTNjb1FHdG9kMG85dkFIR1RGQ21B?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHdRRDhGdTFlU3ZkOVcybWpxTDVucHhvOW1qUDJhSWZWMlVIb2hnTTl1a1V1bWlvd05IeV8zb0Z0NDVaWUUzd1F6UTBrb1dHWE0wd3Buc182ank2T3prNnU1TGc4cTYwTk9peTB6d0xCeGtyR3VIcWRGa0ZVT0I1WnJ0TExSTjZXcWN6TC1fcEE5WTNjb1FHdG9kMG85dkFIR1RGQ21B?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-01T02:29:37Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -1744,41 +1907,6 @@
           "BBC World"
         ],
         "first_seen": "2026-11-26T08:32:57Z",
-        "last_seen": "2026-11-26T08:32:57Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:38384a8522": {
-        "id": "geo:conflict:38384a8522",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "War and drought threaten livelihoods of Sudan’s farmers",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "sudan"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/features/2026/11/26/war-and-drought-threaten-livelihoods-of-sudans-farmers?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/features/2026/11/26/war-and-drought-threaten-livelihoods-of-sudans-farmers?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-21T07:21:18Z",
         "last_seen": "2026-11-26T08:32:57Z",
         "is_local": false,
         "location": null,
@@ -3955,7 +4083,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": true,
         "location": "สหรัฐฯ",
         "location_en": "US",
@@ -3990,7 +4118,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4026,7 +4154,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4059,7 +4187,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4071,20 +4199,20 @@
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+        "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
         "sources": [
           "CISA"
         ],
-        "article_count": 7,
+        "article_count": 8,
         "links": [
-          "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+          "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+            "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
             "source": "CISA"
           }
         ],
@@ -4092,73 +4220,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-11-30T08:38:40Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:534264dbdd": {
-        "id": "bio_infra:vuln_advisory:534264dbdd",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "AutomationDirect C-More EA9 Programming Software",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-30T08:38:40Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:3102d4d6bb": {
-        "id": "bio_infra:vuln_advisory:3102d4d6bb",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4191,19 +4253,19 @@
           "CISA"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:34bad3a386": {
-        "id": "bio_infra:vuln_advisory:34bad3a386",
+      "bio_infra:vuln_advisory:534264dbdd": {
+        "id": "bio_infra:vuln_advisory:534264dbdd",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "libumqtt",
+        "title": "AutomationDirect C-More EA9 Programming Software",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -4212,31 +4274,31 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-11-19T20:45:23Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "first_seen": "2026-11-24T22:33:48Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:a6b35719cf": {
-        "id": "bio_infra:vuln_advisory:a6b35719cf",
+      "bio_infra:vuln_advisory:3102d4d6bb": {
+        "id": "bio_infra:vuln_advisory:3102d4d6bb",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "Elecbrakes EB2, VM1, ELBC2000",
+        "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -4245,19 +4307,19 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-11-19T20:45:23Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "first_seen": "2026-11-24T22:33:48Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4290,52 +4352,19 @@
           "CISA"
         ],
         "first_seen": "2026-11-19T20:45:23Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:91d0f7b29d": {
-        "id": "bio_infra:vuln_advisory:91d0f7b29d",
+      "bio_infra:vuln_advisory:a6b35719cf": {
+        "id": "bio_infra:vuln_advisory:a6b35719cf",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "Siemens SIMATIC",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-30T08:38:40Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:27e2d5c84f": {
-        "id": "bio_infra:vuln_advisory:27e2d5c84f",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens ROS#",
+        "title": "Elecbrakes EB2, VM1, ELBC2000",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -4344,31 +4373,31 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "first_seen": "2026-11-19T20:45:23Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:402cd71416": {
-        "id": "bio_infra:vuln_advisory:402cd71416",
+      "bio_infra:vuln_advisory:34bad3a386": {
+        "id": "bio_infra:vuln_advisory:34bad3a386",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "Siemens Simcenter Femap",
+        "title": "libumqtt",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -4377,118 +4406,19 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-30T08:38:40Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:4e4b97cee4": {
-        "id": "bio_infra:vuln_advisory:4e4b97cee4",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens RUGGEDCOM APE1808",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-30T08:38:40Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:e930a801e6": {
-        "id": "bio_infra:vuln_advisory:e930a801e6",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens meta-iot2050",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-30T08:38:40Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:e35a2ad0dc": {
-        "id": "bio_infra:vuln_advisory:e35a2ad0dc",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens Industrial Software Products",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "first_seen": "2026-11-19T20:45:23Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4521,73 +4451,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-11-30T08:38:40Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:1f8e3e19e1": {
-        "id": "bio_infra:vuln_advisory:1f8e3e19e1",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-30T08:38:40Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:6af065c6fa": {
-        "id": "bio_infra:vuln_advisory:6af065c6fa",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens Mendix Studio Pro",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4620,7 +4484,271 @@
           "CISA"
         ],
         "first_seen": "2026-11-17T21:02:38Z",
-        "last_seen": "2026-11-30T08:38:40Z",
+        "last_seen": "2026-12-01T02:29:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:6af065c6fa": {
+        "id": "bio_infra:vuln_advisory:6af065c6fa",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens Mendix Studio Pro",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-11-17T21:02:38Z",
+        "last_seen": "2026-12-01T02:29:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:1f8e3e19e1": {
+        "id": "bio_infra:vuln_advisory:1f8e3e19e1",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-11-17T21:02:38Z",
+        "last_seen": "2026-12-01T02:29:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:4e4b97cee4": {
+        "id": "bio_infra:vuln_advisory:4e4b97cee4",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens RUGGEDCOM APE1808",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-11-17T21:02:38Z",
+        "last_seen": "2026-12-01T02:29:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:e35a2ad0dc": {
+        "id": "bio_infra:vuln_advisory:e35a2ad0dc",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens Industrial Software Products",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-11-18T07:40:05Z",
+        "last_seen": "2026-12-01T02:29:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:e930a801e6": {
+        "id": "bio_infra:vuln_advisory:e930a801e6",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens meta-iot2050",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-11-17T21:02:38Z",
+        "last_seen": "2026-12-01T02:29:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:a9f59f1f13": {
+        "id": "bio_infra:vuln_advisory:a9f59f1f13",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens SIMATIC WinCC",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-01T02:29:37Z",
+        "last_seen": "2026-12-01T02:29:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:402cd71416": {
+        "id": "bio_infra:vuln_advisory:402cd71416",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens Simcenter Femap",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-11-17T21:02:38Z",
+        "last_seen": "2026-12-01T02:29:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:27e2d5c84f": {
+        "id": "bio_infra:vuln_advisory:27e2d5c84f",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens ROS#",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-11-17T21:02:38Z",
+        "last_seen": "2026-12-01T02:29:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -5168,61 +5296,61 @@
   },
   "last_valid": {
     "econ": {
-      "score": 42.9,
-      "as_of": "2026-11-30T08:38:40Z"
+      "score": 37.8,
+      "as_of": "2026-12-01T02:29:37Z"
     },
     "geo": {
-      "score": 90.4,
-      "as_of": "2026-11-30T08:38:40Z"
+      "score": 83.4,
+      "as_of": "2026-12-01T02:29:37Z"
     },
     "nat": {
       "score": 30.0,
-      "as_of": "2026-11-30T08:38:40Z"
+      "as_of": "2026-12-01T02:29:37Z"
     },
     "bio_infra": {
-      "score": 57.5,
-      "as_of": "2026-11-30T08:38:40Z"
+      "score": 57.3,
+      "as_of": "2026-12-01T02:29:37Z"
     }
   },
   "econ_indicators": {
     "vix": {
-      "last": 23.280000686645508,
-      "change_pct": -12.55,
-      "drawdown_pct": -35.14,
+      "last": 21.959999084472656,
+      "change_pct": -17.51,
+      "drawdown_pct": -38.81,
       "last_date": "2026-11-30",
-      "as_of": "2026-11-30T08:38:40Z",
+      "as_of": "2026-12-01T02:29:37Z",
       "provider": "yfinance"
     },
     "brent": {
-      "last": 91.33999633789062,
-      "change_pct": -1.33,
-      "drawdown_pct": -22.82,
+      "last": 88.51000213623047,
+      "change_pct": -4.39,
+      "drawdown_pct": -25.21,
       "last_date": "2026-11-30",
-      "as_of": "2026-11-30T08:38:40Z",
+      "as_of": "2026-12-01T02:29:37Z",
       "provider": "yfinance"
     },
     "gold": {
-      "last": 3681.699951171875,
-      "change_pct": 4.73,
-      "drawdown_pct": -30.77,
+      "last": 3628.39990234375,
+      "change_pct": 3.21,
+      "drawdown_pct": -31.78,
       "last_date": "2026-11-30",
-      "as_of": "2026-11-30T08:38:40Z",
+      "as_of": "2026-12-01T02:29:37Z",
       "provider": "yfinance"
     },
     "spx": {
-      "last": 7297.490234375,
-      "change_pct": 1.7,
-      "drawdown_pct": -6.67,
-      "last_date": "2026-11-27",
-      "as_of": "2026-11-30T08:38:40Z",
+      "last": 7344.72998046875,
+      "change_pct": 6.29,
+      "drawdown_pct": -6.06,
+      "last_date": "2026-11-30",
+      "as_of": "2026-12-01T02:29:37Z",
       "provider": "yfinance"
     },
     "soxx": {
-      "last": 134.07000732421875,
-      "change_pct": -2.81,
-      "drawdown_pct": -38.59,
-      "last_date": "2026-11-27",
-      "as_of": "2026-11-30T08:38:40Z",
+      "last": 137.91000366210938,
+      "change_pct": 11.76,
+      "drawdown_pct": -36.84,
+      "last_date": "2026-11-30",
+      "as_of": "2026-12-01T02:29:37Z",
       "provider": "yfinance"
     }
   },
@@ -5230,66 +5358,65 @@
     "source": "gemini",
     "model": "gemini-2.5-flash",
     "prompt_version": 4,
-    "events_hash": "ad8e5e6421ee8bb9",
+    "events_hash": "6a7d469abe311bf2",
     "event_ids": [
       "bio_infra:high_consequence:08ddd752fb",
       "geo:chokepoint:73ae71ea05",
       "geo:chokepoint:c4e7ac099d",
-      "geo:conflict:94149e0675",
       "geo:energy_infra:a59ee23b9a",
       "geo:missile_strike:04aaf49312",
       "geo:mobilization:94149e0675",
       "usgs:us6000uee5"
     ],
-    "econ_score": 42.9,
+    "econ_score": 37.8,
     "summary": {
-      "executive_summary_th": "ความเสี่ยงเชิงระบบทั่วโลกส่วนใหญ่เกิดจากความตึงเครียดทางภูมิรัฐศาสตร์ที่ทวีความรุนแรงขึ้น โดยเฉพาะในตะวันออกกลางที่มีภัยคุกคามต่อเส้นทางเดินเรือสำคัญและการโจมตีโครงสร้างพื้นฐานด้านพลังงาน นอกจากนี้ ยังมีการระบาดของโรคติดต่อร้ายแรงหลายชนิดในหลายภูมิภาค",
+      "executive_summary_th": "ความเสี่ยงเชิงระบบทั่วโลกส่วนใหญ่เกิดจากความตึงเครียดทางภูมิรัฐศาสตร์ที่ทวีความรุนแรงขึ้น รวมถึงภัยคุกคามต่อเส้นทางเดินเรือสำคัญและการระดมกำลังทหารในตะวันออกกลาง ควบคู่ไปกับการโจมตีโครงสร้างพื้นฐานด้านพลังงานอย่างต่อเนื่อง แม้ว่าตลาดหุ้นบางแห่งจะฟื้นตัว แต่ราคาทองคำที่สูงขึ้นบ่งชี้ถึงความไม่แน่นอนของตลาดที่ซ่อนอยู่",
       "early_warnings_th": [
         {
-          "title": "ความขัดแย้งทางภูมิรัฐศาสตร์ในตะวันออกกลางที่ทวีความรุนแรงขึ้น",
+          "title": "ความตึงเครียดทางภูมิรัฐศาสตร์ที่ทวีความรุนแรงขึ้นและภัยคุกคามต่อเส้นทางเดินเรือ",
           "signal_strength": "สูง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "CENTCOM ได้ทำลายเรือโดรนของ IRGC ที่พยายามวางทุ่นระเบิดในช่องแคบฮอร์มุซ ขณะที่มีการโจมตีโรงกลั่นน้ำมันในซาอุดีอาระเบีย และปากีสถานส่งกำลังทหารสนับสนุนซาอุดีอาระเบีย",
+          "evidence_summary": "อิหร่านประกาศจะใช้มาตรการทางเรือใหม่เพื่อตอบโต้การปิดล้อมของสหรัฐฯ ในขณะที่ปากีสถานส่งทหารสนับสนุนซาอุดีอาระเบีย และเกาหลีเหนือกล่าวว่าจะขยายการติดตั้งอาวุธนิวเคลียร์ทางยุทธวิธี",
           "refs": [
             {
-              "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
-              "source": "jpost.com"
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+              "source": "Al Jazeera"
             },
             {
-              "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
-              "source": "ynetnews.com"
+              "url": "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says",
+              "source": "straitstimes.com"
             },
             {
-              "url": "https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm",
-              "source": "hngn.com"
+              "url": "http://www.thejakartapost.com/world/2026/11/29/pakistan-deploys-troops-in-saudi-arabia",
+              "source": "thejakartapost.com"
             }
           ]
         },
         {
-          "title": "ภัยคุกคามต่ออุปทานพลังงานและการเดินเรือทั่วโลก",
-          "signal_strength": "สูง",
+          "title": "การโจมตีโครงสร้างพื้นฐานด้านพลังงานอย่างต่อเนื่อง",
+          "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "มีการทำลายเรือโดรนที่พยายามวางทุ่นระเบิดในช่องแคบฮอร์มุซ และการโจมตีโครงสร้างพื้นฐานด้านพลังงานในรัสเซีย ยูเครน และซาอุดีอาระเบีย",
+          "evidence_summary": "รัสเซียและยูเครนโจมตีโครงสร้างพื้นฐานด้านพลังงาน ในขณะที่กลุ่มกบฏฮูตีโจมตีโรงกลั่นน้ำมันและโครงสร้างพื้นฐานด้านพลังงานของซาอุดีอาระเบีย",
           "refs": [
             {
-              "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
-              "source": "jpost.com"
+              "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+              "source": "Al Jazeera"
             },
             {
-              "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
-              "source": "ynetnews.com"
+              "url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss",
+              "source": "Al Jazeera"
             },
             {
-              "url": "https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm",
-              "source": "hngn.com"
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYmM3d1JkLW9CSkVNX0s4T2Y5Uy1NN0RaVnJNQXBWZHhUQW5zTUZsRFB5ZDJycWdxb3poUVFaeHFlZ3FKWnpyUXJwMDczdGpPSGUyS0hhMTk2b0JuSFRxZHl2OE52aUtCaXB2UFZJYWZQaVROQnUwcXdza01wbWNWNnlpRHRMU2t6eGo4QzZBblJiTk5ycU90bTUtUFotWlV4R1JmSjl3X2Z5UUdHdERaYlNDWUs?oc=5",
+              "source": "Reuters (Google News)"
             }
           ]
         },
         {
-          "title": "การระบาดของโรคติดต่อร้ายแรง",
+          "title": "การระบาดของโรคทั่วโลก",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-3 เดือน",
-          "evidence_summary": "มีการรายงานการระบาดของโรคอีโบลาที่เกิดจากเชื้อ Bundibugyo ในสาธารณรัฐประชาธิปไตยคองโก เคนยา และไนจีเรีย รวมถึงโปลิโอไวรัสในซีเรีย และชิคุนกุนยาในสวิตเซอร์แลนด์",
+          "evidence_summary": "มีรายงานการระบาดของโรคอีโบลาในสาธารณรัฐประชาธิปไตยคองโก เคนยา และไนจีเรีย รวมถึงโปลิโอในซีเรีย และชิคุนกุนยาในสวิตเซอร์แลนด์",
           "refs": [
             {
               "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
@@ -5307,56 +5434,56 @@
         }
       ],
       "local_notes_th": [
-        "มีการรายงานการระบาดของไข้หวัดใหญ่ A(H5N1) ในสหรัฐอเมริกา",
-        "เกิดแผ่นดินไหวขนาด 7.4 ทางตะวันออกเฉียงใต้ของสถานี Attu รัฐอะแลสกา"
+        "มีรายงานข่าวการระบาดของไข้หวัดนก H5N1 ในสหรัฐอเมริกา",
+        "เกิดแผ่นดินไหวขนาด 7.4 ทางตะวันออกเฉียงใต้ของสถานีอัตตู รัฐอะแลสกา"
       ],
-      "executive_summary_en": "Global systemic risk is primarily driven by escalating geopolitical tensions, particularly in the Middle East with threats to shipping chokepoints and attacks on energy infrastructure. Concurrently, several high-consequence disease outbreaks are reported across multiple regions.",
+      "executive_summary_en": "Global systemic risk is primarily driven by escalating geopolitical tensions, including threats to shipping chokepoints and military mobilizations in the Middle East, alongside persistent attacks on energy infrastructure. While some equity markets show recovery, the rise in gold prices indicates underlying market uncertainty.",
       "early_warnings_en": [
         {
-          "title": "Escalating Geopolitical Conflict in the Middle East",
+          "title": "Escalating Geopolitical Tensions and Chokepoint Threats",
           "signal_strength": "สูง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "CENTCOM destroyed an IRGC drone boat attempting to mine the Strait of Hormuz, while Saudi Arabian oil refineries were attacked, and Pakistan deployed troops to support Saudi Arabia.",
+          "evidence_summary": "Iran vows new naval steps to counter the US blockade, while Pakistan deploys troops to support Saudi Arabia, and North Korea states it will widen the deployment of tactical nukes.",
           "refs": [
             {
-              "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
-              "source": "jpost.com"
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+              "source": "Al Jazeera"
             },
             {
-              "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
-              "source": "ynetnews.com"
+              "url": "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says",
+              "source": "straitstimes.com"
             },
             {
-              "url": "https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm",
-              "source": "hngn.com"
+              "url": "http://www.thejakartapost.com/world/2026/11/29/pakistan-deploys-troops-in-saudi-arabia",
+              "source": "thejakartapost.com"
             }
           ]
         },
         {
-          "title": "Threats to Global Energy Supply and Shipping",
-          "signal_strength": "สูง",
+          "title": "Persistent Attacks on Energy Infrastructure",
+          "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "A drone boat attempting to mine the Strait of Hormuz was destroyed, and energy infrastructure in Russia, Ukraine, and Saudi Arabia was attacked.",
+          "evidence_summary": "Russia and Ukraine strike energy infrastructure, while Houthi rebels attack Saudi Arabia's oil refinery and energy infrastructure.",
           "refs": [
             {
-              "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
-              "source": "jpost.com"
+              "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+              "source": "Al Jazeera"
             },
             {
-              "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
-              "source": "ynetnews.com"
+              "url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss",
+              "source": "Al Jazeera"
             },
             {
-              "url": "https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm",
-              "source": "hngn.com"
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYmM3d1JkLW9CSkVNX0s4T2Y5Uy1NN0RaVnJNQXBWZHhUQW5zTUZsRFB5ZDJycWdxb3poUVFaeHFlZ3FKWnpyUXJwMDczdGpPSGUyS0hhMTk2b0JuSFRxZHl2OE52aUtCaXB2UFZJYWZQaVROQnUwcXdza01wbWNWNnlpRHRMU2t6eGo4QzZBblJiTk5ycU90bTUtUFotWlV4R1JmSjl3X2Z5UUdHdERaYlNDWUs?oc=5",
+              "source": "Reuters (Google News)"
             }
           ]
         },
         {
-          "title": "Resurgence of High-Consequence Disease Outbreaks",
+          "title": "Global Disease Outbreaks",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-3 months",
-          "evidence_summary": "Ebola disease caused by Bundibugyo virus was reported in the Democratic Republic of the Congo, Kenya, and Nigeria, alongside poliovirus in the Syrian Arab Republic and Chikungunya virus disease in Switzerland.",
+          "evidence_summary": "Ebola outbreaks are reported in the Democratic Republic of the Congo, Kenya, and Nigeria, alongside poliovirus in Syria and Chikungunya in Switzerland.",
           "refs": [
             {
               "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
@@ -5374,12 +5501,12 @@
         }
       ],
       "local_notes_en": [
-        "Influenza A(H5N1) outbreak reported in the United States.",
+        "News reports indicate an outbreak of Influenza A(H5N1) in the United States of America.",
         "A magnitude 7.4 earthquake occurred southeast of Attu Station, Alaska."
       ]
     },
-    "generated_at": "2026-11-30T08:38:40Z"
+    "generated_at": "2026-12-01T02:29:37Z"
   },
-  "updated_at": "2026-11-30T08:38:40Z",
+  "updated_at": "2026-12-01T02:29:37Z",
   "version": 1
 }
