@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T02:29:37Z",
-  "global_score": 66,
+  "generated_at": "2026-12-02T02:55:59Z",
+  "global_score": 55,
   "band": {
     "key": "high",
     "min": 46,
@@ -11,18 +11,18 @@
     "color": "orange"
   },
   "formula": {
-    "base": 55.52,
-    "boost": 10.14,
+    "base": 50.6,
+    "boost": 4.05,
     "cross_confirmed": true,
-    "max1": 83.4,
-    "max2": 57.3,
+    "max1": 76.1,
+    "max2": 57.0,
     "max1_pillar": "geo"
   },
   "pillars": {
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 37.8,
+      "score": 31.2,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -35,51 +35,51 @@
           "key": "vix",
           "label_th": "ดัชนีความผันผวน VIX",
           "label_en": "VIX volatility index",
-          "value": 21.96,
+          "value": 19.26,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "-17.5% (5 วันทำการ)",
-          "hint_en": "-17.5% (5 trading days)"
+          "hint": "-26.9% (5 วันทำการ)",
+          "hint_en": "-26.9% (5 trading days)"
         },
         {
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 88.51,
+          "value": 92.36,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
-          "hint": "-4.4% (5 วันทำการ)",
-          "hint_en": "-4.4% (5 trading days)"
+          "hint": "+3.4% (5 วันทำการ)",
+          "hint_en": "+3.4% (5 trading days)"
         },
         {
           "key": "gold",
           "label_th": "ทองคำ (Safe Haven)",
           "label_en": "Gold (safe haven)",
-          "value": 3628.4,
+          "value": 3607.9,
           "unit": "USD/ออนซ์",
           "unit_en": "USD/oz",
-          "hint": "+3.2% (5 วันทำการ)",
-          "hint_en": "+3.2% (5 trading days)"
+          "hint": "-1.2% (5 วันทำการ)",
+          "hint_en": "-1.2% (5 trading days)"
         },
         {
           "key": "spx",
           "label_th": "ดัชนี S&P 500",
           "label_en": "S&P 500 index",
-          "value": 7344.73,
+          "value": 7404.2,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "+6.3% (5 วันทำการ)",
-          "hint_en": "+6.3% (5 trading days)"
+          "hint": "+2.3% (5 วันทำการ)",
+          "hint_en": "+2.3% (5 trading days)"
         },
         {
           "key": "soxx",
           "label_th": "ดัชนีเซมิคอนดักเตอร์ SOXX",
           "label_en": "SOXX semiconductor ETF",
-          "value": 137.91,
+          "value": 144.86,
           "unit": "USD",
           "unit_en": "USD",
-          "hint": "+11.8% (5 วันทำการ)",
-          "hint_en": "+11.8% (5 trading days)"
+          "hint": "+3.3% (5 วันทำการ)",
+          "hint_en": "+3.3% (5 trading days)"
         }
       ],
       "indicators": [
@@ -91,12 +91,12 @@
           "unit_en": "pts",
           "ticker": "^VIX",
           "weight": 0.3,
-          "value": 21.96,
-          "change_pct": -17.51,
-          "drawdown_pct": -38.81,
-          "score": 37.8,
+          "value": 19.26,
+          "change_pct": -26.93,
+          "drawdown_pct": -46.34,
+          "score": 27.0,
           "status": "ok",
-          "last_date": "2026-11-30",
+          "last_date": "2026-12-01",
           "provider": "yfinance"
         },
         {
@@ -107,12 +107,12 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 88.51,
-          "change_pct": -4.39,
-          "drawdown_pct": -25.21,
-          "score": 28.2,
+          "value": 92.36,
+          "change_pct": 3.35,
+          "drawdown_pct": -21.96,
+          "score": 33.0,
           "status": "ok",
-          "last_date": "2026-11-30",
+          "last_date": "2026-12-01",
           "provider": "yfinance"
         },
         {
@@ -123,12 +123,12 @@
           "unit_en": "USD/oz",
           "ticker": "GC=F",
           "weight": 0.1,
-          "value": 3628.4,
-          "change_pct": 3.21,
-          "drawdown_pct": -31.78,
-          "score": 35.2,
+          "value": 3607.9,
+          "change_pct": -1.19,
+          "drawdown_pct": -32.16,
+          "score": 5.0,
           "status": "ok",
-          "last_date": "2026-11-30",
+          "last_date": "2026-12-01",
           "provider": "yfinance"
         },
         {
@@ -139,12 +139,12 @@
           "unit_en": "pts",
           "ticker": "^GSPC",
           "weight": 0.2,
-          "value": 7344.73,
-          "change_pct": 6.29,
-          "drawdown_pct": -6.06,
-          "score": 16.5,
+          "value": 7404.2,
+          "change_pct": 2.31,
+          "drawdown_pct": -5.3,
+          "score": 13.6,
           "status": "ok",
-          "last_date": "2026-11-30",
+          "last_date": "2026-12-01",
           "provider": "yfinance"
         },
         {
@@ -155,12 +155,12 @@
           "unit_en": "USD",
           "ticker": "SOXX",
           "weight": 0.15,
-          "value": 137.91,
-          "change_pct": 11.76,
-          "drawdown_pct": -36.84,
-          "score": 83.7,
+          "value": 144.86,
+          "change_pct": 3.31,
+          "drawdown_pct": -33.65,
+          "score": 77.3,
           "status": "ok",
-          "last_date": "2026-11-30",
+          "last_date": "2026-12-01",
           "provider": "yfinance"
         }
       ],
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 83.4,
+      "score": 76.1,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -185,7 +185,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
           "severity": 85.0,
-          "score": 75.3,
+          "score": 63.8,
           "countries": [
             "iran"
           ],
@@ -220,6 +220,58 @@
           "raw_score": null
         },
         {
+          "id": "geo:missile_strike:a59ee23b9a",
+          "pillar": "geo",
+          "category": "missile_strike",
+          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+          "category_en": "Air / missile strikes",
+          "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+          "severity": 55.0,
+          "score": 44.0,
+          "countries": [
+            "russia",
+            "ukraine",
+            "turkey",
+            "united states",
+            "nato"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "BBC World",
+            "Reuters (Google News)",
+            "dailyadvance.com",
+            "durangoherald.com",
+            "moneycontrol.com",
+            "news.az",
+            "timesofindia.indiatimes.com"
+          ],
+          "article_count": 2,
+          "links": [
+            "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+            "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s?traffic_source=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ],
+          "link_sources": [
+            "BBC World",
+            "Al Jazeera"
+          ],
+          "first_seen": "2026-11-02T06:11:14Z",
+          "last_seen": "2026-12-02T02:55:59Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
           "id": "geo:mobilization:94149e0675",
           "pillar": "geo",
           "category": "mobilization",
@@ -227,7 +279,7 @@
           "category_en": "Military mobilisation",
           "title": "Pakistan deploys troops in Saudi Arabia , army says",
           "severity": 45.0,
-          "score": 39.9,
+          "score": 33.8,
           "countries": [
             "pakistan",
             "saudi arabia"
@@ -273,6 +325,42 @@
           "raw_score": null
         },
         {
+          "id": "geo:missile_strike:30ba934482",
+          "pillar": "geo",
+          "category": "missile_strike",
+          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+          "category_en": "Air / missile strikes",
+          "title": "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters",
+          "severity": 55.0,
+          "score": 33.0,
+          "countries": [
+            "uae",
+            "india"
+          ],
+          "sources": [
+            "Reuters (Google News)"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmdiUmpQQzdwS2h3WHhiekJwRUJ6c3RxanQ2ZkxGTVpuRTdJVzBNMDJkRnNIdHZfZU1Eb3l6ajlsQXZ0RW5lcWYyaWFSZXQ0bkdVbmYteEVNRDRkZ1VFMkN2alRRRUMyWm5XQUpQWEZ3WjlTQ3ZiQU9NV3dMbnpDWFR2WTdrbXFqeEVJd1A4UmZQQlgwaDhHYjR0WXFueVVRbWtUQ05Ia013ZDJOSmxJUg?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmdiUmpQQzdwS2h3WHhiekJwRUJ6c3RxanQ2ZkxGTVpuRTdJVzBNMDJkRnNIdHZfZU1Eb3l6ajlsQXZ0RW5lcWYyaWFSZXQ0bkdVbmYteEVNRDRkZ1VFMkN2alRRRUMyWm5XQUpQWEZ3WjlTQ3ZiQU9NV3dMbnpDWFR2WTdrbXFqeEVJd1A4UmZQQlgwaDhHYjR0WXFueVVRbWtUQ05Ia013ZDJOSmxJUg?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-12-02T02:55:59Z",
+          "last_seen": "2026-12-02T02:55:59Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
           "id": "geo:missile_strike:04aaf49312",
           "pillar": "geo",
           "category": "missile_strike",
@@ -280,7 +368,7 @@
           "category_en": "Air / missile strikes",
           "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
           "severity": 55.0,
-          "score": 36.0,
+          "score": 30.5,
           "countries": [
             "myanmar"
           ],
@@ -313,97 +401,6 @@
           "location": null,
           "location_en": null,
           "raw_score": null
-        },
-        {
-          "id": "geo:chokepoint:c4e7ac099d",
-          "pillar": "geo",
-          "category": "chokepoint",
-          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-          "category_en": "Shipping chokepoint threat",
-          "title": "WHO chief calls on U . S . to lift oil blockade on Cuba , citing health impact",
-          "severity": 85.0,
-          "score": 33.5,
-          "countries": [
-            "cuba"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "dominicanrepublicpost.com",
-            "en.shafaqna.com",
-            "freemalaysiatoday.com",
-            "grenadachronicle.com",
-            "japantoday.com",
-            "spokesman.com"
-          ],
-          "article_count": 7,
-          "links": [
-            "https://japantoday.com/category/world/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba-citing-health-impact",
-            "https://www.freemalaysiatoday.com/category/world/2026/11/25/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba-citing-health-impact",
-            "https://www.spokesman.com/stories/2026/nov/24/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba/"
-          ],
-          "refs": [
-            {
-              "url": "https://japantoday.com/category/world/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba-citing-health-impact",
-              "source": "japantoday.com"
-            },
-            {
-              "url": "https://www.freemalaysiatoday.com/category/world/2026/11/25/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba-citing-health-impact",
-              "source": "freemalaysiatoday.com"
-            },
-            {
-              "url": "https://www.spokesman.com/stories/2026/nov/24/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba/",
-              "source": "spokesman.com"
-            }
-          ],
-          "link_sources": [
-            "japantoday.com",
-            "freemalaysiatoday.com",
-            "spokesman.com",
-            "en.shafaqna.com",
-            "dominicanrepublicpost.com"
-          ],
-          "first_seen": "2026-11-25T08:47:06Z",
-          "last_seen": "2026-11-25T08:47:06Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "geo:energy_infra:a59ee23b9a",
-          "pillar": "geo",
-          "category": "energy_infra",
-          "category_th": "การโจมตีโครงสร้างพื้นฐานพลังงาน",
-          "category_en": "Attack on energy infrastructure",
-          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-          "severity": 75.0,
-          "score": 31.2,
-          "countries": [
-            "russia",
-            "ukraine"
-          ],
-          "sources": [
-            "Al Jazeera"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
-          ],
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-              "source": "Al Jazeera"
-            }
-          ],
-          "link_sources": [
-            "Al Jazeera"
-          ],
-          "first_seen": "2026-11-28T20:15:54Z",
-          "last_seen": "2026-11-28T20:15:54Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
         }
       ],
       "metrics": [
@@ -411,7 +408,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 110,
+          "value": 107,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -421,7 +418,7 @@
           "key": "new_events",
           "label_th": "เหตุการณ์ใหม่รอบนี้",
           "label_en": "New events this run",
-          "value": 0,
+          "value": 1,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -431,11 +428,11 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 92,
+          "value": 99,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 6 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 6 event clusters"
+          "hint": "ยุบรวมเหลือ 7 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 7 event clusters"
         }
       ]
     },
@@ -455,7 +452,7 @@
           "key": "quakes",
           "label_th": "แผ่นดินไหว M6.0+ (7 วัน)",
           "label_en": "M6.0+ earthquakes (7 days)",
-          "value": 5,
+          "value": 4,
           "unit": "ครั้ง",
           "unit_en": "quakes",
           "hint": null,
@@ -485,7 +482,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 105,
+          "value": 101,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -496,7 +493,7 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 57.3,
+      "score": 57.0,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -534,7 +531,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-01T02:29:37Z",
+          "last_seen": "2026-12-02T02:55:59Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -569,7 +566,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-11-24T22:33:48Z",
-          "last_seen": "2026-12-01T02:29:37Z",
+          "last_seen": "2026-12-02T02:55:59Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -583,7 +580,7 @@
           "category_en": "Disease outbreak",
           "title": "Disease Outbreak News: Chikungunya virus disease - Switzerland",
           "severity": 25.0,
-          "score": 25.0,
+          "score": 21.2,
           "countries": [],
           "sources": [
             "WHO DON"
@@ -616,7 +613,7 @@
           "category_en": "Actual cyber incident",
           "title": "Cyberattack on SAT administrator College Board exposed user data, organization says - Reuters",
           "severity": 40.0,
-          "score": 19.6,
+          "score": 16.6,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -649,7 +646,7 @@
           "category_en": "Actual cyber incident",
           "title": "Hackers breach US Air Force Cloud One platform, media reports - CGTN",
           "severity": 40.0,
-          "score": 18.0,
+          "score": 15.2,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -700,7 +697,7 @@
           "key": "advisories",
           "label_th": "ประกาศช่องโหว่ทั่วไป",
           "label_en": "Routine vulnerability advisories",
-          "value": 17,
+          "value": 10,
           "unit": "รายการ",
           "unit_en": "items",
           "hint": null,
@@ -714,8 +711,8 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 83.4,
-      "contribution": 39.3,
+      "score": 76.1,
+      "contribution": 30.7,
       "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
       "headline_en": "Shipping chokepoint threat: Iran war live: Iran vows new naval steps to counter US blockade ‘soon’"
     },
@@ -723,159 +720,125 @@
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 37.8,
-      "contribution": 13.2,
-      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 137.91 USD",
-      "headline_en": "SOXX semiconductor ETF 137.91 USD"
+      "score": 31.2,
+      "contribution": 10.9,
+      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 144.86 USD",
+      "headline_en": "SOXX semiconductor ETF 144.86 USD"
     },
     {
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 57.3,
-      "contribution": 8.6,
+      "score": 57.0,
+      "contribution": 8.5,
       "headline": "โรคติดต่อร้ายแรง: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
       "headline_en": "High-consequence disease: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria"
     }
   ],
   "summary": {
-    "executive_summary_th": "ความเสี่ยงเชิงระบบทั่วโลกส่วนใหญ่เกิดจากความตึงเครียดทางภูมิรัฐศาสตร์ที่ทวีความรุนแรงขึ้น รวมถึงภัยคุกคามต่อเส้นทางเดินเรือสำคัญและการระดมกำลังทหารในตะวันออกกลาง ควบคู่ไปกับการโจมตีโครงสร้างพื้นฐานด้านพลังงานอย่างต่อเนื่อง แม้ว่าตลาดหุ้นบางแห่งจะฟื้นตัว แต่ราคาทองคำที่สูงขึ้นบ่งชี้ถึงความไม่แน่นอนของตลาดที่ซ่อนอยู่",
+    "executive_summary_th": "ความเสี่ยงทั่วโลกขับเคลื่อนโดยความตึงเครียดทางภูมิรัฐศาสตร์ การปิดล้อมทางทะเล และการโจมตีโครงสร้างพื้นฐานด้านพลังงาน ในขณะที่ตลาดการเงินแสดงความผันผวนของดัชนี VIX ที่ลดลงและราคาน้ำมันดิบ Brent ที่ปรับตัวสูงขึ้น",
     "early_warnings_th": [
       {
-        "title": "ความตึงเครียดทางภูมิรัฐศาสตร์ที่ทวีความรุนแรงขึ้นและภัยคุกคามต่อเส้นทางเดินเรือ",
+        "title": "ภัยคุกคามการปิดล้อมทางทะเลและความตึงเครียดของอิหร่าน",
         "signal_strength": "สูง",
         "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "อิหร่านประกาศจะใช้มาตรการทางเรือใหม่เพื่อตอบโต้การปิดล้อมของสหรัฐฯ ในขณะที่ปากีสถานส่งทหารสนับสนุนซาอุดีอาระเบีย และเกาหลีเหนือกล่าวว่าจะขยายการติดตั้งอาวุธนิวเคลียร์ทางยุทธวิธี",
+        "evidence_summary": "อิหร่านให้คำมั่นว่าจะใช้มาตรการทางเรือใหม่เพื่อต่อต้านการปิดล้อมของสหรัฐฯ ในเร็วๆ นี้",
         "refs": [
           {
             "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
             "source": "Al Jazeera"
-          },
-          {
-            "url": "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says",
-            "source": "straitstimes.com"
-          },
-          {
-            "url": "http://www.thejakartapost.com/world/2026/11/29/pakistan-deploys-troops-in-saudi-arabia",
-            "source": "thejakartapost.com"
           }
         ]
       },
       {
-        "title": "การโจมตีโครงสร้างพื้นฐานด้านพลังงานอย่างต่อเนื่อง",
-        "signal_strength": "เฝ้าระวัง",
-        "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "รัสเซียและยูเครนโจมตีโครงสร้างพื้นฐานด้านพลังงาน ในขณะที่กลุ่มกบฏฮูตีโจมตีโรงกลั่นน้ำมันและโครงสร้างพื้นฐานด้านพลังงานของซาอุดีอาระเบีย",
+        "title": "การโจมตีโครงสร้างพื้นฐานด้านพลังงานและความขัดแย้งรัสเซีย-ยูเครน",
+        "signal_strength": "ปานกลาง",
+        "timeframe": "1-3 เดือน",
+        "evidence_summary": "รัสเซียและยูเครนต่างโจมตีโครงสร้างพื้นฐานด้านพลังงานซึ่งส่งผลให้มีผู้เสียชีวิต 10 คน",
         "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
           {
             "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
             "source": "Al Jazeera"
-          },
-          {
-            "url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss",
-            "source": "Al Jazeera"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYmM3d1JkLW9CSkVNX0s4T2Y5Uy1NN0RaVnJNQXBWZHhUQW5zTUZsRFB5ZDJycWdxb3poUVFaeHFlZ3FKWnpyUXJwMDczdGpPSGUyS0hhMTk2b0JuSFRxZHl2OE52aUtCaXB2UFZJYWZQaVROQnUwcXdza01wbWNWNnlpRHRMU2t6eGo4QzZBblJiTk5ycU90bTUtUFotWlV4R1JmSjl3X2Z5UUdHdERaYlNDWUs?oc=5",
-            "source": "Reuters (Google News)"
           }
         ]
       },
       {
-        "title": "การระบาดของโรคทั่วโลก",
+        "title": "การแพร่ระบาดของโรคติดต่อในหลายประเทศ",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "มีรายงานการระบาดของโรคอีโบลาในสาธารณรัฐประชาธิปไตยคองโก เคนยา และไนจีเรีย รวมถึงโปลิโอในซีเรีย และชิคุนกุนยาในสวิตเซอร์แลนด์",
+        "evidence_summary": "มีการรายงานข่าวการระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก เคนยา และไนจีเรีย",
         "refs": [
           {
             "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
-            "source": "WHO DON"
-          },
-          {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628",
-            "source": "WHO DON"
-          },
-          {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627",
             "source": "WHO DON"
           }
         ]
       }
     ],
     "local_notes_th": [
-      "มีรายงานข่าวการระบาดของไข้หวัดนก H5N1 ในสหรัฐอเมริกา",
-      "เกิดแผ่นดินไหวขนาด 7.4 ทางตะวันออกเฉียงใต้ของสถานีอัตตู รัฐอะแลสกา"
+      "มีการรายงานข่าวเหตุการณ์การระบาดของโรคไข้หวัดนก Influenza A(H5N1) ในสหรัฐอเมริกา"
     ],
-    "executive_summary_en": "Global systemic risk is primarily driven by escalating geopolitical tensions, including threats to shipping chokepoints and military mobilizations in the Middle East, alongside persistent attacks on energy infrastructure. While some equity markets show recovery, the rise in gold prices indicates underlying market uncertainty.",
+    "executive_summary_en": "Global risk is driven by geopolitical tensions, maritime blockades, and attacks on energy infrastructure, while financial markets show a decrease in VIX volatility and an increase in Brent crude oil prices.",
     "early_warnings_en": [
       {
-        "title": "Escalating Geopolitical Tensions and Chokepoint Threats",
+        "title": "Maritime Blockade Threat and Iran Tensions",
         "signal_strength": "สูง",
         "timeframe": "1-4 weeks",
-        "evidence_summary": "Iran vows new naval steps to counter the US blockade, while Pakistan deploys troops to support Saudi Arabia, and North Korea states it will widen the deployment of tactical nukes.",
+        "evidence_summary": "Iran vows new naval steps to counter US blockade 'soon'.",
         "refs": [
           {
             "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
             "source": "Al Jazeera"
-          },
-          {
-            "url": "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says",
-            "source": "straitstimes.com"
-          },
-          {
-            "url": "http://www.thejakartapost.com/world/2026/11/29/pakistan-deploys-troops-in-saudi-arabia",
-            "source": "thejakartapost.com"
           }
         ]
       },
       {
-        "title": "Persistent Attacks on Energy Infrastructure",
-        "signal_strength": "เฝ้าระวัง",
-        "timeframe": "1-4 weeks",
-        "evidence_summary": "Russia and Ukraine strike energy infrastructure, while Houthi rebels attack Saudi Arabia's oil refinery and energy infrastructure.",
+        "title": "Energy Infrastructure Attacks and Russia-Ukraine Conflict",
+        "signal_strength": "ปานกลาง",
+        "timeframe": "1-3 months",
+        "evidence_summary": "Russia and Ukraine strike energy infrastructure, as attacks kill 10.",
         "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
           {
             "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
             "source": "Al Jazeera"
-          },
-          {
-            "url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss",
-            "source": "Al Jazeera"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYmM3d1JkLW9CSkVNX0s4T2Y5Uy1NN0RaVnJNQXBWZHhUQW5zTUZsRFB5ZDJycWdxb3poUVFaeHFlZ3FKWnpyUXJwMDczdGpPSGUyS0hhMTk2b0JuSFRxZHl2OE52aUtCaXB2UFZJYWZQaVROQnUwcXdza01wbWNWNnlpRHRMU2t6eGo4QzZBblJiTk5ycU90bTUtUFotWlV4R1JmSjl3X2Z5UUdHdERaYlNDWUs?oc=5",
-            "source": "Reuters (Google News)"
           }
         ]
       },
       {
-        "title": "Global Disease Outbreaks",
+        "title": "Disease Outbreaks Across Multiple Countries",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-3 months",
-        "evidence_summary": "Ebola outbreaks are reported in the Democratic Republic of the Congo, Kenya, and Nigeria, alongside poliovirus in Syria and Chikungunya in Switzerland.",
+        "evidence_summary": "Disease outbreak news reports Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo, Kenya, and Nigeria.",
         "refs": [
           {
             "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
-            "source": "WHO DON"
-          },
-          {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628",
-            "source": "WHO DON"
-          },
-          {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627",
             "source": "WHO DON"
           }
         ]
       }
     ],
     "local_notes_en": [
-      "News reports indicate an outbreak of Influenza A(H5N1) in the United States of America.",
-      "A magnitude 7.4 earthquake occurred southeast of Attu Station, Alaska."
+      "There are news reports regarding the outbreak of Influenza A(H5N1) in the United States of America."
     ],
     "source": "gemini",
     "model": "gemini-2.5-flash",
-    "generated_at": "2026-12-01T02:29:37Z"
+    "generated_at": "2026-12-02T02:55:59Z"
   },
   "local_events": [
     {
@@ -907,44 +870,11 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-24T22:33:48Z",
-      "last_seen": "2026-12-01T02:29:37Z",
+      "last_seen": "2026-12-02T02:55:59Z",
       "is_local": true,
       "location": "สหรัฐฯ",
       "location_en": "US",
       "raw_score": 45.0
-    },
-    {
-      "id": "usgs:us6000uee5",
-      "pillar": "nat",
-      "category": "earthquake",
-      "category_th": "แผ่นดินไหว",
-      "category_en": "Earthquake",
-      "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
-      "severity": 35.0,
-      "score": 30,
-      "countries": [],
-      "sources": [
-        "USGS"
-      ],
-      "article_count": 1,
-      "links": [
-        "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
-      ],
-      "refs": [
-        {
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
-          "source": "USGS"
-        }
-      ],
-      "link_sources": [
-        "USGS"
-      ],
-      "first_seen": "2026-11-30T03:07:41Z",
-      "last_seen": "2026-11-30T03:07:41Z",
-      "is_local": true,
-      "location": "295 km ESE of Attu Station, Alaska",
-      "location_en": "295 km ESE of Attu Station, Alaska",
-      "raw_score": 35.0
     }
   ],
   "data_status": {
@@ -956,9 +886,9 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-01T02:29:39Z",
+        "fetched_at": "2026-12-02T02:56:01Z",
         "items": 5,
-        "data_as_of": "2026-11-30",
+        "data_as_of": "2026-12-01",
         "error": null,
         "note": null,
         "optional": false
@@ -967,7 +897,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-01T02:29:48Z",
+        "fetched_at": "2026-12-02T02:56:10Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -978,9 +908,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-01T02:29:38Z",
-        "items": 29,
-        "data_as_of": "2026-12-01T01:11:55Z",
+        "fetched_at": "2026-12-02T02:55:59Z",
+        "items": 25,
+        "data_as_of": "2026-12-01T22:32:29Z",
         "error": null,
         "note": null,
         "optional": false
@@ -989,9 +919,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-01T02:29:38Z",
+        "fetched_at": "2026-12-02T02:55:59Z",
         "items": 25,
-        "data_as_of": "2026-12-01T02:01:25Z",
+        "data_as_of": "2026-12-02T01:53:44Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1000,9 +930,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-01T02:29:38Z",
-        "items": 38,
-        "data_as_of": "2026-11-30T23:06:40Z",
+        "fetched_at": "2026-12-02T02:56:00Z",
+        "items": 49,
+        "data_as_of": "2026-12-02T02:10:00Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1011,8 +941,8 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-01T02:29:38Z",
-        "items": 5,
+        "fetched_at": "2026-12-02T02:55:59Z",
+        "items": 4,
         "data_as_of": "2026-11-30T13:36:01Z",
         "error": null,
         "note": null,
@@ -1022,9 +952,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-01T02:29:40Z",
-        "items": 122,
-        "data_as_of": "2026-12-01T01:02:43Z",
+        "fetched_at": "2026-12-02T02:56:01Z",
+        "items": 119,
+        "data_as_of": "2026-12-02T00:13:32Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1033,7 +963,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-01T02:29:38Z",
+        "fetched_at": "2026-12-02T02:56:00Z",
         "items": 20,
         "data_as_of": "2026-11-24T19:00:00Z",
         "error": null,
@@ -1044,9 +974,9 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-01T02:29:38Z",
+        "fetched_at": "2026-12-02T02:55:59Z",
         "items": 30,
-        "data_as_of": "2026-11-30T12:00:00Z",
+        "data_as_of": "2026-12-01T12:00:00Z",
         "error": null,
         "note": null,
         "optional": false
