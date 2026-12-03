@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:55:59Z",
-  "global_score": 55,
+  "generated_at": "2026-12-03T07:43:42Z",
+  "global_score": 50,
   "band": {
     "key": "high",
     "min": 46,
@@ -11,18 +11,18 @@
     "color": "orange"
   },
   "formula": {
-    "base": 50.6,
-    "boost": 4.05,
+    "base": 50.09,
+    "boost": 0.39,
     "cross_confirmed": true,
-    "max1": 76.1,
-    "max2": 57.0,
+    "max1": 71.0,
+    "max2": 56.6,
     "max1_pillar": "geo"
   },
   "pillars": {
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 31.2,
+      "score": 35.0,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -35,51 +35,51 @@
           "key": "vix",
           "label_th": "ดัชนีความผันผวน VIX",
           "label_en": "VIX volatility index",
-          "value": 19.26,
+          "value": 18.38,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "-26.9% (5 วันทำการ)",
-          "hint_en": "-26.9% (5 trading days)"
+          "hint": "-35.0% (5 วันทำการ)",
+          "hint_en": "-35.0% (5 trading days)"
         },
         {
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 92.36,
+          "value": 92.24,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
-          "hint": "+3.4% (5 วันทำการ)",
-          "hint_en": "+3.4% (5 trading days)"
+          "hint": "-2.5% (5 วันทำการ)",
+          "hint_en": "-2.5% (5 trading days)"
         },
         {
           "key": "gold",
           "label_th": "ทองคำ (Safe Haven)",
           "label_en": "Gold (safe haven)",
-          "value": 3607.9,
+          "value": 3689.7,
           "unit": "USD/ออนซ์",
           "unit_en": "USD/oz",
-          "hint": "-1.2% (5 วันทำการ)",
-          "hint_en": "-1.2% (5 trading days)"
+          "hint": "+4.3% (5 วันทำการ)",
+          "hint_en": "+4.3% (5 trading days)"
         },
         {
           "key": "spx",
           "label_th": "ดัชนี S&P 500",
           "label_en": "S&P 500 index",
-          "value": 7404.2,
+          "value": 7401.26,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "+2.3% (5 วันทำการ)",
-          "hint_en": "+2.3% (5 trading days)"
+          "hint": "+2.8% (5 วันทำการ)",
+          "hint_en": "+2.8% (5 trading days)"
         },
         {
           "key": "soxx",
           "label_th": "ดัชนีเซมิคอนดักเตอร์ SOXX",
           "label_en": "SOXX semiconductor ETF",
-          "value": 144.86,
+          "value": 141.16,
           "unit": "USD",
           "unit_en": "USD",
-          "hint": "+3.3% (5 วันทำการ)",
-          "hint_en": "+3.3% (5 trading days)"
+          "hint": "+9.8% (5 วันทำการ)",
+          "hint_en": "+9.8% (5 trading days)"
         }
       ],
       "indicators": [
@@ -91,12 +91,12 @@
           "unit_en": "pts",
           "ticker": "^VIX",
           "weight": 0.3,
-          "value": 19.26,
-          "change_pct": -26.93,
-          "drawdown_pct": -46.34,
-          "score": 27.0,
+          "value": 18.38,
+          "change_pct": -35.03,
+          "drawdown_pct": -48.79,
+          "score": 23.5,
           "status": "ok",
-          "last_date": "2026-12-01",
+          "last_date": "2026-12-02",
           "provider": "yfinance"
         },
         {
@@ -107,12 +107,12 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 92.36,
-          "change_pct": 3.35,
-          "drawdown_pct": -21.96,
-          "score": 33.0,
+          "value": 92.24,
+          "change_pct": -2.51,
+          "drawdown_pct": -22.06,
+          "score": 32.8,
           "status": "ok",
-          "last_date": "2026-12-01",
+          "last_date": "2026-12-03",
           "provider": "yfinance"
         },
         {
@@ -123,12 +123,12 @@
           "unit_en": "USD/oz",
           "ticker": "GC=F",
           "weight": 0.1,
-          "value": 3607.9,
-          "change_pct": -1.19,
-          "drawdown_pct": -32.16,
-          "score": 5.0,
+          "value": 3689.7,
+          "change_pct": 4.35,
+          "drawdown_pct": -30.62,
+          "score": 48.5,
           "status": "ok",
-          "last_date": "2026-12-01",
+          "last_date": "2026-12-03",
           "provider": "yfinance"
         },
         {
@@ -139,12 +139,12 @@
           "unit_en": "pts",
           "ticker": "^GSPC",
           "weight": 0.2,
-          "value": 7404.2,
-          "change_pct": 2.31,
-          "drawdown_pct": -5.3,
-          "score": 13.6,
+          "value": 7401.26,
+          "change_pct": 2.78,
+          "drawdown_pct": -5.34,
+          "score": 13.8,
           "status": "ok",
-          "last_date": "2026-12-01",
+          "last_date": "2026-12-02",
           "provider": "yfinance"
         },
         {
@@ -155,12 +155,12 @@
           "unit_en": "USD",
           "ticker": "SOXX",
           "weight": 0.15,
-          "value": 144.86,
-          "change_pct": 3.31,
-          "drawdown_pct": -33.65,
-          "score": 77.3,
+          "value": 141.16,
+          "change_pct": 9.75,
+          "drawdown_pct": -35.35,
+          "score": 80.7,
           "status": "ok",
-          "last_date": "2026-12-01",
+          "last_date": "2026-12-02",
           "provider": "yfinance"
         }
       ],
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 76.1,
+      "score": 71.0,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -185,7 +185,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
           "severity": 85.0,
-          "score": 63.8,
+          "score": 52.5,
           "countries": [
             "iran"
           ],
@@ -220,6 +220,85 @@
           "raw_score": null
         },
         {
+          "id": "geo:chokepoint:53b16f6dfd",
+          "pillar": "geo",
+          "category": "chokepoint",
+          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
+          "category_en": "Shipping chokepoint threat",
+          "title": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says - Reuters",
+          "severity": 85.0,
+          "score": 51.0,
+          "countries": [],
+          "sources": [
+            "Reuters (Google News)"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcml4d0VfeVNNd2V2NXI0dGk4MlIxdG93YUJVWmdMaGNkanpsZVJ2bUhUWHZmM1JRWmpVQWdpM29GRmx5dWFsdi0xb256UWhOTmZvNEFsS20tbkI1dHFzcXdtaUtodE1McUhHRlhlU2JKSERUa3BEamo3Vktoa0k2RkpISmFMWXB4Vk5uS2hQM1dxWHlENzlwaVAtM01VTXNUS3dCMTdzR2hZdm8?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcml4d0VfeVNNd2V2NXI0dGk4MlIxdG93YUJVWmdMaGNkanpsZVJ2bUhUWHZmM1JRWmpVQWdpM29GRmx5dWFsdi0xb256UWhOTmZvNEFsS20tbkI1dHFzcXdtaUtodE1McUhHRlhlU2JKSERUa3BEamo3Vktoa0k2RkpISmFMWXB4Vk5uS2hQM1dxWHlENzlwaVAtM01VTXNUS3dCMTdzR2hZdm8?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-12-03T07:43:42Z",
+          "last_seen": "2026-12-03T07:43:42Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "geo:missile_strike:f843cdaf4d",
+          "pillar": "geo",
+          "category": "missile_strike",
+          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+          "category_en": "Air / missile strikes",
+          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+          "severity": 55.0,
+          "score": 44.0,
+          "countries": [
+            "germany",
+            "ukraine",
+            "russia",
+            "nato",
+            "poland"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "BBC World"
+          ],
+          "article_count": 4,
+          "links": [
+            "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+            "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
+            },
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ],
+          "link_sources": [
+            "BBC World",
+            "Al Jazeera"
+          ],
+          "first_seen": "2026-12-03T07:43:42Z",
+          "last_seen": "2026-12-03T07:43:42Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
           "id": "geo:missile_strike:a59ee23b9a",
           "pillar": "geo",
           "category": "missile_strike",
@@ -227,7 +306,7 @@
           "category_en": "Air / missile strikes",
           "title": "Russia strikes key Ukrainian bridge in major daytime attack",
           "severity": 55.0,
-          "score": 44.0,
+          "score": 36.2,
           "countries": [
             "russia",
             "ukraine",
@@ -272,131 +351,44 @@
           "raw_score": null
         },
         {
-          "id": "geo:mobilization:94149e0675",
-          "pillar": "geo",
-          "category": "mobilization",
-          "category_th": "การเคลื่อนกำลังพล",
-          "category_en": "Military mobilisation",
-          "title": "Pakistan deploys troops in Saudi Arabia , army says",
-          "severity": 45.0,
-          "score": 33.8,
-          "countries": [
-            "pakistan",
-            "saudi arabia"
-          ],
-          "sources": [
-            "Reuters (Google News)",
-            "al-monitor.com",
-            "freemalaysiatoday.com",
-            "straitstimes.com",
-            "thejakartapost.com"
-          ],
-          "article_count": 4,
-          "links": [
-            "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says",
-            "http://www.thejakartapost.com/world/2026/11/29/pakistan-deploys-troops-in-saudi-arabia",
-            "https://www.freemalaysiatoday.com/category/world/2026/11/29/pakistan-deploys-troops-in-saudi-arabia-army-says"
-          ],
-          "refs": [
-            {
-              "url": "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says",
-              "source": "straitstimes.com"
-            },
-            {
-              "url": "http://www.thejakartapost.com/world/2026/11/29/pakistan-deploys-troops-in-saudi-arabia",
-              "source": "thejakartapost.com"
-            },
-            {
-              "url": "https://www.freemalaysiatoday.com/category/world/2026/11/29/pakistan-deploys-troops-in-saudi-arabia-army-says",
-              "source": "freemalaysiatoday.com"
-            }
-          ],
-          "link_sources": [
-            "straitstimes.com",
-            "thejakartapost.com",
-            "freemalaysiatoday.com",
-            "al-monitor.com"
-          ],
-          "first_seen": "2026-11-29T20:39:50Z",
-          "last_seen": "2026-11-30T08:38:40Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "geo:missile_strike:30ba934482",
+          "id": "geo:missile_strike:8dfd5ff85f",
           "pillar": "geo",
           "category": "missile_strike",
           "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
           "category_en": "Air / missile strikes",
-          "title": "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters",
+          "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
           "severity": 55.0,
           "score": 33.0,
           "countries": [
-            "uae",
-            "india"
-          ],
-          "sources": [
-            "Reuters (Google News)"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmdiUmpQQzdwS2h3WHhiekJwRUJ6c3RxanQ2ZkxGTVpuRTdJVzBNMDJkRnNIdHZfZU1Eb3l6ajlsQXZ0RW5lcWYyaWFSZXQ0bkdVbmYteEVNRDRkZ1VFMkN2alRRRUMyWm5XQUpQWEZ3WjlTQ3ZiQU9NV3dMbnpDWFR2WTdrbXFqeEVJd1A4UmZQQlgwaDhHYjR0WXFueVVRbWtUQ05Ia013ZDJOSmxJUg?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmdiUmpQQzdwS2h3WHhiekJwRUJ6c3RxanQ2ZkxGTVpuRTdJVzBNMDJkRnNIdHZfZU1Eb3l6ajlsQXZ0RW5lcWYyaWFSZXQ0bkdVbmYteEVNRDRkZ1VFMkN2alRRRUMyWm5XQUpQWEZ3WjlTQ3ZiQU9NV3dMbnpDWFR2WTdrbXFqeEVJd1A4UmZQQlgwaDhHYjR0WXFueVVRbWtUQ05Ia013ZDJOSmxJUg?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-12-02T02:55:59Z",
-          "last_seen": "2026-12-02T02:55:59Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "geo:missile_strike:04aaf49312",
-          "pillar": "geo",
-          "category": "missile_strike",
-          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-          "category_en": "Air / missile strikes",
-          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-          "severity": 55.0,
-          "score": 30.5,
-          "countries": [
-            "myanmar"
+            "saudi arabia",
+            "yemen",
+            "iran"
           ],
           "sources": [
             "Al Jazeera",
-            "BBC World"
+            "BBC World",
+            "Reuters (Google News)",
+            "asiaone.com",
+            "bignewsnetwork.com",
+            "clickorlando.com",
+            "freemalaysiatoday.com",
+            "gulfnews.com"
           ],
           "article_count": 2,
           "links": [
-            "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-            "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss"
+            "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss"
           ],
           "refs": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
-            },
-            {
-              "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss",
               "source": "Al Jazeera"
             }
           ],
           "link_sources": [
-            "BBC World",
             "Al Jazeera"
           ],
-          "first_seen": "2026-11-28T20:15:54Z",
-          "last_seen": "2026-11-29T20:39:50Z",
+          "first_seen": "2026-11-02T10:22:19Z",
+          "last_seen": "2026-12-03T07:43:42Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -408,7 +400,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 107,
+          "value": 103,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -418,7 +410,7 @@
           "key": "new_events",
           "label_th": "เหตุการณ์ใหม่รอบนี้",
           "label_en": "New events this run",
-          "value": 1,
+          "value": 2,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -428,11 +420,11 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 99,
+          "value": 98,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 7 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 7 event clusters"
+          "hint": "ยุบรวมเหลือ 6 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 6 event clusters"
         }
       ]
     },
@@ -482,7 +474,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 101,
+          "value": 97,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -493,7 +485,7 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 57.0,
+      "score": 56.6,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -531,7 +523,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-02T02:55:59Z",
+          "last_seen": "2026-12-03T07:43:42Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -566,7 +558,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-11-24T22:33:48Z",
-          "last_seen": "2026-12-02T02:55:59Z",
+          "last_seen": "2026-12-03T07:43:42Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -580,7 +572,7 @@
           "category_en": "Disease outbreak",
           "title": "Disease Outbreak News: Chikungunya virus disease - Switzerland",
           "severity": 25.0,
-          "score": 21.2,
+          "score": 17.4,
           "countries": [],
           "sources": [
             "WHO DON"
@@ -613,7 +605,7 @@
           "category_en": "Actual cyber incident",
           "title": "Cyberattack on SAT administrator College Board exposed user data, organization says - Reuters",
           "severity": 40.0,
-          "score": 16.6,
+          "score": 13.7,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -646,7 +638,7 @@
           "category_en": "Actual cyber incident",
           "title": "Hackers breach US Air Force Cloud One platform, media reports - CGTN",
           "severity": 40.0,
-          "score": 15.2,
+          "score": 12.5,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -711,8 +703,8 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 76.1,
-      "contribution": 30.7,
+      "score": 71.0,
+      "contribution": 25.2,
       "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
       "headline_en": "Shipping chokepoint threat: Iran war live: Iran vows new naval steps to counter US blockade ‘soon’"
     },
@@ -720,61 +712,65 @@
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 31.2,
-      "contribution": 10.9,
-      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 144.86 USD",
-      "headline_en": "SOXX semiconductor ETF 144.86 USD"
+      "score": 35.0,
+      "contribution": 12.2,
+      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 141.16 USD",
+      "headline_en": "SOXX semiconductor ETF 141.16 USD"
     },
     {
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 57.0,
+      "score": 56.6,
       "contribution": 8.5,
       "headline": "โรคติดต่อร้ายแรง: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
       "headline_en": "High-consequence disease: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria"
     }
   ],
   "summary": {
-    "executive_summary_th": "ความเสี่ยงทั่วโลกขับเคลื่อนโดยความตึงเครียดทางภูมิรัฐศาสตร์ การปิดล้อมทางทะเล และการโจมตีโครงสร้างพื้นฐานด้านพลังงาน ในขณะที่ตลาดการเงินแสดงความผันผวนของดัชนี VIX ที่ลดลงและราคาน้ำมันดิบ Brent ที่ปรับตัวสูงขึ้น",
+    "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยความตึงเครียดทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานพลังงาน เช่น เหตุการณ์เรือบรรทุกก๊าซธรรมชาติเหลวถูกโจมตีในช่องแคบฮอร์มุสและการเผชิญหน้าระหว่างอิหร่านกับสหรัฐฯ ขณะที่ตลาดการเงินสะท้อนความผันผวนจากราคาน้ำมันดิบเบรนต์และราคาทองคำที่ยังคงเคลื่อนไหว",
     "early_warnings_th": [
       {
-        "title": "ภัยคุกคามการปิดล้อมทางทะเลและความตึงเครียดของอิหร่าน",
-        "signal_strength": "สูง",
+        "title": "ภัยคุกคามต่อจุดยุทธศาสตร์การขนส่งและโครงสร้างพื้นฐานด้านพลังงาน",
+        "signal_strength": "ปานกลาง",
         "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "อิหร่านให้คำมั่นว่าจะใช้มาตรการทางเรือใหม่เพื่อต่อต้านการปิดล้อมของสหรัฐฯ ในเร็วๆ นี้",
+        "evidence_summary": "เรือบรรทุกก๊าซธรรมชาติเหลวถูกโจมตีด้วยกระสุนในช่องแคบฮอร์มุส และอิหร่านเตรียมใช้มาตรการทางเรือเพื่อตอบโต้การปิดล้อมของสหรัฐฯ",
         "refs": [
           {
             "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
             "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcml4d0VfeVNNd2V2NXI0dGk4MlIxdG93YUJVWmdMaGNkanpsZVJ2bUhUWHZmM1JRWmpVQWdpM29GRmx5dWFsdi0xb256UWhOTmZvNEFsS20tbkI1dHFzcXdtaUtodE1McUhHRlhlU2JKSERUa3BEamo3Vktoa0k2RkpISmFMWXB4Vk5uS2hQM1dxWHlENzlwaVAtM01VTXNUS3dCMTdzR2hZdm8?oc=5",
+            "source": "Reuters (Google News)"
           }
         ]
       },
       {
-        "title": "การโจมตีโครงสร้างพื้นฐานด้านพลังงานและความขัดแย้งรัสเซีย-ยูเครน",
+        "title": "ความขัดแย้งทางทหารและการโจมตีทางอากาศในยุโรปและตะวันออกกลาง",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "รัสเซียและยูเครนต่างโจมตีโครงสร้างพื้นฐานด้านพลังงานซึ่งส่งผลให้มีผู้เสียชีวิต 10 คน",
+        "evidence_summary": "การโจมตีทั่วประเทศยูเครนทำให้มีผู้เสียชีวิตและสร้างความเสียหายต่อสถานเอกอัครราชทูตเยอรมนีในกรุงเคียฟ ขณะที่ปากีสถานส่งกำลังทหารไปยังซาอุดีอาระเบีย",
         "refs": [
           {
-            "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+            "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s?traffic_source=rss",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
             "source": "Al Jazeera"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-            "source": "Al Jazeera"
+            "url": "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says",
+            "source": "straitstimes.com"
           }
         ]
       },
       {
-        "title": "การแพร่ระบาดของโรคติดต่อในหลายประเทศ",
+        "title": "การแพร่ระบาดของโรคติดต่อความรุนแรงสูง",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "มีการรายงานข่าวการระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก เคนยา และไนจีเรีย",
+        "evidence_summary": "องค์การอนามัยโลกและรายงานข่าวระบุถึงการแพร่ระบาดของโรคอีโบลาจากไวรัสบันดิบุกโยในสาธารณรัฐประชาธิปไตยคองโก เคนยา และไนจีเรีย",
         "refs": [
           {
             "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
@@ -784,47 +780,51 @@
       }
     ],
     "local_notes_th": [
-      "มีการรายงานข่าวเหตุการณ์การระบาดของโรคไข้หวัดนก Influenza A(H5N1) ในสหรัฐอเมริกา"
+      "มีการรายงานข่าวการแพร่ระบาดของโรคไข้หวัดนก Influenza A(H5N1) ในสหรัฐอเมริกา ซึ่งจัดอยู่ในเหตุการณ์ท้องถิ่นที่มีการจำกัดน้ำหนักความสำคัญ"
     ],
-    "executive_summary_en": "Global risk is driven by geopolitical tensions, maritime blockades, and attacks on energy infrastructure, while financial markets show a decrease in VIX volatility and an increase in Brent crude oil prices.",
+    "executive_summary_en": "Current global risk is driven by geopolitical tensions and attacks on energy infrastructure, such as an LNG tanker hit by a projectile in the Strait of Hormuz and Iran's countermeasures against a US blockade, while financial markets reflect fluctuations in Brent crude oil and gold prices.",
     "early_warnings_en": [
       {
-        "title": "Maritime Blockade Threat and Iran Tensions",
-        "signal_strength": "สูง",
+        "title": "Threats to Shipping Chokepoints and Energy Infrastructure",
+        "signal_strength": "ปานกลาง",
         "timeframe": "1-4 weeks",
-        "evidence_summary": "Iran vows new naval steps to counter US blockade 'soon'.",
+        "evidence_summary": "An LNG tanker was hit by a projectile in the Strait of Hormuz, and Iran vowed new naval steps to counter the US blockade.",
         "refs": [
           {
             "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
             "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcml4d0VfeVNNd2V2NXI0dGk4MlIxdG93YUJVWmdMaGNkanpsZVJ2bUhUWHZmM1JRWmpVQWdpM29GRmx5dWFsdi0xb256UWhOTmZvNEFsS20tbkI1dHFzcXdtaUtodE1McUhHRlhlU2JKSERUa3BEamo3Vktoa0k2RkpISmFMWXB4Vk5uS2hQM1dxWHlENzlwaVAtM01VTXNUS3dCMTdzR2hZdm8?oc=5",
+            "source": "Reuters (Google News)"
           }
         ]
       },
       {
-        "title": "Energy Infrastructure Attacks and Russia-Ukraine Conflict",
+        "title": "Military Conflicts and Airstrikes in Europe and the Middle East",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-3 months",
-        "evidence_summary": "Russia and Ukraine strike energy infrastructure, as attacks kill 10.",
+        "evidence_summary": "Attacks across Ukraine killed 25 and damaged the German embassy in Kyiv, while Pakistan deployed troops to Saudi Arabia.",
         "refs": [
           {
-            "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+            "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s?traffic_source=rss",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
             "source": "Al Jazeera"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-            "source": "Al Jazeera"
+            "url": "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says",
+            "source": "straitstimes.com"
           }
         ]
       },
       {
-        "title": "Disease Outbreaks Across Multiple Countries",
+        "title": "High-Consequence Disease Outbreaks",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-3 months",
-        "evidence_summary": "Disease outbreak news reports Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo, Kenya, and Nigeria.",
+        "evidence_summary": "Disease outbreak news reported Ebola virus disease caused by the Bundibugyo virus in the Democratic Republic of the Congo, Kenya, and Nigeria.",
         "refs": [
           {
             "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
@@ -834,11 +834,11 @@
       }
     ],
     "local_notes_en": [
-      "There are news reports regarding the outbreak of Influenza A(H5N1) in the United States of America."
+      "There are news reports regarding an outbreak of Influenza A(H5N1) in the United States of America, categorized as a capped local event."
     ],
     "source": "gemini",
     "model": "gemini-2.5-flash",
-    "generated_at": "2026-12-02T02:55:59Z"
+    "generated_at": "2026-12-03T07:43:42Z"
   },
   "local_events": [
     {
@@ -870,7 +870,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-24T22:33:48Z",
-      "last_seen": "2026-12-02T02:55:59Z",
+      "last_seen": "2026-12-03T07:43:42Z",
       "is_local": true,
       "location": "สหรัฐฯ",
       "location_en": "US",
@@ -886,9 +886,9 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-02T02:56:01Z",
+        "fetched_at": "2026-12-03T07:43:44Z",
         "items": 5,
-        "data_as_of": "2026-12-01",
+        "data_as_of": "2026-12-03",
         "error": null,
         "note": null,
         "optional": false
@@ -897,7 +897,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-02T02:56:10Z",
+        "fetched_at": "2026-12-03T07:43:52Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -908,9 +908,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-02T02:55:59Z",
-        "items": 25,
-        "data_as_of": "2026-12-01T22:32:29Z",
+        "fetched_at": "2026-12-03T07:43:42Z",
+        "items": 29,
+        "data_as_of": "2026-12-03T07:16:28Z",
         "error": null,
         "note": null,
         "optional": false
@@ -919,9 +919,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-02T02:55:59Z",
+        "fetched_at": "2026-12-03T07:43:43Z",
         "items": 25,
-        "data_as_of": "2026-12-02T01:53:44Z",
+        "data_as_of": "2026-12-03T07:15:29Z",
         "error": null,
         "note": null,
         "optional": false
@@ -930,9 +930,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-02T02:56:00Z",
-        "items": 49,
-        "data_as_of": "2026-12-02T02:10:00Z",
+        "fetched_at": "2026-12-03T07:43:43Z",
+        "items": 44,
+        "data_as_of": "2026-12-03T07:30:00Z",
         "error": null,
         "note": null,
         "optional": false
@@ -941,7 +941,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-02T02:55:59Z",
+        "fetched_at": "2026-12-03T07:43:42Z",
         "items": 4,
         "data_as_of": "2026-11-30T13:36:01Z",
         "error": null,
@@ -952,9 +952,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-02T02:56:01Z",
-        "items": 119,
-        "data_as_of": "2026-12-02T00:13:32Z",
+        "fetched_at": "2026-12-03T07:43:44Z",
+        "items": 112,
+        "data_as_of": "2026-12-03T03:23:22Z",
         "error": null,
         "note": null,
         "optional": false
@@ -963,7 +963,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-02T02:56:00Z",
+        "fetched_at": "2026-12-03T07:43:43Z",
         "items": 20,
         "data_as_of": "2026-11-24T19:00:00Z",
         "error": null,
@@ -974,9 +974,9 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-02T02:55:59Z",
+        "fetched_at": "2026-12-03T07:43:43Z",
         "items": 30,
-        "data_as_of": "2026-12-01T12:00:00Z",
+        "data_as_of": "2026-12-02T12:00:00Z",
         "error": null,
         "note": null,
         "optional": false
