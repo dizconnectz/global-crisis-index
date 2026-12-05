@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T20:57:56Z",
-  "global_score": 53,
+  "generated_at": "2026-12-05T07:59:03Z",
+  "global_score": 50,
   "band": {
     "key": "high",
     "min": 46,
@@ -11,23 +11,23 @@
     "color": "orange"
   },
   "formula": {
-    "base": 51.62,
-    "boost": 1.58,
-    "cross_confirmed": true,
-    "max1": 73.0,
-    "max2": 54.4,
+    "base": 49.66,
+    "boost": 0.0,
+    "cross_confirmed": false,
+    "max1": 69.3,
+    "max2": 52.0,
     "max1_pillar": "geo"
   },
   "pillars": {
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 40.6,
+      "score": 39.8,
       "weight": 0.35,
       "effective_weight": 0.35,
-      "status": "ok",
-      "status_th": "ปกติ",
-      "status_en": "Normal",
+      "status": "market_closed",
+      "status_th": "ตลาดปิดสุดสัปดาห์",
+      "status_en": "Market closed (weekend)",
       "note": null,
       "top_events": [],
       "metrics": [
@@ -35,51 +35,51 @@
           "key": "vix",
           "label_th": "ดัชนีความผันผวน VIX",
           "label_en": "VIX volatility index",
-          "value": 21.86,
+          "value": 21.67,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "-8.2% (5 วันทำการ)",
-          "hint_en": "-8.2% (5 trading days)"
+          "hint": "-9.0% (5 วันทำการ)",
+          "hint_en": "-9.0% (5 trading days)"
         },
         {
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 91.55,
+          "value": 91.63,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
-          "hint": "-4.1% (5 วันทำการ)",
-          "hint_en": "-4.1% (5 trading days)"
+          "hint": "-4.0% (5 วันทำการ)",
+          "hint_en": "-4.0% (5 trading days)"
         },
         {
           "key": "gold",
           "label_th": "ทองคำ (Safe Haven)",
           "label_en": "Gold (safe haven)",
-          "value": 3809.8,
+          "value": 3783.3,
           "unit": "USD/ออนซ์",
           "unit_en": "USD/oz",
-          "hint": "+4.7% (5 วันทำการ)",
-          "hint_en": "+4.7% (5 trading days)"
+          "hint": "+4.0% (5 วันทำการ)",
+          "hint_en": "+4.0% (5 trading days)"
         },
         {
           "key": "spx",
           "label_th": "ดัชนี S&P 500",
           "label_en": "S&P 500 index",
-          "value": 7302.76,
+          "value": 7297.07,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "+0.1% (5 วันทำการ)",
-          "hint_en": "+0.1% (5 trading days)"
+          "hint": "-0.0% (5 วันทำการ)",
+          "hint_en": "-0.0% (5 trading days)"
         },
         {
           "key": "soxx",
           "label_th": "ดัชนีเซมิคอนดักเตอร์ SOXX",
           "label_en": "SOXX semiconductor ETF",
-          "value": 137.87,
+          "value": 137.6,
           "unit": "USD",
           "unit_en": "USD",
-          "hint": "+2.8% (5 วันทำการ)",
-          "hint_en": "+2.8% (5 trading days)"
+          "hint": "+2.6% (5 วันทำการ)",
+          "hint_en": "+2.6% (5 trading days)"
         }
       ],
       "indicators": [
@@ -91,11 +91,11 @@
           "unit_en": "pts",
           "ticker": "^VIX",
           "weight": 0.3,
-          "value": 21.86,
-          "change_pct": -8.19,
-          "drawdown_pct": -39.09,
-          "score": 37.4,
-          "status": "ok",
+          "value": 21.67,
+          "change_pct": -8.99,
+          "drawdown_pct": -39.62,
+          "score": 36.7,
+          "status": "market_closed",
           "last_date": "2026-12-04",
           "provider": "yfinance"
         },
@@ -107,11 +107,11 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 91.55,
-          "change_pct": -4.08,
-          "drawdown_pct": -22.64,
-          "score": 31.9,
-          "status": "ok",
+          "value": 91.63,
+          "change_pct": -3.99,
+          "drawdown_pct": -22.58,
+          "score": 32.0,
+          "status": "market_closed",
           "last_date": "2026-12-04",
           "provider": "yfinance"
         },
@@ -123,11 +123,11 @@
           "unit_en": "USD/oz",
           "ticker": "GC=F",
           "weight": 0.1,
-          "value": 3809.8,
-          "change_pct": 4.68,
-          "drawdown_pct": -28.37,
-          "score": 51.8,
-          "status": "ok",
+          "value": 3783.3,
+          "change_pct": 3.95,
+          "drawdown_pct": -28.86,
+          "score": 44.4,
+          "status": "market_closed",
           "last_date": "2026-12-04",
           "provider": "yfinance"
         },
@@ -139,11 +139,11 @@
           "unit_en": "pts",
           "ticker": "^GSPC",
           "weight": 0.2,
-          "value": 7302.76,
-          "change_pct": 0.07,
-          "drawdown_pct": -6.6,
-          "score": 18.5,
-          "status": "ok",
+          "value": 7297.07,
+          "change_pct": -0.01,
+          "drawdown_pct": -6.67,
+          "score": 18.8,
+          "status": "market_closed",
           "last_date": "2026-12-04",
           "provider": "yfinance"
         },
@@ -155,11 +155,11 @@
           "unit_en": "USD",
           "ticker": "SOXX",
           "weight": 0.15,
-          "value": 137.87,
-          "change_pct": 2.83,
-          "drawdown_pct": -36.85,
-          "score": 83.7,
-          "status": "ok",
+          "value": 137.6,
+          "change_pct": 2.63,
+          "drawdown_pct": -36.98,
+          "score": 84.0,
+          "status": "market_closed",
           "last_date": "2026-12-04",
           "provider": "yfinance"
         }
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 73.0,
+      "score": 69.3,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -185,7 +185,7 @@
           "category_en": "Nuclear threat",
           "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
           "severity": 95.0,
-          "score": 57.0,
+          "score": 52.9,
           "countries": [
             "russia"
           ],
@@ -220,7 +220,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
           "severity": 85.0,
-          "score": 46.7,
+          "score": 43.4,
           "countries": [
             "iran"
           ],
@@ -260,9 +260,9 @@
           "category": "missile_strike",
           "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
           "category_en": "Air / missile strikes",
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
           "severity": 55.0,
-          "score": 40.3,
+          "score": 37.4,
           "countries": [
             "russia",
             "ukraine"
@@ -279,19 +279,19 @@
           ],
           "article_count": 1,
           "links": [
-            "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+            "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
           ],
           "refs": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
+              "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+              "source": "Al Jazeera"
             }
           ],
           "link_sources": [
-            "BBC World"
+            "Al Jazeera"
           ],
           "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-04T20:57:56Z",
+          "last_seen": "2026-12-05T07:59:03Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -305,7 +305,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says - Reuters",
           "severity": 85.0,
-          "score": 39.6,
+          "score": 36.8,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -331,46 +331,35 @@
           "raw_score": null
         },
         {
-          "id": "geo:missile_strike:f843cdaf4d",
+          "id": "geo:missile_strike:3ab9380fa2",
           "pillar": "geo",
           "category": "missile_strike",
           "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
           "category_en": "Air / missile strikes",
-          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+          "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters",
           "severity": 55.0,
-          "score": 34.2,
+          "score": 33.0,
           "countries": [
-            "germany",
-            "ukraine",
-            "russia",
-            "nato",
-            "poland"
+            "china"
           ],
           "sources": [
-            "Al Jazeera",
-            "BBC World"
+            "Reuters (Google News)"
           ],
-          "article_count": 4,
+          "article_count": 1,
           "links": [
-            "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-            "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss"
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5"
           ],
           "refs": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
-            },
-            {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5",
+              "source": "Reuters (Google News)"
             }
           ],
           "link_sources": [
-            "BBC World",
-            "Al Jazeera"
+            "Reuters (Google News)"
           ],
-          "first_seen": "2026-12-03T07:43:42Z",
-          "last_seen": "2026-12-03T07:43:42Z",
+          "first_seen": "2026-12-04T20:57:56Z",
+          "last_seen": "2026-12-05T07:59:03Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -382,7 +371,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 98,
+          "value": 96,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -392,7 +381,7 @@
           "key": "new_events",
           "label_th": "เหตุการณ์ใหม่รอบนี้",
           "label_en": "New events this run",
-          "value": 2,
+          "value": 0,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -402,18 +391,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 115,
+          "value": 99,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 11 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 11 event clusters"
+          "hint": "ยุบรวมเหลือ 9 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 9 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 24.7,
+      "score": 24.5,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -426,7 +415,7 @@
           "key": "quakes",
           "label_th": "แผ่นดินไหว M6.0+ (7 วัน)",
           "label_en": "M6.0+ earthquakes (7 days)",
-          "value": 4,
+          "value": 6,
           "unit": "ครั้ง",
           "unit_en": "quakes",
           "hint": null,
@@ -456,7 +445,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 116,
+          "value": 100,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -467,7 +456,7 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 54.4,
+      "score": 52.0,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -483,7 +472,7 @@
           "category_en": "High-consequence disease",
           "title": "Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
           "severity": 45.0,
-          "score": 41.2,
+          "score": 38.3,
           "countries": [
             "dr congo",
             "nigeria"
@@ -538,7 +527,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-04T08:00:47Z",
-          "last_seen": "2026-12-04T20:57:56Z",
+          "last_seen": "2026-12-05T07:59:03Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -573,7 +562,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-11-24T22:33:48Z",
-          "last_seen": "2026-12-04T20:57:56Z",
+          "last_seen": "2026-12-05T07:59:03Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -587,7 +576,7 @@
           "category_en": "Disease outbreak",
           "title": "Disease Outbreak News: Chikungunya virus disease - Switzerland",
           "severity": 25.0,
-          "score": 13.5,
+          "score": 12.6,
           "countries": [],
           "sources": [
             "WHO DON"
@@ -620,7 +609,7 @@
           "category_en": "Actual cyber incident",
           "title": "Cyberattack on SAT administrator College Board exposed user data, organization says - Reuters",
           "severity": 40.0,
-          "score": 10.6,
+          "score": 9.9,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -651,7 +640,7 @@
           "key": "health",
           "label_th": "เหตุการณ์สุขภาพที่ติดตาม",
           "label_en": "Health events tracked",
-          "value": 8,
+          "value": 7,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -661,7 +650,7 @@
           "key": "cyber",
           "label_th": "เหตุการณ์ไซเบอร์/ระบบล่ม",
           "label_en": "Cyber incidents / outages",
-          "value": 13,
+          "value": 12,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -685,8 +674,8 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 73.0,
-      "contribution": 27.1,
+      "score": 69.3,
+      "contribution": 24.3,
       "headline": "ภัยคุกคามนิวเคลียร์: What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
       "headline_en": "Nuclear threat: What is Sarov, and why is it central to Russia’s nuclear weapons programme?"
     },
@@ -694,17 +683,17 @@
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 40.6,
-      "contribution": 14.2,
-      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 137.87 USD",
-      "headline_en": "SOXX semiconductor ETF 137.87 USD"
+      "score": 39.8,
+      "contribution": 13.9,
+      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 137.6 USD",
+      "headline_en": "SOXX semiconductor ETF 137.6 USD"
     },
     {
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 54.4,
-      "contribution": 8.2,
+      "score": 52.0,
+      "contribution": 7.8,
       "headline": "โรคติดต่อร้ายแรง: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
       "headline_en": "High-consequence disease: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria"
     }
@@ -820,7 +809,7 @@
       "Ebola disease outbreak caused by Bundibugyo virus in the Democratic Republic of the Congo (DR Congo)",
       "Influenza A(H5N1) outbreak in the United States of America (US)"
     ],
-    "source": "gemini",
+    "source": "gemini_cached",
     "model": "gemini-2.5-flash",
     "generated_at": "2026-12-04T20:57:56Z"
   },
@@ -856,7 +845,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-04T20:57:56Z",
+      "last_seen": "2026-12-05T07:59:03Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -891,7 +880,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-24T22:33:48Z",
-      "last_seen": "2026-12-04T20:57:56Z",
+      "last_seen": "2026-12-05T07:59:03Z",
       "is_local": true,
       "location": "สหรัฐฯ",
       "location_en": "US",
@@ -899,15 +888,15 @@
     }
   ],
   "data_status": {
-    "key": "ok",
-    "label_th": "ปกติ",
-    "label_en": "Normal",
+    "key": "market_closed",
+    "label_th": "ตลาดปิดสุดสัปดาห์",
+    "label_en": "Market closed (weekend)",
     "sources": [
       {
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-04T20:57:57Z",
+        "fetched_at": "2026-12-05T07:59:05Z",
         "items": 5,
         "data_as_of": "2026-12-04",
         "error": null,
@@ -918,7 +907,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-04T20:58:07Z",
+        "fetched_at": "2026-12-05T07:59:12Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -929,9 +918,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-04T20:57:56Z",
-        "items": 36,
-        "data_as_of": "2026-12-04T20:54:46Z",
+        "fetched_at": "2026-12-05T07:59:03Z",
+        "items": 32,
+        "data_as_of": "2026-12-05T06:57:02Z",
         "error": null,
         "note": null,
         "optional": false
@@ -940,9 +929,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-04T20:57:56Z",
+        "fetched_at": "2026-12-05T07:59:04Z",
         "items": 25,
-        "data_as_of": "2026-12-04T20:33:25Z",
+        "data_as_of": "2026-12-05T07:31:48Z",
         "error": null,
         "note": null,
         "optional": false
@@ -951,9 +940,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-04T20:57:57Z",
-        "items": 54,
-        "data_as_of": "2026-12-04T20:01:04Z",
+        "fetched_at": "2026-12-05T07:59:04Z",
+        "items": 42,
+        "data_as_of": "2026-12-05T06:20:58Z",
         "error": null,
         "note": null,
         "optional": false
@@ -962,9 +951,9 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-04T20:57:56Z",
-        "items": 4,
-        "data_as_of": "2026-11-30T13:36:01Z",
+        "fetched_at": "2026-12-05T07:59:03Z",
+        "items": 6,
+        "data_as_of": "2026-12-05T05:49:35Z",
         "error": null,
         "note": null,
         "optional": false
@@ -973,9 +962,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-04T20:57:58Z",
-        "items": 134,
-        "data_as_of": "2026-12-04T20:19:17Z",
+        "fetched_at": "2026-12-05T07:59:05Z",
+        "items": 108,
+        "data_as_of": "2026-12-05T06:10:20Z",
         "error": null,
         "note": null,
         "optional": false
@@ -984,7 +973,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-04T20:57:56Z",
+        "fetched_at": "2026-12-05T07:59:04Z",
         "items": 20,
         "data_as_of": "2026-12-04T20:00:00Z",
         "error": null,
@@ -995,7 +984,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-04T20:57:56Z",
+        "fetched_at": "2026-12-05T07:59:04Z",
         "items": 30,
         "data_as_of": "2026-12-04T12:00:00Z",
         "error": null,
