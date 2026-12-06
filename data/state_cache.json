@@ -1,45 +1,109 @@
 {
   "active_events": {
     "geo": {
+      "geo:conflict:3ab9380fa2": {
+        "id": "geo:conflict:3ab9380fa2",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "china"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
       "geo:conflict:0c5abc2fdb": {
         "id": "geo:conflict:0c5abc2fdb",
         "pillar": "geo",
         "category": "conflict",
         "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
         "category_en": "Armed conflict",
-        "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+        "title": "Hamas military chief killed in overnight Gaza strike",
         "severity": 30.0,
-        "score": 24.0,
+        "score": 22.0,
         "countries": [
-          "israel",
           "palestine",
-          "iran"
+          "israel"
         ],
         "sources": [
           "Al Jazeera",
           "BBC World"
         ],
-        "article_count": 4,
+        "article_count": 1,
         "links": [
-          "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
+          "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
         ],
         "refs": [
           {
             "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-            "source": "Al Jazeera"
           }
         ],
         "link_sources": [
-          "BBC World",
-          "Al Jazeera"
+          "BBC World"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:33e49263a0": {
+        "id": "geo:conflict:33e49263a0",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "nigeria"
+        ],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-06T20:40:56Z",
+        "last_seen": "2026-12-06T20:40:56Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -74,7 +138,187 @@
           "BBC World"
         ],
         "first_seen": "2026-12-06T07:45:50Z",
-        "last_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:chokepoint:73ae71ea05": {
+        "id": "geo:chokepoint:73ae71ea05",
+        "pillar": "geo",
+        "category": "chokepoint",
+        "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
+        "category_en": "Shipping chokepoint threat",
+        "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+        "severity": 85.0,
+        "score": 51.0,
+        "countries": [
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "Reuters (Google News)",
+          "article.wn.com",
+          "bignewsnetwork.com",
+          "enca.com",
+          "euronews.com",
+          "hngn.com",
+          "jpost.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-12-06T20:40:56Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:154229cb2c": {
+        "id": "geo:conflict:154229cb2c",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Mugabe’s Secret Genocide | True Crime Reports",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-06T20:40:56Z",
+        "last_seen": "2026-12-06T20:40:56Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:29bb94f597": {
+        "id": "geo:conflict:29bb94f597",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Fighting flares in battle for control of Somalia’s southern city of Baidoa",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "somalia"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-06T20:40:56Z",
+        "last_seen": "2026-12-06T20:40:56Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:75b298a477": {
+        "id": "geo:conflict:75b298a477",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Surfer killed in shark attack in Australia's New South Wales, World News - AsiaOne.com",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "australia"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjBTYWg0N1VGTDIzMTVmR2kwcDMyd05paXVuMDVjUG5iZlhNNDhwRnd4d0pKaEpacWhuR0owNU9PcTYzNUlRMnRxS1FWV25LQk8wWmxQaUJOMXF5TWw1RGlMNWJ3T1ZxVDdtN3dUSXp5Um9aV0JwZFJ1SXJpQVBablkzZHdqeEhmc0g4?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjBTYWg0N1VGTDIzMTVmR2kwcDMyd05paXVuMDVjUG5iZlhNNDhwRnd4d0pKaEpacWhuR0owNU9PcTYzNUlRMnRxS1FWV25LQk8wWmxQaUJOMXF5TWw1RGlMNWJ3T1ZxVDdtN3dUSXp5Um9aV0JwZFJ1SXJpQVBablkzZHdqeEhmc0g4?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-06T20:40:56Z",
+        "last_seen": "2026-12-06T20:40:56Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:3ab9380fa2": {
+        "id": "geo:missile_strike:3ab9380fa2",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "China fires space weapon to shoot down missile from Earth in world first - The Sun",
+        "severity": 55.0,
+        "score": 33.0,
+        "countries": [
+          "china"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HVV9tb01fOEhVTGR2a0dUNmVWRXZpM0RkVUtHbWpmNUQ0SktqT29FOVEwY1ZOX2kwWGJnRkZBWXJvRWF0NHVzY1dLeXZzN2pua282VXNlUS1VZDZmRmVORnJoYzk5bXlPbnJyUU9rWmFoQXFv?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HVV9tb01fOEhVTGR2a0dUNmVWRXZpM0RkVUtHbWpmNUQ0SktqT29FOVEwY1ZOX2kwWGJnRkZBWXJvRWF0NHVzY1dLeXZzN2pua282VXNlUS1VZDZmRmVORnJoYzk5bXlPbnJyUU9rWmFoQXFv?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-04T20:57:56Z",
+        "last_seen": "2026-12-06T20:40:56Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -183,41 +427,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:3ab9380fa2": {
-        "id": "geo:conflict:3ab9380fa2",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "china"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-06T07:45:50Z",
-        "last_seen": "2026-12-06T07:45:50Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:conflict:f660745d5c": {
         "id": "geo:conflict:f660745d5c",
         "pillar": "geo",
@@ -255,48 +464,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-11-25T08:47:06Z",
-        "last_seen": "2026-12-06T07:45:50Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:chokepoint:73ae71ea05": {
-        "id": "geo:chokepoint:73ae71ea05",
-        "pillar": "geo",
-        "category": "chokepoint",
-        "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-        "category_en": "Shipping chokepoint threat",
-        "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-        "severity": 85.0,
-        "score": 51.0,
-        "countries": [
-          "iran"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "Reuters (Google News)",
-          "article.wn.com",
-          "bignewsnetwork.com",
-          "enca.com",
-          "euronews.com",
-          "hngn.com",
-          "jpost.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
         "last_seen": "2026-12-06T07:45:50Z",
         "is_local": false,
         "location": null,
@@ -535,41 +702,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-05T07:59:03Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:missile_strike:3ab9380fa2": {
-        "id": "geo:missile_strike:3ab9380fa2",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [
-          "china"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-04T20:57:56Z",
         "last_seen": "2026-12-05T07:59:03Z",
         "is_local": false,
         "location": null,
@@ -2111,39 +2243,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:f2c3399e67": {
-        "id": "geo:conflict:f2c3399e67",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Eight killed in Peruvian military helicopter crash",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [],
-        "sources": [
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-11-28T07:59:06Z",
-        "last_seen": "2026-11-28T20:15:54Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:energy_infra:a59ee23b9a": {
         "id": "geo:energy_infra:a59ee23b9a",
         "pillar": "geo",
@@ -2167,41 +2266,6 @@
         "refs": [
           {
             "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-28T20:15:54Z",
-        "last_seen": "2026-11-28T20:15:54Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:04aaf49312": {
-        "id": "geo:conflict:04aaf49312",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Dozens reported killed in series of Myanmar air attacks",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "myanmar"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
             "source": "Al Jazeera"
           }
         ],
@@ -2355,39 +2419,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:coup_unrest:7db4546f55": {
-        "id": "geo:coup_unrest:7db4546f55",
-        "pillar": "geo",
-        "category": "coup_unrest",
-        "category_th": "รัฐประหาร/ความไม่สงบทางการเมือง",
-        "category_en": "Coup / political unrest",
-        "title": "Guinea-Bissau's military leaders delay return to civilian rule until 2028",
-        "severity": 35.0,
-        "score": 21.0,
-        "countries": [],
-        "sources": [
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cm879e5yxjq5o?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cm879e5yxjq5o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-11-27T21:26:13Z",
-        "last_seen": "2026-11-27T21:26:13Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:conflict:de2d47ef1a": {
         "id": "geo:conflict:de2d47ef1a",
         "pillar": "geo",
@@ -2501,39 +2532,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:sanctions:8838731ca0": {
-        "id": "geo:sanctions:8838731ca0",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "What will Trump’s latest tariffs mean for the world?",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/inside-story/2026/11/26/what-will-trumps-latest-tariffs-mean-for-the-world?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/inside-story/2026/11/26/what-will-trumps-latest-tariffs-mean-for-the-world?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-26T21:41:10Z",
-        "last_seen": "2026-11-26T21:41:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:missile_strike:73ae71ea05": {
         "id": "geo:missile_strike:73ae71ea05",
         "pillar": "geo",
@@ -2567,145 +2565,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-11-03T06:56:57Z",
-        "last_seen": "2026-11-26T21:41:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:90d014520e": {
-        "id": "geo:sanctions:90d014520e",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "US proposes 10% tariff on Brazilian aircraft, Reuters reports - Digg",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "brazil"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MTXN2SEc1Qkd2ckdjNnNZeHhZS3Y4S3QxTWwySW40dHVVS2tUdndZUDNMV0ZvVGZJYlZCcVRxZFNVdFoySWtDaW1ZZ1dMa0hfWVE?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MTXN2SEc1Qkd2ckdjNnNZeHhZS3Y4S3QxTWwySW40dHVVS2tUdndZUDNMV0ZvVGZJYlZCcVRxZFNVdFoySWtDaW1ZZ1dMa0hfWVE?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-26T08:32:57Z",
-        "last_seen": "2026-11-26T21:41:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:0c56e3166b": {
-        "id": "geo:sanctions:0c56e3166b",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "World stocks tumble as Trump tariffs rattle markets, AI rally fades - Euronext Markets: Real-time Stock Market Data | live",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeFU0MGVaQ3FORTJicWJ1QTlNQWRob3haZGpGQUR2bDg2QXpYNHZtSTZyUGFCN256S3ZpWlI5cC1mT2MxR0NfZ2FJYXpnRVc2VG9ycTNvN1A4QzdiQmF5SWdhNEdscW9VTFFhdlhfaXJGZm4wcElWU2tyaTRrWmRMY0tSZ0JpbS1yTERnME54SmxSMWFNclRRMzgtOXJScVNVSDNkVmZwNXNaczg?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeFU0MGVaQ3FORTJicWJ1QTlNQWRob3haZGpGQUR2bDg2QXpYNHZtSTZyUGFCN256S3ZpWlI5cC1mT2MxR0NfZ2FJYXpnRVc2VG9ycTNvN1A4QzdiQmF5SWdhNEdscW9VTFFhdlhfaXJGZm4wcElWU2tyaTRrWmRMY0tSZ0JpbS1yTERnME54SmxSMWFNclRRMzgtOXJScVNVSDNkVmZwNXNaczg?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-26T21:41:10Z",
-        "last_seen": "2026-11-26T21:41:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:e074138d45": {
-        "id": "geo:sanctions:e074138d45",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "Trump’s Proposed India Tariffs: How They Compare With Rival Nations - Deccan Chronicle",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "india"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHBoalhGUFBhTTMtbzhramtCSS16cTc4SVdSOGhyU21BOTV1Vk1OVjBBU3lPbjRENDV6cVFzSENsU2tCSzAzVVF3b2hLclc5QXNZZjk4RWRXTVB6RkxHVm13YTNiOHBUU3FnWjdHcUJQY1FoZHEyejR4U2tVY1ZRZDJMWTY4bXZDSTltR1NOVVE5Q19ERGJhanN5SHZzcUtxNkd2UEcxZ1NHb0YxMG9fQtIBtgFBVV95cUxOSlByTXVfMjBRckRJbG1qY29jbUNETVZGUnpTNlRBQWVfb2Q5dzdJeURFd1JCcUZGNEFybE9MVkpPNzdLbDRGSXhNTnVZWnhHRXRnTVc0VFdaMTc0VC1NZUxISlUtUmVHXzJpRFpLOEZkdzRpVHdhNGpIclg3WE96d25tRjVHand5TERnSWo5QldPZmtZLXd3VlVXbGtmQzBySnFock1NNWQ5T2hzOVB2bmRmSk8xQQ?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHBoalhGUFBhTTMtbzhramtCSS16cTc4SVdSOGhyU21BOTV1Vk1OVjBBU3lPbjRENDV6cVFzSENsU2tCSzAzVVF3b2hLclc5QXNZZjk4RWRXTVB6RkxHVm13YTNiOHBUU3FnWjdHcUJQY1FoZHEyejR4U2tVY1ZRZDJMWTY4bXZDSTltR1NOVVE5Q19ERGJhanN5SHZzcUtxNkd2UEcxZ1NHb0YxMG9fQtIBtgFBVV95cUxOSlByTXVfMjBRckRJbG1qY29jbUNETVZGUnpTNlRBQWVfb2Q5dzdJeURFd1JCcUZGNEFybE9MVkpPNzdLbDRGSXhNTnVZWnhHRXRnTVc0VFdaMTc0VC1NZUxISlUtUmVHXzJpRFpLOEZkdzRpVHdhNGpIclg3WE96d25tRjVHand5TERnSWo5QldPZmtZLXd3VlVXbGtmQzBySnFock1NNWQ5T2hzOVB2bmRmSk8xQQ?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-11T19:41:47Z",
-        "last_seen": "2026-11-26T21:41:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:ec285935b4": {
-        "id": "geo:sanctions:ec285935b4",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "Vietnam seeks US trade deal as Trump threatens 35% tariffs, Reuters reports - Digg",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "vietnam"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TNlRFc1JMaWJaeXpMb01CSDZCbjl4Q1BBV0F4U2wxU2hReGI3bGtyZU9FVVIxb2JzUFdyMlI1Q1o5aF9Ub2pCV1NGck1xM0FiS1E?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TNlRFc1JMaWJaeXpMb01CSDZCbjl4Q1BBV0F4U2wxU2hReGI3bGtyZU9FVVIxb2JzUFdyMlI1Q1o5aF9Ub2pCV1NGck1xM0FiS1E?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-26T21:41:10Z",
         "last_seen": "2026-11-26T21:41:10Z",
         "is_local": false,
         "location": null,
@@ -2832,57 +2691,6 @@
           "spokesman.com",
           "en.shafaqna.com",
           "dominicanrepublicpost.com"
-        ],
-        "first_seen": "2026-11-25T08:47:06Z",
-        "last_seen": "2026-11-25T08:47:06Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:e1f2a10169": {
-        "id": "geo:conflict:e1f2a10169",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Poland renews push for permanent US troops after Russian incursions",
-        "severity": 30.0,
-        "score": 30.0,
-        "countries": [
-          "poland",
-          "russia",
-          "ukraine"
-        ],
-        "sources": [
-          "BBC World",
-          "foxnews.com",
-          "rnz.co.nz"
-        ],
-        "article_count": 3,
-        "links": [
-          "https://www.foxnews.com/world/nato-jet-cleared-shoot-russian-missile-poland-warsaw-pushes-us-troops",
-          "https://www.rnz.co.nz/news/world/2768856/one-every-four-minutes-720-000-russian-soldiers-killed-since-start-of-ukraine-war-new-data-suggests",
-          "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.foxnews.com/world/nato-jet-cleared-shoot-russian-missile-poland-warsaw-pushes-us-troops",
-            "source": "foxnews.com"
-          },
-          {
-            "url": "https://www.rnz.co.nz/news/world/2768856/one-every-four-minutes-720-000-russian-soldiers-killed-since-start-of-ukraine-war-new-data-suggests",
-            "source": "rnz.co.nz"
-          },
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "foxnews.com",
-          "rnz.co.nz",
-          "BBC World"
         ],
         "first_seen": "2026-11-25T08:47:06Z",
         "last_seen": "2026-11-25T08:47:06Z",
@@ -3036,77 +2844,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:missile_strike:ba059e9665": {
-        "id": "geo:missile_strike:ba059e9665",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Russian jets spark air raid alert in South Korea",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [
-          "russia",
-          "south korea"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/11/24/aje-onl-nf_russian-jets-spark-air-raid-alert-in-south-korea-241126?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/24/aje-onl-nf_russian-jets-spark-air-raid-alert-in-south-korea-241126?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-24T22:33:48Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:missile_strike:c1a682ee34": {
-        "id": "geo:missile_strike:c1a682ee34",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Ethiopian shelling of Tigray town should be investigated as possible war crimes, Amnesty says - Reuters",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [
-          "ethiopia"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaVBhcThUYl9UZXJzYTB5RFdDREtzVGs2VUJ5OG9DRjNOTGJMbUFXdzdYT0tBT1JncFVwQ25sNzlvZTR3ck93UW5rMWswRHNBbUNsczN0aS14SUtXQi1uT1ctZE1BTVYwY2xWLWZSTGN4NFBHRXJTS3hWUEhvUWR3cDg2V1FnQXFmX1I1Nkc3TW5uWHN1WGtQTDBTbzhEbjRDZFAwNjMxWDdTaG93ZjIxUmFEUDdoMFZlVHc?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaVBhcThUYl9UZXJzYTB5RFdDREtzVGs2VUJ5OG9DRjNOTGJMbUFXdzdYT0tBT1JncFVwQ25sNzlvZTR3ck93UW5rMWswRHNBbUNsczN0aS14SUtXQi1uT1ctZE1BTVYwY2xWLWZSTGN4NFBHRXJTS3hWUEhvUWR3cDg2V1FnQXFmX1I1Nkc3TW5uWHN1WGtQTDBTbzhEbjRDZFAwNjMxWDdTaG93ZjIxUmFEUDdoMFZlVHc?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-11-24T22:33:48Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:chokepoint:b3a5b7a539": {
         "id": "geo:chokepoint:b3a5b7a539",
         "pillar": "geo",
@@ -3176,42 +2913,6 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "geo:nuclear:73ae71ea05": {
-        "id": "geo:nuclear:73ae71ea05",
-        "pillar": "geo",
-        "category": "nuclear",
-        "category_th": "ภัยคุกคามนิวเคลียร์",
-        "category_en": "Nuclear threat",
-        "title": "Trump says he wants ‘permanent’ deal to stop Iran getting nuclear weapons",
-        "severity": 95.0,
-        "score": 57.0,
-        "countries": [
-          "iran"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "metro.co.uk"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/11/21/21-11-clip-trump-iran-permanent-nuclear-deal?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/21-11-clip-trump-iran-permanent-nuclear-deal?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-03T19:34:54Z",
-        "last_seen": "2026-11-21T19:25:16Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     },
     "bio_infra": {
@@ -3246,7 +2947,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -3279,7 +2980,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-04T08:00:47Z",
-        "last_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3314,7 +3015,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
         "is_local": true,
         "location": "สหรัฐฯ",
         "location_en": "US",
@@ -3349,7 +3050,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3382,7 +3083,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3415,7 +3116,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-02T02:55:59Z",
-        "last_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3448,7 +3149,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-02T02:55:59Z",
-        "last_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3481,7 +3182,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-02T02:55:59Z",
-        "last_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3514,7 +3215,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3547,7 +3248,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3580,7 +3281,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-24T22:33:48Z",
-        "last_seen": "2026-12-06T07:45:50Z",
+        "last_seen": "2026-12-06T20:40:56Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4054,58 +3755,25 @@
         "location": "กาตาร์",
         "location_en": "Qatar",
         "raw_score": 45.0
-      },
-      "bio_infra:cyber_incident:27174b03a5": {
-        "id": "bio_infra:cyber_incident:27174b03a5",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "FIFA says personal and business information stolen in cyberattack - Al Jazeera",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0Q1MUVjSVJDS29yYjFudkVhNUgycnYxZjVmU0pxV2JhWjdHZGtGX1lsRXVINkJVdmI1cnNraDVSUXEyNHVvV0hJVGtaa2trY2JtUElUNnJZaDJqRURBTUpkaE9tX0EtaG1Ta00xbC1xeVVKNlFMLXB4VFFiOVNGbkluUUdPRVByWk5qbUhPVEQtWDdkand2aDBhZWxFR3lwRVFkdVNJS3J5U21HMkHSAbMBQVVfeXFMT3ZTZmxCS1paUWxsN09ybHBkWGt5dDRTRWY1OHBLeXVvVjBlRHRiV19ZT0xidjk1cXdOejU5NGJ1dzJvX1ZWaGN6THdRZ05ObGd6anlMY2JWTExpQ3h4RXJuMmV1VEEtYmp2V2J0ejZoMW9WZ2o4NXlsLXI1YW9mcDk2aFBGWHctUUlzVEoxanRPcnF4U085bTlrekZKYzEtNWlpV2FjbkZudjM2czRsYTJkaG8?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0Q1MUVjSVJDS29yYjFudkVhNUgycnYxZjVmU0pxV2JhWjdHZGtGX1lsRXVINkJVdmI1cnNraDVSUXEyNHVvV0hJVGtaa2trY2JtUElUNnJZaDJqRURBTUpkaE9tX0EtaG1Ta00xbC1xeVVKNlFMLXB4VFFiOVNGbkluUUdPRVByWk5qbUhPVEQtWDdkand2aDBhZWxFR3lwRVFkdVNJS3J5U21HMkHSAbMBQVVfeXFMT3ZTZmxCS1paUWxsN09ybHBkWGt5dDRTRWY1OHBLeXVvVjBlRHRiV19ZT0xidjk1cXdOejU5NGJ1dzJvX1ZWaGN6THdRZ05ObGd6anlMY2JWTExpQ3h4RXJuMmV1VEEtYmp2V2J0ejZoMW9WZ2o4NXlsLXI1YW9mcDk2aFBGWHctUUlzVEoxanRPcnF4U085bTlrekZKYzEtNWlpV2FjbkZudjM2czRsYTJkaG8?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-26T21:41:10Z",
-        "last_seen": "2026-11-26T21:41:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     }
   },
   "last_valid": {
     "econ": {
       "score": 39.8,
-      "as_of": "2026-12-06T07:45:50Z"
+      "as_of": "2026-12-06T20:40:56Z"
     },
     "geo": {
-      "score": 67.6,
-      "as_of": "2026-12-06T07:45:50Z"
+      "score": 66.8,
+      "as_of": "2026-12-06T20:40:56Z"
     },
     "nat": {
-      "score": 21.0,
-      "as_of": "2026-12-06T07:45:50Z"
+      "score": 19.3,
+      "as_of": "2026-12-06T20:40:56Z"
     },
     "bio_infra": {
-      "score": 47.8,
-      "as_of": "2026-12-06T07:45:50Z"
+      "score": 45.6,
+      "as_of": "2026-12-06T20:40:56Z"
     }
   },
   "econ_indicators": {
@@ -4114,7 +3782,7 @@
       "change_pct": -8.99,
       "drawdown_pct": -39.62,
       "last_date": "2026-12-04",
-      "as_of": "2026-12-06T07:45:50Z",
+      "as_of": "2026-12-06T20:40:56Z",
       "provider": "yfinance"
     },
     "brent": {
@@ -4122,7 +3790,7 @@
       "change_pct": -3.99,
       "drawdown_pct": -22.58,
       "last_date": "2026-12-04",
-      "as_of": "2026-12-06T07:45:50Z",
+      "as_of": "2026-12-06T20:40:56Z",
       "provider": "yfinance"
     },
     "gold": {
@@ -4130,7 +3798,7 @@
       "change_pct": 3.95,
       "drawdown_pct": -28.86,
       "last_date": "2026-12-04",
-      "as_of": "2026-12-06T07:45:50Z",
+      "as_of": "2026-12-06T20:40:56Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -4138,7 +3806,7 @@
       "change_pct": -0.01,
       "drawdown_pct": -6.67,
       "last_date": "2026-12-04",
-      "as_of": "2026-12-06T07:45:50Z",
+      "as_of": "2026-12-06T20:40:56Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -4146,7 +3814,7 @@
       "change_pct": 2.63,
       "drawdown_pct": -36.98,
       "last_date": "2026-12-04",
-      "as_of": "2026-12-06T07:45:50Z",
+      "as_of": "2026-12-06T20:40:56Z",
       "provider": "yfinance"
     }
   },
@@ -4295,6 +3963,6 @@
     },
     "generated_at": "2026-12-05T20:39:48Z"
   },
-  "updated_at": "2026-12-06T07:45:50Z",
+  "updated_at": "2026-12-06T20:40:56Z",
   "version": 1
 }
