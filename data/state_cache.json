@@ -7,13 +7,12 @@
         "category": "conflict",
         "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
         "category_en": "Armed conflict",
-        "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+        "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
         "severity": 30.0,
         "score": 24.0,
         "countries": [
-          "ukraine",
           "russia",
-          "united states"
+          "ukraine"
         ],
         "sources": [
           "Al Jazeera",
@@ -27,25 +26,97 @@
         ],
         "article_count": 4,
         "links": [
-          "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss"
+          "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5"
         ],
         "refs": [
           {
-            "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+            "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-            "source": "Al Jazeera"
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
+            "source": "Reuters (Google News)"
           }
         ],
         "link_sources": [
           "BBC World",
-          "Al Jazeera"
+          "Reuters (Google News)"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:terror:33e49263a0": {
+        "id": "geo:terror:33e49263a0",
+        "pillar": "geo",
+        "category": "terror",
+        "category_th": "การก่อการร้าย",
+        "category_en": "Terrorism",
+        "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+        "severity": 35.0,
+        "score": 21.0,
+        "countries": [
+          "nigeria"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-08T18:42:48Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:terror:ffd4002ff9": {
+        "id": "geo:terror:ffd4002ff9",
+        "pillar": "geo",
+        "category": "terror",
+        "category_th": "การก่อการร้าย",
+        "category_en": "Terrorism",
+        "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+        "severity": 35.0,
+        "score": 21.0,
+        "countries": [
+          "colombia"
+        ],
+        "sources": [
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-10T03:17:10Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -59,30 +130,223 @@
         "category_en": "Armed conflict",
         "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
         "severity": 30.0,
-        "score": 18.0,
+        "score": 30.0,
         "countries": [
           "yemen",
           "saudi arabia",
-          "iran"
+          "iran",
+          "russia"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "article_count": 3,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+          "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-09T11:38:48Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:34ef27add7": {
+        "id": "geo:conflict:34ef27add7",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "uae",
+          "dr congo"
         ],
         "sources": [
           "BBC World"
         ],
         "article_count": 1,
         "links": [
-          "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+          "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss"
         ],
         "refs": [
           {
-            "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+            "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
           }
         ],
         "link_sources": [
           "BBC World"
         ],
-        "first_seen": "2026-12-09T11:38:48Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:invasion:a383595182": {
+        "id": "geo:invasion:a383595182",
+        "pillar": "geo",
+        "category": "invasion",
+        "category_th": "การรุกรานหรือประกาศสงคราม",
+        "category_en": "Invasion or declaration of war",
+        "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+        "severity": 80.0,
+        "score": 48.0,
+        "countries": [
+          "lebanon",
+          "israel"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:29bb94f597": {
+        "id": "geo:conflict:29bb94f597",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "What’s the impact of renewed violence in Somalia?",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "somalia"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-06T20:40:56Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:ed9a73c4e5": {
+        "id": "geo:conflict:ed9a73c4e5",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "israel",
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:ea94cb7c65": {
+        "id": "geo:conflict:ea94cb7c65",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Japan's military buildup reaches an island paradise where war ghosts linger - Reuters",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "japan"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXd5ZnNWWUM2OVVra1hCMGtZOE5CT2lZczZWa1pvSlJhU2ZfSENBZ1pvMEVOTmpwWjRsbUhMUzVQaWRQZ0hxMHNqRmJ0dkJtZXBlZVc4bWxaMVVta3Foc3FvRzd1YWZTc1BOSGRHUDVFdFVaaE1STUdGSkZxeGR4N19jVkQwcVA4bVlSeVZfeWJOOGpxUU56S3NsakxzNU5wTnhtM3lDX0gwSC1UN1lIXzMzaERXSkk?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXd5ZnNWWUM2OVVra1hCMGtZOE5CT2lZczZWa1pvSlJhU2ZfSENBZ1pvMEVOTmpwWjRsbUhMUzVQaWRQZ0hxMHNqRmJ0dkJtZXBlZVc4bWxaMVVta3Foc3FvRzd1YWZTc1BOSGRHUDVFdFVaaE1STUdGSkZxeGR4N19jVkQwcVA4bVlSeVZfeWJOOGpxUU56S3NsakxzNU5wTnhtM3lDX0gwSC1UN1lIXzMzaERXSkk?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-08T18:42:48Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -191,41 +455,6 @@
         ],
         "link_sources": [
           "Al Jazeera"
-        ],
-        "first_seen": "2026-12-10T03:17:10Z",
-        "last_seen": "2026-12-10T03:17:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:terror:ffd4002ff9": {
-        "id": "geo:terror:ffd4002ff9",
-        "pillar": "geo",
-        "category": "terror",
-        "category_th": "การก่อการร้าย",
-        "category_en": "Terrorism",
-        "title": "Military bombing kills at least 10 alleged gang members in Colombia - Reuters",
-        "severity": 35.0,
-        "score": 21.0,
-        "countries": [
-          "colombia"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNHY3TGx6RnN1aEI3RzVPQmV5SVNBREY5UGd0REExdUhDbWM3c3JyZnNSZjZab1VEbkkzbjNnaGI4ZEpIX1pXeDBWZjhyZk5xUk9oZENXTm96a2lESElQVGlaUk5DYW5Lb0hiZjRFX1pfMjhheVlOMVZHSmFaNUN1anhiTDNPWFZpQnpVeDEweEh0UkFyb2NjT3hiaDNtQXZ6bTZvbzNGaHRmSlJoOEdUMFh3?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNHY3TGx6RnN1aEI3RzVPQmV5SVNBREY5UGd0REExdUhDbWM3c3JyZnNSZjZab1VEbkkzbjNnaGI4ZEpIX1pXeDBWZjhyZk5xUk9oZENXTm96a2lESElQVGlaUk5DYW5Lb0hiZjRFX1pfMjhheVlOMVZHSmFaNUN1anhiTDNPWFZpQnpVeDEweEh0UkFyb2NjT3hiaDNtQXZ6bTZvbzNGaHRmSlJoOEdUMFh3?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
         ],
         "first_seen": "2026-12-10T03:17:10Z",
         "last_seen": "2026-12-10T03:17:10Z",
@@ -761,76 +990,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:terror:33e49263a0": {
-        "id": "geo:terror:33e49263a0",
-        "pillar": "geo",
-        "category": "terror",
-        "category_th": "การก่อการร้าย",
-        "category_en": "Terrorism",
-        "title": "Gunmen kill dozens in coordinated attacks in Nigeria",
-        "severity": 35.0,
-        "score": 21.0,
-        "countries": [
-          "nigeria"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-08T18:42:48Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:ea94cb7c65": {
-        "id": "geo:conflict:ea94cb7c65",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Woman in her 20s killed in Tokyo train track fall, second fatal incident at station in days - The Standard (HK)",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "japan"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPREdKN2JVYWJ6RjRTQTlyeEJWWmRvVkdxMFNNbFl1LTktVmxWd3VEY3lnUmJSS2lHNXFyWDZyemJvRWFZTEMxazRQV1BSUVlDc2RIMzhEVGNWMW5BODdBY1Qwd3VYU2x0N0JFSTJlYTVxYXJVd0FaRGdkc1QtUVFQLWlreG12UlViUkpRcWdGcDd5TGM5UXktVGlkSlRSbXJrb3g2aUN2enR0dG1TQWFOSDJLM0ZjdEdseTV2VXZWdFBIWWtFVFRvRHcyRXAyYjhjU3lsT3hTT0laUQ?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPREdKN2JVYWJ6RjRTQTlyeEJWWmRvVkdxMFNNbFl1LTktVmxWd3VEY3lnUmJSS2lHNXFyWDZyemJvRWFZTEMxazRQV1BSUVlDc2RIMzhEVGNWMW5BODdBY1Qwd3VYU2x0N0JFSTJlYTVxYXJVd0FaRGdkc1QtUVFQLWlreG12UlViUkpRcWdGcDd5TGM5UXktVGlkSlRSbXJrb3g2aUN2enR0dG1TQWFOSDJLM0ZjdEdseTV2VXZWdFBIWWtFVFRvRHcyRXAyYjhjU3lsT3hTT0laUQ?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-08T18:42:48Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:conflict:7559761218": {
         "id": "geo:conflict:7559761218",
         "pillar": "geo",
@@ -930,41 +1089,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-08T02:14:48Z",
-        "last_seen": "2026-12-08T02:14:48Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:29bb94f597": {
-        "id": "geo:conflict:29bb94f597",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Dozens reported killed in second day of clashes in Somalia",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "somalia"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-06T20:40:56Z",
         "last_seen": "2026-12-08T02:14:48Z",
         "is_local": false,
         "location": null,
@@ -2265,72 +2389,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:sanctions:fb2d232eda": {
-        "id": "geo:sanctions:fb2d232eda",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "Singapore PM slams 'unjustified' US tariff hike to 20 percent - The Standard (HK)",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmVpTU1xMEU1eGNOR3dZWFdDQW9fSFNjQU9YVHB3bjlTcTR3MGNwdWVlX3NLVzJxYTFua0tOVEcxZDl0YVFOeVJXVFVyUUxTLWlFbTRkTG5zcFVwc2JwbmRXaElsckU2SFY1ZDB5ZmlGSHZ0X3VkVUMzU0Y1UjRiN29jMFpTWUVrYXlGUkhMbE85cXdOODJ3WFl1NzB3NnZQZm8tV0pmV3pBVFppNk5meA?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmVpTU1xMEU1eGNOR3dZWFdDQW9fSFNjQU9YVHB3bjlTcTR3MGNwdWVlX3NLVzJxYTFua0tOVEcxZDl0YVFOeVJXVFVyUUxTLWlFbTRkTG5zcFVwc2JwbmRXaElsckU2SFY1ZDB5ZmlGSHZ0X3VkVUMzU0Y1UjRiN29jMFpTWUVrYXlGUkhMbE85cXdOODJ3WFl1NzB3NnZQZm8tV0pmV3pBVFppNk5meA?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-01T02:29:37Z",
-        "last_seen": "2026-12-01T02:29:37Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:a343bcd08f": {
-        "id": "geo:sanctions:a343bcd08f",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "International Criminal Court meets under cloud of US sanctions - The Financial Express",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHdRRDhGdTFlU3ZkOVcybWpxTDVucHhvOW1qUDJhSWZWMlVIb2hnTTl1a1V1bWlvd05IeV8zb0Z0NDVaWUUzd1F6UTBrb1dHWE0wd3Buc182ank2T3prNnU1TGc4cTYwTk9peTB6d0xCeGtyR3VIcWRGa0ZVT0I1WnJ0TExSTjZXcWN6TC1fcEE5WTNjb1FHdG9kMG85dkFIR1RGQ21B?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHdRRDhGdTFlU3ZkOVcybWpxTDVucHhvOW1qUDJhSWZWMlVIb2hnTTl1a1V1bWlvd05IeV8zb0Z0NDVaWUUzd1F6UTBrb1dHWE0wd3Buc182ank2T3prNnU1TGc4cTYwTk9peTB6d0xCeGtyR3VIcWRGa0ZVT0I1WnJ0TExSTjZXcWN6TC1fcEE5WTNjb1FHdG9kMG85dkFIR1RGQ21B?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-01T02:29:37Z",
-        "last_seen": "2026-12-01T02:29:37Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:conflict:94149e0675": {
         "id": "geo:conflict:94149e0675",
         "pillar": "geo",
@@ -2520,80 +2578,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:missile_strike:0c5abc2fdb": {
-        "id": "geo:missile_strike:0c5abc2fdb",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - The Standard (HK)",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [
-          "israel",
-          "palestine"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "bakersfieldnow.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFNSbGprWjRJc09ja2lxdVdXRnRqMllaVFNxRWNJU01vVXpmWXp4a2syTldrQ2x3Rm9kOWlJTm45RnpFVUQ2WVFsVVc3VGN4WlhpN1JqMk5VdUZWdFJEZHVWckRGcUk5UUpGNlBlazV0RGwyUGNaWC1xVmU2OU9pQ2g4c21na2g4LVBrbDM0bDF6ZXZZenlEZGNBX25jeUdLY1BFdjVkS2ZBbU9VNS1OQlgxdDJPWmg5ODhQOFh5eEhxMnNkT1BjWW9lYU11ZDFH?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFNSbGprWjRJc09ja2lxdVdXRnRqMllaVFNxRWNJU01vVXpmWXp4a2syTldrQ2x3Rm9kOWlJTm45RnpFVUQ2WVFsVVc3VGN4WlhpN1JqMk5VdUZWdFJEZHVWckRGcUk5UUpGNlBlazV0RGwyUGNaWC1xVmU2OU9pQ2g4c21na2g4LVBrbDM0bDF6ZXZZenlEZGNBX25jeUdLY1BFdjVkS2ZBbU9VNS1OQlgxdDJPWmg5ODhQOFh5eEhxMnNkT1BjWW9lYU11ZDFH?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-12T20:03:49Z",
-        "last_seen": "2026-11-28T20:15:54Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:energy_infra:ec9f74ca51": {
-        "id": "geo:energy_infra:ec9f74ca51",
-        "pillar": "geo",
-        "category": "energy_infra",
-        "category_th": "การโจมตีโครงสร้างพื้นฐานพลังงาน",
-        "category_en": "Attack on energy infrastructure",
-        "title": "Attack on Saudi’s Jazan refinery kills one person, disrupts operations",
-        "severity": 75.0,
-        "score": 45.0,
-        "countries": [
-          "saudi arabia"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-26T21:41:10Z",
-        "last_seen": "2026-11-26T21:41:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:nuclear:2576c23d0e": {
         "id": "geo:nuclear:2576c23d0e",
         "pillar": "geo",
@@ -2717,7 +2701,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -2750,7 +2734,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-04T08:00:47Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2762,20 +2746,20 @@
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+        "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
         "sources": [
           "CISA"
         ],
-        "article_count": 6,
+        "article_count": 7,
         "links": [
-          "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+          "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+            "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
             "source": "CISA"
           }
         ],
@@ -2783,52 +2767,19 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:817f7c2ec5": {
-        "id": "bio_infra:vuln_advisory:817f7c2ec5",
+      "bio_infra:vuln_advisory:14dbd3ffa6": {
+        "id": "bio_infra:vuln_advisory:14dbd3ffa6",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "Siemens Industrial Edge Management Pro/Virtual",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T03:17:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:74aa92cce9": {
-        "id": "bio_infra:vuln_advisory:74aa92cce9",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens Mendix OIDC Provider",
+        "title": "Systerel S2OPC",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -2837,31 +2788,31 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:fe35bd8872": {
-        "id": "bio_infra:vuln_advisory:fe35bd8872",
+      "bio_infra:vuln_advisory:db4b48c3dc": {
+        "id": "bio_infra:vuln_advisory:db4b48c3dc",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "CEFALY Connected",
+        "title": "Sunhillo Sureline",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -2870,31 +2821,31 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:228b787452": {
-        "id": "bio_infra:vuln_advisory:228b787452",
+      "bio_infra:vuln_advisory:08a79ccd00": {
+        "id": "bio_infra:vuln_advisory:08a79ccd00",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "Siemens Mendix Runtime",
+        "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -2903,19 +2854,184 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:2a66f7d789": {
+        "id": "bio_infra:vuln_advisory:2a66f7d789",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Dynon SkyView HDX EFIS",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:24abb06105": {
+        "id": "bio_infra:vuln_advisory:24abb06105",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Sungrow Logger1000A",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:c79dfa5b01": {
+        "id": "bio_infra:vuln_advisory:c79dfa5b01",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:a0e96e2f52": {
+        "id": "bio_infra:vuln_advisory:a0e96e2f52",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:de9051faf6": {
+        "id": "bio_infra:vuln_advisory:de9051faf6",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2948,7 +3064,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2981,40 +3097,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T03:17:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:fc4da4aedd": {
-        "id": "bio_infra:vuln_advisory:fc4da4aedd",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Hitachi Energy RTU500 series CMU",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3047,7 +3130,238 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:2c666781e1": {
+        "id": "bio_infra:vuln_advisory:2c666781e1",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens Industrial Edge",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:fc4da4aedd": {
+        "id": "bio_infra:vuln_advisory:fc4da4aedd",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Hitachi Energy RTU500 series CMU",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-08T18:42:48Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:228b787452": {
+        "id": "bio_infra:vuln_advisory:228b787452",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens Mendix Runtime",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-08T18:42:48Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:74aa92cce9": {
+        "id": "bio_infra:vuln_advisory:74aa92cce9",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens Mendix OIDC Provider",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-08T18:42:48Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:fe35bd8872": {
+        "id": "bio_infra:vuln_advisory:fe35bd8872",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "CEFALY Connected",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-08T18:42:48Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:9297ae4e67": {
+        "id": "bio_infra:vuln_advisory:9297ae4e67",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-02T02:55:59Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:4373ca8733": {
+        "id": "bio_infra:vuln_advisory:4373ca8733",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Nextgen Healthcare Mirth Connect (Update A)",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-02T02:55:59Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3080,73 +3394,109 @@
           "CISA"
         ],
         "first_seen": "2026-12-02T02:55:59Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:4373ca8733": {
-        "id": "bio_infra:vuln_advisory:4373ca8733",
+      "bio_infra:high_consequence:e074138d45": {
+        "id": "bio_infra:high_consequence:e074138d45",
         "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Nextgen Healthcare Mirth Connect",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
+        "category": "high_consequence",
+        "category_th": "โรคติดต่อร้ายแรง",
+        "category_en": "High-consequence disease",
+        "title": "Indian state races to fight spread of deadly Nipah virus",
+        "severity": 45.0,
+        "score": 25.0,
+        "countries": [
+          "india"
+        ],
         "sources": [
-          "CISA"
+          "Al Jazeera",
+          "BBC World"
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
+          "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-            "source": "CISA"
+            "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
           }
         ],
         "link_sources": [
-          "CISA"
+          "BBC World"
         ],
-        "first_seen": "2026-12-02T02:55:59Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "first_seen": "2026-12-07T08:29:36Z",
+        "last_seen": "2026-12-10T23:00:44Z",
+        "is_local": true,
+        "location": "อินเดีย",
+        "location_en": "India",
+        "raw_score": 27.0
+      },
+      "bio_infra:cyber_incident:134a9599b4": {
+        "id": "bio_infra:cyber_incident:134a9599b4",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data - The Standard (HK)",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:9297ae4e67": {
-        "id": "bio_infra:vuln_advisory:9297ae4e67",
+      "bio_infra:cyber_incident:499c3612d2": {
+        "id": "bio_infra:cyber_incident:499c3612d2",
         "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "OFFIS DCMTK (DICOM Toolkit)",
-        "severity": 5.0,
-        "score": 5.0,
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "Cyberattacks hit global companies from factory floors to IPO - The Business Standard",
+        "severity": 40.0,
+        "score": 24.0,
         "countries": [],
         "sources": [
-          "CISA"
+          "Reuters (Google News)"
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
+          "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDV1aG1WZnBOeWFxSHFTOGVkUEE5TUtmTzRpLW9HNXpNZkdFYndKRHNYczRpY0U0WWJoamZWaW4zRjJFOW40RFVNU2J3aTQ3YXJIVDA5TTktcmkxR0xjaFdUaW1XQTY2RTlKb0VNUTR6LVJHQm0ybmk0Ry1PYXY5N2RpNDNKbG5feDAtTUpnZnhEVE8w?oc=5"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-            "source": "CISA"
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDV1aG1WZnBOeWFxSHFTOGVkUEE5TUtmTzRpLW9HNXpNZkdFYndKRHNYczRpY0U0WWJoamZWaW4zRjJFOW40RFVNU2J3aTQ3YXJIVDA5TTktcmkxR0xjaFdUaW1XQTY2RTlKb0VNUTR6LVJHQm0ybmk0Ry1PYXY5N2RpNDNKbG5feDAtTUpnZnhEVE8w?oc=5",
+            "source": "Reuters (Google News)"
           }
         ],
         "link_sources": [
-          "CISA"
+          "Reuters (Google News)"
         ],
-        "first_seen": "2026-12-02T02:55:59Z",
-        "last_seen": "2026-12-10T03:17:10Z",
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3184,41 +3534,6 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "bio_infra:high_consequence:e074138d45": {
-        "id": "bio_infra:high_consequence:e074138d45",
-        "pillar": "bio_infra",
-        "category": "high_consequence",
-        "category_th": "โรคติดต่อร้ายแรง",
-        "category_en": "High-consequence disease",
-        "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
-        "severity": 45.0,
-        "score": 25.0,
-        "countries": [
-          "india"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-10T03:17:10Z",
-        "is_local": true,
-        "location": "อินเดีย",
-        "location_en": "India",
-        "raw_score": 27.0
       },
       "bio_infra:cyber_incident:23e591e8c3": {
         "id": "bio_infra:cyber_incident:23e591e8c3",
@@ -3668,61 +3983,61 @@
   },
   "last_valid": {
     "econ": {
-      "score": 40.8,
-      "as_of": "2026-12-10T03:17:10Z"
+      "score": 45.2,
+      "as_of": "2026-12-10T23:00:44Z"
     },
     "geo": {
-      "score": 51.8,
-      "as_of": "2026-12-10T03:17:10Z"
+      "score": 61.7,
+      "as_of": "2026-12-10T23:00:44Z"
     },
     "nat": {
-      "score": 7.2,
-      "as_of": "2026-12-10T03:17:10Z"
+      "score": 6.3,
+      "as_of": "2026-12-10T23:00:44Z"
     },
     "bio_infra": {
       "score": 41.9,
-      "as_of": "2026-12-10T03:17:10Z"
+      "as_of": "2026-12-10T23:00:44Z"
     }
   },
   "econ_indicators": {
     "vix": {
-      "last": 20.729999542236328,
-      "change_pct": 12.79,
-      "drawdown_pct": -42.24,
-      "last_date": "2026-12-09",
-      "as_of": "2026-12-10T03:17:10Z",
+      "last": 26.229999542236328,
+      "change_pct": 42.09,
+      "drawdown_pct": -26.92,
+      "last_date": "2026-12-10",
+      "as_of": "2026-12-10T23:00:44Z",
       "provider": "yfinance"
     },
     "brent": {
-      "last": 87.6500015258789,
-      "change_pct": -8.06,
-      "drawdown_pct": -25.94,
-      "last_date": "2026-12-09",
-      "as_of": "2026-12-10T03:17:10Z",
+      "last": 89.58999633789062,
+      "change_pct": -3.6,
+      "drawdown_pct": -24.3,
+      "last_date": "2026-12-10",
+      "as_of": "2026-12-10T23:00:44Z",
       "provider": "yfinance"
     },
     "gold": {
-      "last": 3806.5,
-      "change_pct": 3.45,
-      "drawdown_pct": -28.43,
-      "last_date": "2026-12-09",
-      "as_of": "2026-12-10T03:17:10Z",
+      "last": 3705.39990234375,
+      "change_pct": -1.74,
+      "drawdown_pct": -30.33,
+      "last_date": "2026-12-10",
+      "as_of": "2026-12-10T23:00:44Z",
       "provider": "yfinance"
     },
     "spx": {
-      "last": 7258.06982421875,
-      "change_pct": -1.93,
-      "drawdown_pct": -7.17,
-      "last_date": "2026-12-09",
-      "as_of": "2026-12-10T03:17:10Z",
+      "last": 7046.56982421875,
+      "change_pct": -4.85,
+      "drawdown_pct": -9.88,
+      "last_date": "2026-12-10",
+      "as_of": "2026-12-10T23:00:44Z",
       "provider": "yfinance"
     },
     "soxx": {
-      "last": 135.5500030517578,
-      "change_pct": -3.97,
-      "drawdown_pct": -37.92,
-      "last_date": "2026-12-09",
-      "as_of": "2026-12-10T03:17:10Z",
+      "last": 128.74000549316406,
+      "change_pct": -12.6,
+      "drawdown_pct": -41.04,
+      "last_date": "2026-12-10",
+      "as_of": "2026-12-10T23:00:44Z",
       "provider": "yfinance"
     }
   },
@@ -3730,142 +4045,150 @@
     "source": "gemini",
     "model": "gemini-2.5-flash",
     "prompt_version": 4,
-    "events_hash": "4277ced4fb0ebaef",
+    "events_hash": "95893bc0f75726f3",
     "event_ids": [
-      "geo:missile_strike:0aff96ead1",
-      "geo:missile_strike:8e62eec2ee"
+      "geo:conflict:8dfd5ff85f",
+      "geo:invasion:a383595182"
     ],
-    "econ_score": 40.8,
+    "econ_score": 45.2,
     "summary": {
-      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความตึงเครียดทางภูมิรัฐศาสตร์ การโจมตีทางอากาศ และมาตรการคว่ำบาตร รวมถึงเหตุการณ์ทางไซเบอร์ที่กระทบต่อภาคธุรกิจ ขณะที่ตลาดการเงินมีความผันผวนเพิ่มขึ้น โดยดัชนี VIX ปรับตัวสูงขึ้นและราคาทองคำปรับตัวขึ้นท่ามกลางความกังวล",
+      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์ที่รุนแรงขึ้น เช่น การโจมตีด้วยขีปนาวุธของกลุ่มฮูตีถล่มตึกระฟ้าในซาอุดีอาระเบีย และสงครามในยูเครน ควบคู่ไปกับความผันผวนในตลาดการเงิน โดยดัชนีความผันผวน VIX พุ่งขึ้นอย่างรวดเร็วและตลาดหุ้นปรับตัวลดลง",
       "early_warnings_th": [
         {
-          "title": "ความเสี่ยงด้านการโจมตีทางอากาศและความขัดแย้งทางภูมิรัฐศาสตร์",
+          "title": "ความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีด้วยขีปนาวุธในตะวันออกกลาง",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 เดือน",
-          "evidence_summary": "อัฟกานิสถานทำการโจมตีทางอากาศในจังหวัดบาลูจิสถานของปากีสถานเพื่อตอบโต้การโจมตี และซาอุดีอาระเบียเผชิญกับการโจมตีจากกลุ่มฮูตี",
+          "evidence_summary": "กระสุนของกลุ่มฮูตีพุ่งชนตึกระฟ้าในกรุงริยาด ส่งผลให้มีผู้ได้รับบาดเจ็บอย่างน้อย 13 คน ตามการระบุของเจ้าหน้าที่ซาอุดีอาระเบีย",
+          "refs": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
+            },
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+              "source": "Al Jazeera"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ]
+        },
+        {
+          "title": "การปฏิบัติการทางทหารและความขัดแย้งที่ต่อเนื่องในยูเครนและภูมิภาคอื่น",
+          "signal_strength": "เฝ้าระวัง",
+          "timeframe": "1-3 เดือน",
+          "evidence_summary": "ประธานาธิบดีปูตินระบุว่าการพิชิตยูเครนตะวันออกเป็นเรื่องที่หลีกเลี่ยงไม่ได้ ในขณะที่ชาวรัสเซียสอบถามว่าสงครามจะสิ้นสุดลงเมื่อใด",
           "refs": [
             {
               "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXBRNy15UWpyX1NQSTkyY1NPV2hWWnYwUF9hS0NWWUF5OUpNQmtxRThjS2JJNlFqdHpkMzlKSV85d2Q4d2hlOTI3dWt2VkJLQ3lYcTllbmsxc0ZvM3Vha3lNTDl4VU5Cb0xIdi1URktDZnNNeDhtZlVPOWFtOFRqMWhfV1E4cHE5U0NzQm5iZVBTT3NPZ1l2bXE2VjM5RWFaZDI1bHllcXpfaGlCcHZINklFQXNKM25HUGdvVTF0ZFBENm5YbVRmX2NUQ3TSAdIBQVVfeXFMTnFWSExWejJuQlV6bW05QnktWlp6eGJCMEgzQXVyRjRBaTBjTmdsc256R3hmN0RMV3RuVElyV2hpdGhoa3dOdDZmZ1ZseTRNbVFtc292cktKZ2g3MlBfWlluY1V2QXg1WGJ4Z3FCZmx5ajNRMHEzdk5OLUN6cFZ4Y1NtWXp5ckZXamhCSlZNMUF6YXk5LTFHd1p2R1hWRlFGeEFoTXJkeGJ0SFpPa2JQdFBYUGpaMDBxUlA3aUZhWDdaT2tqN1JDTE9DSHMzQVhIOENB?oc=5",
               "source": "Reuters (Google News)"
             },
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-              "source": "Al Jazeera"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
-            }
-          ]
-        },
-        {
-          "title": "มาตรการคว่ำบาตรและการคุกคามทางทะเล",
-          "signal_strength": "เฝ้าระวัง",
-          "timeframe": "1-3 เดือน",
-          "evidence_summary": "สหรัฐฯ ประกาศมาตรการคว่ำบาตรใหม่เกี่ยวกับการค้าชิ้นส่วนน้ำมันของอิหร่าน ขณะที่สหภาพยุโรปกำลังเตรียมมาตรการคว่ำบาตรเพิ่มเติม",
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
-              "source": "Al Jazeera"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
-              "source": "Reuters (Google News)"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU0pSb1kwblZySGJTRjJPUXZvUUczQ29GWWdPdjY1VUxVMWhUYno0OERrejJibVhuZFl0VGcxR1lheF9obnd6M0hsdS1uOUlsZmhSR3ROMkFBZThLQ2J6WEZScmg3WHhOR3JtSHpoYnZVcUc3OWNiOHB1VGFUdzBkTmxfYk5TdFNzUXlFamZfZUYxY3AzQ2tyYmdVZnE1QjJtYWc?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
               "source": "Reuters (Google News)"
             }
           ]
         },
         {
-          "title": "ภัยคุกคามทางไซเบอร์ต่อโครงสร้างพื้นฐานและภาคธุรกิจ",
+          "title": "เหตุการณ์โจมตีทางไซเบอร์ที่ส่งผลกระทบต่อโครงสร้างพื้นฐานระดับโลก",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 เดือน",
-          "evidence_summary": "การโจมตีทางไซเบอร์พุ่งเป้าไปที่บริษัทค้าปลีกชั้นนำของออสเตรเลียและบริษัททั่วโลกท่ามกลางการโจมตีด้วยปัญญาประดิษฐ์ที่เพิ่มขึ้น",
+          "evidence_summary": "สนามบินชางงีของสิงคโปร์กำลังตรวจสอบเหตุการณ์ข้อมูลผู้โดยสาร 1.7 ล้านคนรั่วไหล",
           "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5",
+              "source": "Reuters (Google News)"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDV1aG1WZnBOeWFxSHFTOGVkUEE5TUtmTzRpLW9HNXpNZkdFYndKRHNYczRpY0U0WWJoamZWaW4zRjJFOW40RFVNU2J3aTQ3YXJIVDA5TTktcmkxR0xjaFdUaW1XQTY2RTlKb0VNUTR6LVJHQm0ybmk0Ry1PYXY5N2RpNDNKbG5feDAtTUpnZnhEVE8w?oc=5",
+              "source": "Reuters (Google News)"
+            },
             {
               "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
               "source": "Al Jazeera"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk9ScWxERlQ0UUItenNUY0N4M0t3eDhiZmZxNlZ1ak9lOElsbHBidjJFcm4yeDJBcnhobjUyWEljVnZ2Y3I5ZVBERC00VENqbUVtRGVOS1dqSjNzWDg2bG9rRHIxZXFfTG9DUzdIN0lBdmVyd0NtbE1uOXhfYTF2Wl9DNWwtM2JuUHYzaGNxU292dTJ2UDcxNkFnQTBKNHEwTzUzZzBGV3hCUQ?oc=5",
-              "source": "Reuters (Google News)"
             }
           ]
         }
       ],
       "local_notes_th": [
-        "รายงานการระบาดของโรคไวรัสอีโบลา สายพันธุ์บุนดิบูโย (Bundibugyo virus) ในสาธารณรัฐประชาธิปไตยคองโก",
-        "รายงานการระบาดของโรคไข้หวัดนก Influenza A(H5N1) ในสหรัฐอเมริกา"
+        "รายงานการระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก (DR Congo)",
+        "รายงานการระบาดของโรคไข้หวัดนก A(H5N1) ในสหรัฐอเมริกา (US)"
       ],
-      "executive_summary_en": "Global risk is currently driven by geopolitical tensions, air strikes, sanctions, and cyber incidents impacting businesses, while financial markets show heightened volatility with a rising VIX index and safe-haven gold prices increasing amid concerns.",
+      "executive_summary_en": "Global risk is currently driven by intensifying geopolitical conflicts, such as the Houthi missile attack hitting a Riyadh skyscraper and the war in Ukraine, alongside financial market volatility marked by a sharp surge in the VIX volatility index and declining stock markets.",
       "early_warnings_en": [
         {
-          "title": "Air Strike Risks and Geopolitical Conflicts",
+          "title": "Geopolitical conflict and missile attacks in the Middle East",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 months",
-          "evidence_summary": "Afghanistan carried out airstrikes in Pakistan's Balochistan in retaliation for strikes, and Saudi Arabia faced attacks from the Houthi movement.",
+          "evidence_summary": "A Houthi projectile hit a Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "refs": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
+            },
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+              "source": "Al Jazeera"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ]
+        },
+        {
+          "title": "Ongoing military operations and conflicts in Ukraine and other regions",
+          "signal_strength": "เฝ้าระวัง",
+          "timeframe": "1-3 months",
+          "evidence_summary": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
           "refs": [
             {
               "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXBRNy15UWpyX1NQSTkyY1NPV2hWWnYwUF9hS0NWWUF5OUpNQmtxRThjS2JJNlFqdHpkMzlKSV85d2Q4d2hlOTI3dWt2VkJLQ3lYcTllbmsxc0ZvM3Vha3lNTDl4VU5Cb0xIdi1URktDZnNNeDhtZlVPOWFtOFRqMWhfV1E4cHE5U0NzQm5iZVBTT3NPZ1l2bXE2VjM5RWFaZDI1bHllcXpfaGlCcHZINklFQXNKM25HUGdvVTF0ZFBENm5YbVRmX2NUQ3TSAdIBQVVfeXFMTnFWSExWejJuQlV6bW05QnktWlp6eGJCMEgzQXVyRjRBaTBjTmdsc256R3hmN0RMV3RuVElyV2hpdGhoa3dOdDZmZ1ZseTRNbVFtc292cktKZ2g3MlBfWlluY1V2QXg1WGJ4Z3FCZmx5ajNRMHEzdk5OLUN6cFZ4Y1NtWXp5ckZXamhCSlZNMUF6YXk5LTFHd1p2R1hWRlFGeEFoTXJkeGJ0SFpPa2JQdFBYUGpaMDBxUlA3aUZhWDdaT2tqN1JDTE9DSHMzQVhIOENB?oc=5",
               "source": "Reuters (Google News)"
             },
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-              "source": "Al Jazeera"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
-            }
-          ]
-        },
-        {
-          "title": "Sanctions and Maritime Threats",
-          "signal_strength": "เฝ้าระวัง",
-          "timeframe": "1-3 months",
-          "evidence_summary": "The US announced new sanctions on Iran's oil trade, while the European Union is preparing additional sanctions.",
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
-              "source": "Al Jazeera"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
-              "source": "Reuters (Google News)"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU0pSb1kwblZySGJTRjJPUXZvUUczQ29GWWdPdjY1VUxVMWhUYno0OERrejJibVhuZFl0VGcxR1lheF9obnd6M0hsdS1uOUlsZmhSR3ROMkFBZThLQ2J6WEZScmg3WHhOR3JtSHpoYnZVcUc3OWNiOHB1VGFUdzBkTmxfYk5TdFNzUXlFamZfZUYxY3AzQ2tyYmdVZnE1QjJtYWc?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
               "source": "Reuters (Google News)"
             }
           ]
         },
         {
-          "title": "Cyber Threats to Infrastructure and Businesses",
+          "title": "Cyberattacks impacting global infrastructure",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 months",
-          "evidence_summary": "Cyberattacks hit Australia's top grocer and global companies as AI-enabled hacks mount.",
+          "evidence_summary": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data",
           "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5",
+              "source": "Reuters (Google News)"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDV1aG1WZnBOeWFxSHFTOGVkUEE5TUtmTzRpLW9HNXpNZkdFYndKRHNYczRpY0U0WWJoamZWaW4zRjJFOW40RFVNU2J3aTQ3YXJIVDA5TTktcmkxR0xjaFdUaW1XQTY2RTlKb0VNUTR6LVJHQm0ybmk0Ry1PYXY5N2RpNDNKbG5feDAtTUpnZnhEVE8w?oc=5",
+              "source": "Reuters (Google News)"
+            },
             {
               "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
               "source": "Al Jazeera"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk9ScWxERlQ0UUItenNUY0N4M0t3eDhiZmZxNlZ1ak9lOElsbHBidjJFcm4yeDJBcnhobjUyWEljVnZ2Y3I5ZVBERC00VENqbUVtRGVOS1dqSjNzWDg2bG9rRHIxZXFfTG9DUzdIN0lBdmVyd0NtbE1uOXhfYTF2Wl9DNWwtM2JuUHYzaGNxU292dTJ2UDcxNkFnQTBKNHEwTzUzZzBGV3hCUQ?oc=5",
-              "source": "Reuters (Google News)"
             }
           ]
         }
       ],
       "local_notes_en": [
-        "Outbreak report of Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo (DR Congo).",
-        "Outbreak report of Influenza A(H5N1) in the United States of America (US)."
+        "Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (DR Congo)",
+        "Disease Outbreak News: Influenza A(H5N1) - United States of America (US)"
       ]
     },
-    "generated_at": "2026-12-10T03:17:10Z"
+    "generated_at": "2026-12-10T23:00:44Z"
   },
-  "updated_at": "2026-12-10T03:17:10Z",
+  "updated_at": "2026-12-10T23:00:44Z",
   "version": 1
 }
