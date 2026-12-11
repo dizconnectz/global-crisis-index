@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T23:00:44Z",
-  "global_score": 45,
+  "generated_at": "2026-12-11T15:20:26Z",
+  "global_score": 48,
   "band": {
-    "key": "watch",
-    "min": 21,
-    "max": 45,
-    "label_th": "เฝ้าระวัง / ผันผวนระดับภูมิภาค",
-    "label_en": "Watch / regional volatility",
-    "color": "yellow"
+    "key": "high",
+    "min": 46,
+    "max": 70,
+    "label_th": "ตึงเครียดสูง / กระทบห่วงโซ่โลก",
+    "label_en": "High tension / global supply-chain impact",
+    "color": "orange"
   },
   "formula": {
-    "base": 44.64,
+    "base": 47.54,
     "boost": 0.0,
     "cross_confirmed": false,
-    "max1": 61.7,
-    "max2": 45.2,
+    "max1": 66.3,
+    "max2": 49.0,
     "max1_pillar": "geo"
   },
   "pillars": {
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 45.2,
+      "score": 49.0,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -35,51 +35,51 @@
           "key": "vix",
           "label_th": "ดัชนีความผันผวน VIX",
           "label_en": "VIX volatility index",
-          "value": 26.23,
+          "value": 25.68,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "+42.1% (5 วันทำการ)",
-          "hint_en": "+42.1% (5 trading days)"
+          "hint": "+18.5% (5 วันทำการ)",
+          "hint_en": "+18.5% (5 trading days)"
         },
         {
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 89.59,
+          "value": 82.2,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
-          "hint": "-3.6% (5 วันทำการ)",
-          "hint_en": "-3.6% (5 trading days)"
+          "hint": "-10.3% (5 วันทำการ)",
+          "hint_en": "-10.3% (5 trading days)"
         },
         {
           "key": "gold",
           "label_th": "ทองคำ (Safe Haven)",
           "label_en": "Gold (safe haven)",
-          "value": 3705.4,
+          "value": 3714.4,
           "unit": "USD/ออนซ์",
           "unit_en": "USD/oz",
-          "hint": "-1.7% (5 วันทำการ)",
-          "hint_en": "-1.7% (5 trading days)"
+          "hint": "-1.8% (5 วันทำการ)",
+          "hint_en": "-1.8% (5 trading days)"
         },
         {
           "key": "spx",
           "label_th": "ดัชนี S&P 500",
           "label_en": "S&P 500 index",
-          "value": 7046.57,
+          "value": 7048.17,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "-4.8% (5 วันทำการ)",
-          "hint_en": "-4.8% (5 trading days)"
+          "hint": "-3.4% (5 วันทำการ)",
+          "hint_en": "-3.4% (5 trading days)"
         },
         {
           "key": "soxx",
           "label_th": "ดัชนีเซมิคอนดักเตอร์ SOXX",
           "label_en": "SOXX semiconductor ETF",
-          "value": 128.74,
+          "value": 130.17,
           "unit": "USD",
           "unit_en": "USD",
-          "hint": "-12.6% (5 วันทำการ)",
-          "hint_en": "-12.6% (5 trading days)"
+          "hint": "-5.4% (5 วันทำการ)",
+          "hint_en": "-5.4% (5 trading days)"
         }
       ],
       "indicators": [
@@ -91,12 +91,12 @@
           "unit_en": "pts",
           "ticker": "^VIX",
           "weight": 0.3,
-          "value": 26.23,
-          "change_pct": 42.09,
-          "drawdown_pct": -26.92,
-          "score": 53.7,
+          "value": 25.68,
+          "change_pct": 18.5,
+          "drawdown_pct": -28.45,
+          "score": 52.0,
           "status": "ok",
-          "last_date": "2026-12-10",
+          "last_date": "2026-12-11",
           "provider": "yfinance"
         },
         {
@@ -107,12 +107,12 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 89.59,
-          "change_pct": -3.6,
-          "drawdown_pct": -24.3,
-          "score": 29.5,
+          "value": 82.2,
+          "change_pct": -10.29,
+          "drawdown_pct": -30.54,
+          "score": 49.8,
           "status": "ok",
-          "last_date": "2026-12-10",
+          "last_date": "2026-12-11",
           "provider": "yfinance"
         },
         {
@@ -123,12 +123,12 @@
           "unit_en": "USD/oz",
           "ticker": "GC=F",
           "weight": 0.1,
-          "value": 3705.4,
-          "change_pct": -1.74,
-          "drawdown_pct": -30.33,
+          "value": 3714.4,
+          "change_pct": -1.82,
+          "drawdown_pct": -30.16,
           "score": 5.0,
           "status": "ok",
-          "last_date": "2026-12-10",
+          "last_date": "2026-12-11",
           "provider": "yfinance"
         },
         {
@@ -139,12 +139,12 @@
           "unit_en": "pts",
           "ticker": "^GSPC",
           "weight": 0.2,
-          "value": 7046.57,
-          "change_pct": -4.85,
-          "drawdown_pct": -9.88,
-          "score": 37.1,
+          "value": 7048.17,
+          "change_pct": -3.41,
+          "drawdown_pct": -9.86,
+          "score": 34.3,
           "status": "ok",
-          "last_date": "2026-12-10",
+          "last_date": "2026-12-11",
           "provider": "yfinance"
         },
         {
@@ -155,12 +155,12 @@
           "unit_en": "USD",
           "ticker": "SOXX",
           "weight": 0.15,
-          "value": 128.74,
-          "change_pct": -12.6,
-          "drawdown_pct": -41.04,
-          "score": 92.1,
+          "value": 130.17,
+          "change_pct": -5.4,
+          "drawdown_pct": -40.38,
+          "score": 90.8,
           "status": "ok",
-          "last_date": "2026-12-10",
+          "last_date": "2026-12-11",
           "provider": "yfinance"
         }
       ],
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 61.7,
+      "score": 66.3,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -178,6 +178,48 @@
       "note": null,
       "top_events": [
         {
+          "id": "geo:chokepoint:c4e7ac099d",
+          "pillar": "geo",
+          "category": "chokepoint",
+          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
+          "category_en": "Shipping chokepoint threat",
+          "title": "Cubans' mental health at breaking point as US blockade bites",
+          "severity": 85.0,
+          "score": 51.0,
+          "countries": [
+            "cuba"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "BBC World",
+            "dominicanrepublicpost.com",
+            "en.shafaqna.com",
+            "freemalaysiatoday.com",
+            "grenadachronicle.com",
+            "japantoday.com",
+            "spokesman.com"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
+            }
+          ],
+          "link_sources": [
+            "BBC World"
+          ],
+          "first_seen": "2026-11-25T08:47:06Z",
+          "last_seen": "2026-12-11T15:20:26Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
           "id": "geo:invasion:a383595182",
           "pillar": "geo",
           "category": "invasion",
@@ -185,7 +227,7 @@
           "category_en": "Invasion or declaration of war",
           "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
           "severity": 80.0,
-          "score": 48.0,
+          "score": 43.0,
           "countries": [
             "lebanon",
             "israel"
@@ -221,7 +263,7 @@
           "category_en": "Armed conflict",
           "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
           "severity": 30.0,
-          "score": 30.0,
+          "score": 26.9,
           "countries": [
             "yemen",
             "saudi arabia",
@@ -273,7 +315,7 @@
           "category_en": "Air / missile strikes",
           "title": "France Launches First Official Step Toward 2,500 km Ballistic Missile Ahead of 2035 Delivery - UNITED24 Media",
           "severity": 55.0,
-          "score": 28.9,
+          "score": 25.9,
           "countries": [
             "france",
             "united states"
@@ -309,7 +351,7 @@
           "category_en": "Air / missile strikes",
           "title": "Afghanistan Carries Out Airstrikes in Pakistan's Balochistan in Retaliation for Strikes - Deccan Chronicle",
           "severity": 55.0,
-          "score": 28.9,
+          "score": 25.9,
           "countries": [
             "afghanistan",
             "pakistan"
@@ -336,48 +378,6 @@
           "location": null,
           "location_en": null,
           "raw_score": null
-        },
-        {
-          "id": "geo:chokepoint:73ae71ea05",
-          "pillar": "geo",
-          "category": "chokepoint",
-          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-          "category_en": "Shipping chokepoint threat",
-          "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
-          "severity": 85.0,
-          "score": 26.2,
-          "countries": [
-            "iran"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "Reuters (Google News)",
-            "article.wn.com",
-            "bignewsnetwork.com",
-            "enca.com",
-            "euronews.com",
-            "hngn.com",
-            "jpost.com"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss"
-          ],
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-              "source": "Al Jazeera"
-            }
-          ],
-          "link_sources": [
-            "Al Jazeera"
-          ],
-          "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-06T20:40:56Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
         }
       ],
       "metrics": [
@@ -385,7 +385,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 70,
+          "value": 72,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -395,7 +395,7 @@
           "key": "new_events",
           "label_th": "เหตุการณ์ใหม่รอบนี้",
           "label_en": "New events this run",
-          "value": 1,
+          "value": 0,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -405,7 +405,7 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 115,
+          "value": 99,
           "unit": "ชิ้น",
           "unit_en": "articles",
           "hint": "ยุบรวมเหลือ 9 กลุ่มเหตุการณ์",
@@ -416,7 +416,7 @@
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 6.3,
+      "score": 6.4,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -459,7 +459,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 104,
+          "value": 145,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -470,7 +470,7 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 41.9,
+      "score": 41.5,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -505,7 +505,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-04T08:00:47Z",
-          "last_seen": "2026-12-10T23:00:44Z",
+          "last_seen": "2026-12-11T15:20:26Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -538,7 +538,7 @@
             "Reuters (Google News)"
           ],
           "first_seen": "2026-12-10T23:00:44Z",
-          "last_seen": "2026-12-10T23:00:44Z",
+          "last_seen": "2026-12-11T15:20:26Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -552,7 +552,7 @@
           "category_en": "Actual cyber incident",
           "title": "Cyberattacks hit global companies from factory floors to IPO - The Business Standard",
           "severity": 40.0,
-          "score": 24.0,
+          "score": 21.5,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -585,7 +585,7 @@
           "category_en": "Actual cyber incident",
           "title": "Kenya court declares $2.5bn US health deal unconstitutional",
           "severity": 40.0,
-          "score": 21.0,
+          "score": 18.8,
           "countries": [],
           "sources": [
             "BBC World"
@@ -618,7 +618,7 @@
           "category_en": "Actual cyber incident",
           "title": "Moment French billionaire is slapped in the face as he arrives at court",
           "severity": 40.0,
-          "score": 18.9,
+          "score": 16.9,
           "countries": [
             "france"
           ],
@@ -651,7 +651,7 @@
           "key": "health",
           "label_th": "เหตุการณ์สุขภาพที่ติดตาม",
           "label_en": "Health events tracked",
-          "value": 8,
+          "value": 7,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -685,38 +685,38 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 61.7,
-      "contribution": 21.6,
-      "headline": "การรุกรานหรือประกาศสงคราม: US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
-      "headline_en": "Invasion or declaration of war: US ends temporary legal status for Lebanon despite ongoing Israeli invasion"
+      "score": 66.3,
+      "contribution": 23.2,
+      "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Cubans' mental health at breaking point as US blockade bites",
+      "headline_en": "Shipping chokepoint threat: Cubans' mental health at breaking point as US blockade bites"
     },
     {
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 45.2,
-      "contribution": 15.8,
-      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 128.74 USD",
-      "headline_en": "SOXX semiconductor ETF 128.74 USD"
+      "score": 49.0,
+      "contribution": 17.1,
+      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 130.17 USD",
+      "headline_en": "SOXX semiconductor ETF 130.17 USD"
     },
     {
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 41.9,
-      "contribution": 6.3,
+      "score": 41.5,
+      "contribution": 6.2,
       "headline": "การระบาดของโรค: Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global",
       "headline_en": "Disease outbreak: Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global"
     }
   ],
   "summary": {
-    "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์ที่รุนแรงขึ้น เช่น การโจมตีด้วยขีปนาวุธของกลุ่มฮูตีถล่มตึกระฟ้าในซาอุดีอาระเบีย และสงครามในยูเครน ควบคู่ไปกับความผันผวนในตลาดการเงิน โดยดัชนีความผันผวน VIX พุ่งขึ้นอย่างรวดเร็วและตลาดหุ้นปรับตัวลดลง",
+    "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยความตึงเครียดทางภูมิรัฐศาสตร์และการโจมตีด้วยขีปนาวุธในหลายภูมิภาค ควบคู่ไปกับความผันผวนในตลาดการเงินที่ดัชนี VIX ปรับตัวสูงขึ้นและหุ้นสหรัฐฯ ปรับตัวลดลง",
     "early_warnings_th": [
       {
-        "title": "ความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีด้วยขีปนาวุธในตะวันออกกลาง",
+        "title": "ความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีด้วยขีปนาวุธ",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "กระสุนของกลุ่มฮูตีพุ่งชนตึกระฟ้าในกรุงริยาด ส่งผลให้มีผู้ได้รับบาดเจ็บอย่างน้อย 13 คน ตามการระบุของเจ้าหน้าที่ซาอุดีอาระเบีย",
+        "evidence_summary": "มีรายงานการโจมตีด้วยขีปนาวุธจากกลุ่มฮูตีใส่ตึกระฟ้าในกรุงริยาดประเทศซาอุดีอาระเบีย รวมถึงการโจมตีทางอากาศระหว่างอัฟกานิสถานและปากีสถาน",
         "refs": [
           {
             "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
@@ -733,57 +733,23 @@
         ]
       },
       {
-        "title": "การปฏิบัติการทางทหารและความขัดแย้งที่ต่อเนื่องในยูเครนและภูมิภาคอื่น",
+        "title": "ความผันผวนของตลาดการเงินและดัชนีความผันผวน",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "ประธานาธิบดีปูตินระบุว่าการพิชิตยูเครนตะวันออกเป็นเรื่องที่หลีกเลี่ยงไม่ได้ ในขณะที่ชาวรัสเซียสอบถามว่าสงครามจะสิ้นสุดลงเมื่อใด",
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXBRNy15UWpyX1NQSTkyY1NPV2hWWnYwUF9hS0NWWUF5OUpNQmtxRThjS2JJNlFqdHpkMzlKSV85d2Q4d2hlOTI3dWt2VkJLQ3lYcTllbmsxc0ZvM3Vha3lNTDl4VU5Cb0xIdi1URktDZnNNeDhtZlVPOWFtOFRqMWhfV1E4cHE5U0NzQm5iZVBTT3NPZ1l2bXE2VjM5RWFaZDI1bHllcXpfaGlCcHZINklFQXNKM25HUGdvVTF0ZFBENm5YbVRmX2NUQ3TSAdIBQVVfeXFMTnFWSExWejJuQlV6bW05QnktWlp6eGJCMEgzQXVyRjRBaTBjTmdsc256R3hmN0RMV3RuVElyV2hpdGhoa3dOdDZmZ1ZseTRNbVFtc292cktKZ2g3MlBfWlluY1V2QXg1WGJ4Z3FCZmx5ajNRMHEzdk5OLUN6cFZ4Y1NtWXp5ckZXamhCSlZNMUF6YXk5LTFHd1p2R1hWRlFGeEFoTXJkeGJ0SFpPa2JQdFBYUGpaMDBxUlA3aUZhWDdaT2tqN1JDTE9DSHMzQVhIOENB?oc=5",
-            "source": "Reuters (Google News)"
-          },
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ]
-      },
-      {
-        "title": "เหตุการณ์โจมตีทางไซเบอร์ที่ส่งผลกระทบต่อโครงสร้างพื้นฐานระดับโลก",
-        "signal_strength": "เฝ้าระวัง",
-        "timeframe": "1-3 เดือน",
-        "evidence_summary": "สนามบินชางงีของสิงคโปร์กำลังตรวจสอบเหตุการณ์ข้อมูลผู้โดยสาร 1.7 ล้านคนรั่วไหล",
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5",
-            "source": "Reuters (Google News)"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDV1aG1WZnBOeWFxSHFTOGVkUEE5TUtmTzRpLW9HNXpNZkdFYndKRHNYczRpY0U0WWJoamZWaW4zRjJFOW40RFVNU2J3aTQ3YXJIVDA5TTktcmkxR0xjaFdUaW1XQTY2RTlKb0VNUTR6LVJHQm0ybmk0Ry1PYXY5N2RpNDNKbG5feDAtTUpnZnhEVE8w?oc=5",
-            "source": "Reuters (Google News)"
-          },
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ]
+        "evidence_summary": "ดัชนีความผันผวน VIX ปรับตัวเพิ่มขึ้นร้อยละ 18.5 ในขณะที่ดัชนี S&P 500 และหุ้นกลุ่มเซมิคอนดักเตอร์ปรับตัวลดลง",
+        "refs": []
       }
     ],
     "local_notes_th": [
-      "รายงานการระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก (DR Congo)",
-      "รายงานการระบาดของโรคไข้หวัดนก A(H5N1) ในสหรัฐอเมริกา (US)"
+      "มีการรายงานข่าวการแพร่ระบาดของโรคติดเชื้อไวรัสอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก"
     ],
-    "executive_summary_en": "Global risk is currently driven by intensifying geopolitical conflicts, such as the Houthi missile attack hitting a Riyadh skyscraper and the war in Ukraine, alongside financial market volatility marked by a sharp surge in the VIX volatility index and declining stock markets.",
+    "executive_summary_en": "Current global risk is driven by geopolitical tensions and missile strikes across multiple regions, coupled with financial market volatility as the VIX index surged and US equities declined.",
     "early_warnings_en": [
       {
-        "title": "Geopolitical conflict and missile attacks in the Middle East",
+        "title": "Geopolitical Conflicts and Missile Strikes",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 months",
-        "evidence_summary": "A Houthi projectile hit a Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "evidence_summary": "Reports indicated a Houthi projectile hit a Riyadh skyscraper in Saudi Arabia, alongside airstrikes between Afghanistan and Pakistan.",
         "refs": [
           {
             "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
@@ -800,53 +766,19 @@
         ]
       },
       {
-        "title": "Ongoing military operations and conflicts in Ukraine and other regions",
+        "title": "Financial Market Volatility and Volatility Index",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 months",
-        "evidence_summary": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXBRNy15UWpyX1NQSTkyY1NPV2hWWnYwUF9hS0NWWUF5OUpNQmtxRThjS2JJNlFqdHpkMzlKSV85d2Q4d2hlOTI3dWt2VkJLQ3lYcTllbmsxc0ZvM3Vha3lNTDl4VU5Cb0xIdi1URktDZnNNeDhtZlVPOWFtOFRqMWhfV1E4cHE5U0NzQm5iZVBTT3NPZ1l2bXE2VjM5RWFaZDI1bHllcXpfaGlCcHZINklFQXNKM25HUGdvVTF0ZFBENm5YbVRmX2NUQ3TSAdIBQVVfeXFMTnFWSExWejJuQlV6bW05QnktWlp6eGJCMEgzQXVyRjRBaTBjTmdsc256R3hmN0RMV3RuVElyV2hpdGhoa3dOdDZmZ1ZseTRNbVFtc292cktKZ2g3MlBfWlluY1V2QXg1WGJ4Z3FCZmx5ajNRMHEzdk5OLUN6cFZ4Y1NtWXp5ckZXamhCSlZNMUF6YXk5LTFHd1p2R1hWRlFGeEFoTXJkeGJ0SFpPa2JQdFBYUGpaMDBxUlA3aUZhWDdaT2tqN1JDTE9DSHMzQVhIOENB?oc=5",
-            "source": "Reuters (Google News)"
-          },
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ]
-      },
-      {
-        "title": "Cyberattacks impacting global infrastructure",
-        "signal_strength": "เฝ้าระวัง",
-        "timeframe": "1-3 months",
-        "evidence_summary": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data",
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5",
-            "source": "Reuters (Google News)"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDV1aG1WZnBOeWFxSHFTOGVkUEE5TUtmTzRpLW9HNXpNZkdFYndKRHNYczRpY0U0WWJoamZWaW4zRjJFOW40RFVNU2J3aTQ3YXJIVDA5TTktcmkxR0xjaFdUaW1XQTY2RTlKb0VNUTR6LVJHQm0ybmk0Ry1PYXY5N2RpNDNKbG5feDAtTUpnZnhEVE8w?oc=5",
-            "source": "Reuters (Google News)"
-          },
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ]
+        "evidence_summary": "The VIX volatility index rose by 18.5 percent while the S&P 500 index and semiconductor shares declined.",
+        "refs": []
       }
     ],
     "local_notes_en": [
-      "Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (DR Congo)",
-      "Disease Outbreak News: Influenza A(H5N1) - United States of America (US)"
+      "An outbreak of Ebola disease caused by the Bundibugyo virus was reported in the Democratic Republic of the Congo."
     ],
     "source": "gemini",
     "model": "gemini-2.5-flash",
-    "generated_at": "2026-12-10T23:00:44Z"
+    "generated_at": "2026-12-11T15:20:26Z"
   },
   "local_events": [
     {
@@ -880,46 +812,11 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-10T23:00:44Z",
+      "last_seen": "2026-12-11T15:20:26Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
       "raw_score": 45.0
-    },
-    {
-      "id": "bio_infra:high_consequence:afa09db868",
-      "pillar": "bio_infra",
-      "category": "high_consequence",
-      "category_th": "โรคติดต่อร้ายแรง",
-      "category_en": "High-consequence disease",
-      "title": "Disease Outbreak News: Influenza A(H5N1) - United States of America",
-      "severity": 45.0,
-      "score": 17.5,
-      "countries": [
-        "united states"
-      ],
-      "sources": [
-        "WHO DON"
-      ],
-      "article_count": 1,
-      "links": [
-        "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629"
-      ],
-      "refs": [
-        {
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629",
-          "source": "WHO DON"
-        }
-      ],
-      "link_sources": [
-        "WHO DON"
-      ],
-      "first_seen": "2026-11-24T22:33:48Z",
-      "last_seen": "2026-12-08T18:42:48Z",
-      "is_local": true,
-      "location": "สหรัฐฯ",
-      "location_en": "US",
-      "raw_score": 31.6
     }
   ],
   "data_status": {
@@ -931,9 +828,9 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-10T23:00:46Z",
+        "fetched_at": "2026-12-11T15:20:28Z",
         "items": 5,
-        "data_as_of": "2026-12-10",
+        "data_as_of": "2026-12-11",
         "error": null,
         "note": null,
         "optional": false
@@ -942,7 +839,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-10T23:01:04Z",
+        "fetched_at": "2026-12-11T15:20:38Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -953,9 +850,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-10T23:00:44Z",
-        "items": 36,
-        "data_as_of": "2026-12-10T22:16:10Z",
+        "fetched_at": "2026-12-11T15:20:26Z",
+        "items": 25,
+        "data_as_of": "2026-12-11T15:11:21Z",
         "error": null,
         "note": null,
         "optional": false
@@ -964,9 +861,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-10T23:00:44Z",
+        "fetched_at": "2026-12-11T15:20:26Z",
         "items": 25,
-        "data_as_of": "2026-12-10T22:19:37Z",
+        "data_as_of": "2026-12-11T14:55:38Z",
         "error": null,
         "note": null,
         "optional": false
@@ -975,9 +872,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-10T23:00:44Z",
-        "items": 54,
-        "data_as_of": "2026-12-10T22:36:29Z",
+        "fetched_at": "2026-12-11T15:20:27Z",
+        "items": 49,
+        "data_as_of": "2026-12-11T15:12:51Z",
         "error": null,
         "note": null,
         "optional": false
@@ -986,7 +883,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-10T23:00:44Z",
+        "fetched_at": "2026-12-11T15:20:27Z",
         "items": 2,
         "data_as_of": "2026-12-05T05:49:35Z",
         "error": null,
@@ -997,9 +894,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-10T23:00:46Z",
-        "items": 125,
-        "data_as_of": "2026-12-09T15:07:33Z",
+        "fetched_at": "2026-12-11T15:20:28Z",
+        "items": 161,
+        "data_as_of": "2026-12-11T12:41:42Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1008,7 +905,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-10T23:00:44Z",
+        "fetched_at": "2026-12-11T15:20:26Z",
         "items": 20,
         "data_as_of": "2026-12-04T20:00:00Z",
         "error": null,
@@ -1019,7 +916,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-10T23:00:44Z",
+        "fetched_at": "2026-12-11T15:20:26Z",
         "items": 30,
         "data_as_of": "2026-12-10T12:00:00Z",
         "error": null,

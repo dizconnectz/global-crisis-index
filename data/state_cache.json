@@ -1,15 +1,92 @@
 {
   "active_events": {
     "geo": {
+      "geo:sanctions:3ab9380fa2": {
+        "id": "geo:sanctions:3ab9380fa2",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "china"
+        ],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-11T15:20:26Z",
+        "last_seen": "2026-12-11T15:20:26Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:chokepoint:c4e7ac099d": {
+        "id": "geo:chokepoint:c4e7ac099d",
+        "pillar": "geo",
+        "category": "chokepoint",
+        "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
+        "category_en": "Shipping chokepoint threat",
+        "title": "Cubans' mental health at breaking point as US blockade bites",
+        "severity": 85.0,
+        "score": 51.0,
+        "countries": [
+          "cuba"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "dominicanrepublicpost.com",
+          "en.shafaqna.com",
+          "freemalaysiatoday.com",
+          "grenadachronicle.com",
+          "japantoday.com",
+          "spokesman.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-11-25T08:47:06Z",
+        "last_seen": "2026-12-11T15:20:26Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
       "geo:conflict:a59ee23b9a": {
         "id": "geo:conflict:a59ee23b9a",
         "pillar": "geo",
         "category": "conflict",
         "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
         "category_en": "Armed conflict",
-        "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+        "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
         "severity": 30.0,
-        "score": 24.0,
+        "score": 21.5,
         "countries": [
           "russia",
           "ukraine"
@@ -24,27 +101,236 @@
           "edp24.co.uk",
           "freerepublic.com"
         ],
-        "article_count": 4,
+        "article_count": 2,
         "links": [
-          "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5"
+          "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss"
         ],
         "refs": [
           {
-            "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
+            "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-12-11T15:20:26Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:14d281fd80": {
+        "id": "geo:conflict:14d281fd80",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "yemen"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss"
+        ],
+        "refs": [
           {
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
+            "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-11T15:20:26Z",
+        "last_seen": "2026-12-11T15:20:26Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:ffd4002ff9": {
+        "id": "geo:conflict:ffd4002ff9",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "colombia"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-10T03:17:10Z",
+        "last_seen": "2026-12-11T15:20:26Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:79469f8c52": {
+        "id": "geo:sanctions:79469f8c52",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "EU expected to lift sanctions on Venezuela's Rodriguez, sources say - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "european union",
+          "venezuela"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5zODU4M0N2T3NxMmgzYjhJV0dzVzFiYnNubGx5N1FnUUZIN0JwZE4zbVpHSHpXODdVMFBXcDFuOVFUMThzbUl3eThUY29KbzBvUUFyM3JqczFpeWZFb3BIWUhpWjRwcEJQLTJkalFWd1lrZ0VkaVJZNlk1ZnZId05Ga3dFNmNJTENuUjJEcHEtUmdlWWw5Q3FZZE5SQnVYUkhtMXRDSmZBS0NLVl9Z?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5zODU4M0N2T3NxMmgzYjhJV0dzVzFiYnNubGx5N1FnUUZIN0JwZE4zbVpHSHpXODdVMFBXcDFuOVFUMThzbUl3eThUY29KbzBvUUFyM3JqczFpeWZFb3BIWUhpWjRwcEJQLTJkalFWd1lrZ0VkaVJZNlk1ZnZId05Ga3dFNmNJTENuUjJEcHEtUmdlWWw5Q3FZZE5SQnVYUkhtMXRDSmZBS0NLVl9Z?oc=5",
             "source": "Reuters (Google News)"
           }
         ],
         "link_sources": [
-          "BBC World",
           "Reuters (Google News)"
         ],
-        "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "first_seen": "2026-12-11T15:20:26Z",
+        "last_seen": "2026-12-11T15:20:26Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:73ae71ea05": {
+        "id": "geo:conflict:73ae71ea05",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "US House backs resolution seeking to end Iran war - Reuters",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "nypost.com",
+          "truthout.org",
+          "wfmz.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-02T07:08:00Z",
+        "last_seen": "2026-12-11T15:20:26Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:77a2b38ba5": {
+        "id": "geo:sanctions:77a2b38ba5",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Bets on Trump tariff U-turn slash cost of aluminium for US buyers - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDg2bGJFekhLbldzQmgxTHQtT3VIaElqSGxhSkFMMHlwbWpMMXpranpQeU84bW5vc2ZoMGVXWVNwOUtfV3dPNjFEQTZ4M1R5c0pxcWVYckFULXpkWUNmakVIMHBURWZOa1VkTTdSQ1pYbEpuT1g4ZERzQTUyNkEwMjllMHBIMHlNYlhUTEIwM3VjT3FuX1FJVlN6OVBhcHlmc1pEWUMxdTY1dw?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDg2bGJFekhLbldzQmgxTHQtT3VIaElqSGxhSkFMMHlwbWpMMXpranpQeU84bW5vc2ZoMGVXWVNwOUtfV3dPNjFEQTZ4M1R5c0pxcWVYckFULXpkWUNmakVIMHBURWZOa1VkTTdSQ1pYbEpuT1g4ZERzQTUyNkEwMjllMHBIMHlNYlhUTEIwM3VjT3FuX1FJVlN6OVBhcHlmc1pEWUMxdTY1dw?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-11T15:20:26Z",
+        "last_seen": "2026-12-11T15:20:26Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:ea8e466faf": {
+        "id": "geo:sanctions:ea8e466faf",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "A $6 Indian whisky outsells every Scotch. It's now caught in India-UK tariff dispute - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "india",
+          "united kingdom"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtDQUZaZFJ6NW9QRGd4bnBaYXRUZHBvMmk2ZVc4Y215MFBBOHR1QU05WlBxWnhuaEV5UWNjVEkyYndPaGdnWG1lWTVfelIwN0hJSzk3SXpRcjJERVI1N3hsTkhkYWVHQlo3RjV2dlg4WU4zTHlNZkdTeU12cDVpQ2VNaW5qWjJWUzdTX0xGUWthcEc3VnQwWThRSnFRdFZDMkFnQVdncjJNWnRRODRLdTVrM24xOE55ekN2eFA3blJDZw?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtDQUZaZFJ6NW9QRGd4bnBaYXRUZHBvMmk2ZVc4Y215MFBBOHR1QU05WlBxWnhuaEV5UWNjVEkyYndPaGdnWG1lWTVfelIwN0hJSzk3SXpRcjJERVI1N3hsTkhkYWVHQlo3RjV2dlg4WU4zTHlNZkdTeU12cDVpQ2VNaW5qWjJWUzdTX0xGUWthcEc3VnQwWThRSnFRdFZDMkFnQVdncjJNWnRRODRLdTVrM24xOE55ekN2eFA3blJDZw?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-11T15:20:26Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -382,81 +668,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-03T07:43:42Z",
-        "last_seen": "2026-12-10T03:17:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:73ae71ea05": {
-        "id": "geo:conflict:73ae71ea05",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "iran"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "nypost.com",
-          "truthout.org",
-          "wfmz.com"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T07:08:00Z",
-        "last_seen": "2026-12-10T03:17:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:ffd4002ff9": {
-        "id": "geo:conflict:ffd4002ff9",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "One killed in drone attack that Colombian president says targeted him",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "colombia"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-10T03:17:10Z",
         "last_seen": "2026-12-10T03:17:10Z",
         "is_local": false,
         "location": null,
@@ -2213,41 +2424,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:8703707a64": {
-        "id": "geo:conflict:8703707a64",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Ressa recounts ‘hog tied’ drug-war victims at Duterte trial",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "philippines"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/3/ressa-recounts-hog-tied-drug-war-victims-at-duterte-trial?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/ressa-recounts-hog-tied-drug-war-victims-at-duterte-trial?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-03T07:43:42Z",
-        "last_seen": "2026-12-03T07:43:42Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:chokepoint:53b16f6dfd": {
         "id": "geo:chokepoint:53b16f6dfd",
         "pillar": "geo",
@@ -2389,64 +2565,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:94149e0675": {
-        "id": "geo:conflict:94149e0675",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Pakistan to send troops to support Saudi Arabia",
-        "severity": 30.0,
-        "score": 30.0,
-        "countries": [
-          "pakistan",
-          "saudi arabia",
-          "yemen"
-        ],
-        "sources": [
-          "Reuters (Google News)",
-          "abcnews.com",
-          "asiaone.com",
-          "clickondetroit.com",
-          "clickorlando.com",
-          "houstonpublicmedia.org",
-          "hurriyetdailynews.com",
-          "interlochenpublicradio.org"
-        ],
-        "article_count": 38,
-        "links": [
-          "https://morningstaronline.co.uk/article/pakistan-send-troops-support-saudi-arabia",
-          "https://www.newsday.com/news/nation/pakistan-saudi-arabia-iran-war-troops-n90935",
-          "https://www.ksat.com/news/2026/11/29/pakistan-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks/"
-        ],
-        "refs": [
-          {
-            "url": "https://morningstaronline.co.uk/article/pakistan-send-troops-support-saudi-arabia",
-            "source": "morningstaronline.co.uk"
-          },
-          {
-            "url": "https://www.newsday.com/news/nation/pakistan-saudi-arabia-iran-war-troops-n90935",
-            "source": "newsday.com"
-          },
-          {
-            "url": "https://www.ksat.com/news/2026/11/29/pakistan-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks/",
-            "source": "ksat.com"
-          }
-        ],
-        "link_sources": [
-          "morningstaronline.co.uk",
-          "newsday.com",
-          "ksat.com",
-          "asiaone.com",
-          "clickondetroit.com"
-        ],
-        "first_seen": "2026-11-30T08:38:40Z",
-        "last_seen": "2026-11-30T08:38:40Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:mobilization:94149e0675": {
         "id": "geo:mobilization:94149e0675",
         "pillar": "geo",
@@ -2577,96 +2695,6 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "geo:nuclear:2576c23d0e": {
-        "id": "geo:nuclear:2576c23d0e",
-        "pillar": "geo",
-        "category": "nuclear",
-        "category_th": "ภัยคุกคามนิวเคลียร์",
-        "category_en": "Nuclear threat",
-        "title": "Kim Jong Un says North Korea should widen deployment of tactical nukes",
-        "severity": 95.0,
-        "score": 57.0,
-        "countries": [
-          "north korea"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-26T08:32:57Z",
-        "last_seen": "2026-11-26T08:32:57Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:chokepoint:c4e7ac099d": {
-        "id": "geo:chokepoint:c4e7ac099d",
-        "pillar": "geo",
-        "category": "chokepoint",
-        "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-        "category_en": "Shipping chokepoint threat",
-        "title": "WHO chief calls on U . S . to lift oil blockade on Cuba , citing health impact",
-        "severity": 85.0,
-        "score": 85.0,
-        "countries": [
-          "cuba"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "dominicanrepublicpost.com",
-          "en.shafaqna.com",
-          "freemalaysiatoday.com",
-          "grenadachronicle.com",
-          "japantoday.com",
-          "spokesman.com"
-        ],
-        "article_count": 7,
-        "links": [
-          "https://japantoday.com/category/world/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba-citing-health-impact",
-          "https://www.freemalaysiatoday.com/category/world/2026/11/25/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba-citing-health-impact",
-          "https://www.spokesman.com/stories/2026/nov/24/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba/"
-        ],
-        "refs": [
-          {
-            "url": "https://japantoday.com/category/world/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba-citing-health-impact",
-            "source": "japantoday.com"
-          },
-          {
-            "url": "https://www.freemalaysiatoday.com/category/world/2026/11/25/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba-citing-health-impact",
-            "source": "freemalaysiatoday.com"
-          },
-          {
-            "url": "https://www.spokesman.com/stories/2026/nov/24/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba/",
-            "source": "spokesman.com"
-          }
-        ],
-        "link_sources": [
-          "japantoday.com",
-          "freemalaysiatoday.com",
-          "spokesman.com",
-          "en.shafaqna.com",
-          "dominicanrepublicpost.com"
-        ],
-        "first_seen": "2026-11-25T08:47:06Z",
-        "last_seen": "2026-11-25T08:47:06Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     },
     "bio_infra": {
@@ -2701,7 +2729,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -2734,7 +2762,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-04T08:00:47Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2753,7 +2781,7 @@
         "sources": [
           "CISA"
         ],
-        "article_count": 7,
+        "article_count": 6,
         "links": [
           "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         ],
@@ -2767,7 +2795,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2800,7 +2828,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2833,7 +2861,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2866,7 +2894,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2899,7 +2927,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2932,7 +2960,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2965,7 +2993,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2998,7 +3026,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3031,7 +3059,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3064,7 +3092,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3097,7 +3125,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3130,7 +3158,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3163,7 +3191,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3196,7 +3224,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3229,7 +3257,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3262,7 +3290,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3295,7 +3323,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3328,7 +3356,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-02T02:55:59Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3361,7 +3389,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-02T02:55:59Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3394,7 +3422,40 @@
           "CISA"
         ],
         "first_seen": "2026-12-02T02:55:59Z",
-        "last_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:cyber_incident:134a9599b4": {
+        "id": "bio_infra:cyber_incident:134a9599b4",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data - The Standard (HK)",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-10T23:00:44Z",
+        "last_seen": "2026-12-11T15:20:26Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3435,39 +3496,6 @@
         "location": "อินเดีย",
         "location_en": "India",
         "raw_score": 27.0
-      },
-      "bio_infra:cyber_incident:134a9599b4": {
-        "id": "bio_infra:cyber_incident:134a9599b4",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data - The Standard (HK)",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-10T23:00:44Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       },
       "bio_infra:cyber_incident:499c3612d2": {
         "id": "bio_infra:cyber_incident:499c3612d2",
@@ -3945,99 +3973,66 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "bio_infra:outbreak:6227d0a06d": {
-        "id": "bio_infra:outbreak:6227d0a06d",
-        "pillar": "bio_infra",
-        "category": "outbreak",
-        "category_th": "การระบาดของโรค",
-        "category_en": "Disease outbreak",
-        "title": "Disease Outbreak News: Chikungunya virus disease - Switzerland",
-        "severity": 25.0,
-        "score": 25.0,
-        "countries": [],
-        "sources": [
-          "WHO DON"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627"
-        ],
-        "refs": [
-          {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627",
-            "source": "WHO DON"
-          }
-        ],
-        "link_sources": [
-          "WHO DON"
-        ],
-        "first_seen": "2026-11-18T07:40:05Z",
-        "last_seen": "2026-12-01T02:29:37Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     }
   },
   "last_valid": {
     "econ": {
-      "score": 45.2,
-      "as_of": "2026-12-10T23:00:44Z"
+      "score": 49.0,
+      "as_of": "2026-12-11T15:20:26Z"
     },
     "geo": {
-      "score": 61.7,
-      "as_of": "2026-12-10T23:00:44Z"
+      "score": 66.3,
+      "as_of": "2026-12-11T15:20:26Z"
     },
     "nat": {
-      "score": 6.3,
-      "as_of": "2026-12-10T23:00:44Z"
+      "score": 6.4,
+      "as_of": "2026-12-11T15:20:26Z"
     },
     "bio_infra": {
-      "score": 41.9,
-      "as_of": "2026-12-10T23:00:44Z"
+      "score": 41.5,
+      "as_of": "2026-12-11T15:20:26Z"
     }
   },
   "econ_indicators": {
     "vix": {
-      "last": 26.229999542236328,
-      "change_pct": 42.09,
-      "drawdown_pct": -26.92,
-      "last_date": "2026-12-10",
-      "as_of": "2026-12-10T23:00:44Z",
+      "last": 25.68000030517578,
+      "change_pct": 18.5,
+      "drawdown_pct": -28.45,
+      "last_date": "2026-12-11",
+      "as_of": "2026-12-11T15:20:26Z",
       "provider": "yfinance"
     },
     "brent": {
-      "last": 89.58999633789062,
-      "change_pct": -3.6,
-      "drawdown_pct": -24.3,
-      "last_date": "2026-12-10",
-      "as_of": "2026-12-10T23:00:44Z",
+      "last": 82.19999694824219,
+      "change_pct": -10.29,
+      "drawdown_pct": -30.54,
+      "last_date": "2026-12-11",
+      "as_of": "2026-12-11T15:20:26Z",
       "provider": "yfinance"
     },
     "gold": {
-      "last": 3705.39990234375,
-      "change_pct": -1.74,
-      "drawdown_pct": -30.33,
-      "last_date": "2026-12-10",
-      "as_of": "2026-12-10T23:00:44Z",
+      "last": 3714.39990234375,
+      "change_pct": -1.82,
+      "drawdown_pct": -30.16,
+      "last_date": "2026-12-11",
+      "as_of": "2026-12-11T15:20:26Z",
       "provider": "yfinance"
     },
     "spx": {
-      "last": 7046.56982421875,
-      "change_pct": -4.85,
-      "drawdown_pct": -9.88,
-      "last_date": "2026-12-10",
-      "as_of": "2026-12-10T23:00:44Z",
+      "last": 7048.169921875,
+      "change_pct": -3.41,
+      "drawdown_pct": -9.86,
+      "last_date": "2026-12-11",
+      "as_of": "2026-12-11T15:20:26Z",
       "provider": "yfinance"
     },
     "soxx": {
-      "last": 128.74000549316406,
-      "change_pct": -12.6,
-      "drawdown_pct": -41.04,
-      "last_date": "2026-12-10",
-      "as_of": "2026-12-10T23:00:44Z",
+      "last": 130.1688995361328,
+      "change_pct": -5.4,
+      "drawdown_pct": -40.38,
+      "last_date": "2026-12-11",
+      "as_of": "2026-12-11T15:20:26Z",
       "provider": "yfinance"
     }
   },
@@ -4045,20 +4040,20 @@
     "source": "gemini",
     "model": "gemini-2.5-flash",
     "prompt_version": 4,
-    "events_hash": "95893bc0f75726f3",
+    "events_hash": "af0cf996dd688bab",
     "event_ids": [
-      "geo:conflict:8dfd5ff85f",
+      "geo:chokepoint:c4e7ac099d",
       "geo:invasion:a383595182"
     ],
-    "econ_score": 45.2,
+    "econ_score": 49.0,
     "summary": {
-      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์ที่รุนแรงขึ้น เช่น การโจมตีด้วยขีปนาวุธของกลุ่มฮูตีถล่มตึกระฟ้าในซาอุดีอาระเบีย และสงครามในยูเครน ควบคู่ไปกับความผันผวนในตลาดการเงิน โดยดัชนีความผันผวน VIX พุ่งขึ้นอย่างรวดเร็วและตลาดหุ้นปรับตัวลดลง",
+      "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยความตึงเครียดทางภูมิรัฐศาสตร์และการโจมตีด้วยขีปนาวุธในหลายภูมิภาค ควบคู่ไปกับความผันผวนในตลาดการเงินที่ดัชนี VIX ปรับตัวสูงขึ้นและหุ้นสหรัฐฯ ปรับตัวลดลง",
       "early_warnings_th": [
         {
-          "title": "ความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีด้วยขีปนาวุธในตะวันออกกลาง",
+          "title": "ความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีด้วยขีปนาวุธ",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 เดือน",
-          "evidence_summary": "กระสุนของกลุ่มฮูตีพุ่งชนตึกระฟ้าในกรุงริยาด ส่งผลให้มีผู้ได้รับบาดเจ็บอย่างน้อย 13 คน ตามการระบุของเจ้าหน้าที่ซาอุดีอาระเบีย",
+          "evidence_summary": "มีรายงานการโจมตีด้วยขีปนาวุธจากกลุ่มฮูตีใส่ตึกระฟ้าในกรุงริยาดประเทศซาอุดีอาระเบีย รวมถึงการโจมตีทางอากาศระหว่างอัฟกานิสถานและปากีสถาน",
           "refs": [
             {
               "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
@@ -4075,57 +4070,23 @@
           ]
         },
         {
-          "title": "การปฏิบัติการทางทหารและความขัดแย้งที่ต่อเนื่องในยูเครนและภูมิภาคอื่น",
+          "title": "ความผันผวนของตลาดการเงินและดัชนีความผันผวน",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 เดือน",
-          "evidence_summary": "ประธานาธิบดีปูตินระบุว่าการพิชิตยูเครนตะวันออกเป็นเรื่องที่หลีกเลี่ยงไม่ได้ ในขณะที่ชาวรัสเซียสอบถามว่าสงครามจะสิ้นสุดลงเมื่อใด",
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXBRNy15UWpyX1NQSTkyY1NPV2hWWnYwUF9hS0NWWUF5OUpNQmtxRThjS2JJNlFqdHpkMzlKSV85d2Q4d2hlOTI3dWt2VkJLQ3lYcTllbmsxc0ZvM3Vha3lNTDl4VU5Cb0xIdi1URktDZnNNeDhtZlVPOWFtOFRqMWhfV1E4cHE5U0NzQm5iZVBTT3NPZ1l2bXE2VjM5RWFaZDI1bHllcXpfaGlCcHZINklFQXNKM25HUGdvVTF0ZFBENm5YbVRmX2NUQ3TSAdIBQVVfeXFMTnFWSExWejJuQlV6bW05QnktWlp6eGJCMEgzQXVyRjRBaTBjTmdsc256R3hmN0RMV3RuVElyV2hpdGhoa3dOdDZmZ1ZseTRNbVFtc292cktKZ2g3MlBfWlluY1V2QXg1WGJ4Z3FCZmx5ajNRMHEzdk5OLUN6cFZ4Y1NtWXp5ckZXamhCSlZNMUF6YXk5LTFHd1p2R1hWRlFGeEFoTXJkeGJ0SFpPa2JQdFBYUGpaMDBxUlA3aUZhWDdaT2tqN1JDTE9DSHMzQVhIOENB?oc=5",
-              "source": "Reuters (Google News)"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ]
-        },
-        {
-          "title": "เหตุการณ์โจมตีทางไซเบอร์ที่ส่งผลกระทบต่อโครงสร้างพื้นฐานระดับโลก",
-          "signal_strength": "เฝ้าระวัง",
-          "timeframe": "1-3 เดือน",
-          "evidence_summary": "สนามบินชางงีของสิงคโปร์กำลังตรวจสอบเหตุการณ์ข้อมูลผู้โดยสาร 1.7 ล้านคนรั่วไหล",
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5",
-              "source": "Reuters (Google News)"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDV1aG1WZnBOeWFxSHFTOGVkUEE5TUtmTzRpLW9HNXpNZkdFYndKRHNYczRpY0U0WWJoamZWaW4zRjJFOW40RFVNU2J3aTQ3YXJIVDA5TTktcmkxR0xjaFdUaW1XQTY2RTlKb0VNUTR6LVJHQm0ybmk0Ry1PYXY5N2RpNDNKbG5feDAtTUpnZnhEVE8w?oc=5",
-              "source": "Reuters (Google News)"
-            },
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
-              "source": "Al Jazeera"
-            }
-          ]
+          "evidence_summary": "ดัชนีความผันผวน VIX ปรับตัวเพิ่มขึ้นร้อยละ 18.5 ในขณะที่ดัชนี S&P 500 และหุ้นกลุ่มเซมิคอนดักเตอร์ปรับตัวลดลง",
+          "refs": []
         }
       ],
       "local_notes_th": [
-        "รายงานการระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก (DR Congo)",
-        "รายงานการระบาดของโรคไข้หวัดนก A(H5N1) ในสหรัฐอเมริกา (US)"
+        "มีการรายงานข่าวการแพร่ระบาดของโรคติดเชื้อไวรัสอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก"
       ],
-      "executive_summary_en": "Global risk is currently driven by intensifying geopolitical conflicts, such as the Houthi missile attack hitting a Riyadh skyscraper and the war in Ukraine, alongside financial market volatility marked by a sharp surge in the VIX volatility index and declining stock markets.",
+      "executive_summary_en": "Current global risk is driven by geopolitical tensions and missile strikes across multiple regions, coupled with financial market volatility as the VIX index surged and US equities declined.",
       "early_warnings_en": [
         {
-          "title": "Geopolitical conflict and missile attacks in the Middle East",
+          "title": "Geopolitical Conflicts and Missile Strikes",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 months",
-          "evidence_summary": "A Houthi projectile hit a Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "evidence_summary": "Reports indicated a Houthi projectile hit a Riyadh skyscraper in Saudi Arabia, alongside airstrikes between Afghanistan and Pakistan.",
           "refs": [
             {
               "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
@@ -4142,53 +4103,19 @@
           ]
         },
         {
-          "title": "Ongoing military operations and conflicts in Ukraine and other regions",
+          "title": "Financial Market Volatility and Volatility Index",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 months",
-          "evidence_summary": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXBRNy15UWpyX1NQSTkyY1NPV2hWWnYwUF9hS0NWWUF5OUpNQmtxRThjS2JJNlFqdHpkMzlKSV85d2Q4d2hlOTI3dWt2VkJLQ3lYcTllbmsxc0ZvM3Vha3lNTDl4VU5Cb0xIdi1URktDZnNNeDhtZlVPOWFtOFRqMWhfV1E4cHE5U0NzQm5iZVBTT3NPZ1l2bXE2VjM5RWFaZDI1bHllcXpfaGlCcHZINklFQXNKM25HUGdvVTF0ZFBENm5YbVRmX2NUQ3TSAdIBQVVfeXFMTnFWSExWejJuQlV6bW05QnktWlp6eGJCMEgzQXVyRjRBaTBjTmdsc256R3hmN0RMV3RuVElyV2hpdGhoa3dOdDZmZ1ZseTRNbVFtc292cktKZ2g3MlBfWlluY1V2QXg1WGJ4Z3FCZmx5ajNRMHEzdk5OLUN6cFZ4Y1NtWXp5ckZXamhCSlZNMUF6YXk5LTFHd1p2R1hWRlFGeEFoTXJkeGJ0SFpPa2JQdFBYUGpaMDBxUlA3aUZhWDdaT2tqN1JDTE9DSHMzQVhIOENB?oc=5",
-              "source": "Reuters (Google News)"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ]
-        },
-        {
-          "title": "Cyberattacks impacting global infrastructure",
-          "signal_strength": "เฝ้าระวัง",
-          "timeframe": "1-3 months",
-          "evidence_summary": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data",
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5",
-              "source": "Reuters (Google News)"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDV1aG1WZnBOeWFxSHFTOGVkUEE5TUtmTzRpLW9HNXpNZkdFYndKRHNYczRpY0U0WWJoamZWaW4zRjJFOW40RFVNU2J3aTQ3YXJIVDA5TTktcmkxR0xjaFdUaW1XQTY2RTlKb0VNUTR6LVJHQm0ybmk0Ry1PYXY5N2RpNDNKbG5feDAtTUpnZnhEVE8w?oc=5",
-              "source": "Reuters (Google News)"
-            },
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
-              "source": "Al Jazeera"
-            }
-          ]
+          "evidence_summary": "The VIX volatility index rose by 18.5 percent while the S&P 500 index and semiconductor shares declined.",
+          "refs": []
         }
       ],
       "local_notes_en": [
-        "Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (DR Congo)",
-        "Disease Outbreak News: Influenza A(H5N1) - United States of America (US)"
+        "An outbreak of Ebola disease caused by the Bundibugyo virus was reported in the Democratic Republic of the Congo."
       ]
     },
-    "generated_at": "2026-12-10T23:00:44Z"
+    "generated_at": "2026-12-11T15:20:26Z"
   },
-  "updated_at": "2026-12-10T23:00:44Z",
+  "updated_at": "2026-12-11T15:20:26Z",
   "version": 1
 }
