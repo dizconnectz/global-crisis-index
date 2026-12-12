@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T15:20:26Z",
-  "global_score": 48,
+  "generated_at": "2026-12-12T09:43:34Z",
+  "global_score": 44,
   "band": {
-    "key": "high",
-    "min": 46,
-    "max": 70,
-    "label_th": "ตึงเครียดสูง / กระทบห่วงโซ่โลก",
-    "label_en": "High tension / global supply-chain impact",
-    "color": "orange"
+    "key": "watch",
+    "min": 21,
+    "max": 45,
+    "label_th": "เฝ้าระวัง / ผันผวนระดับภูมิภาค",
+    "label_en": "Watch / regional volatility",
+    "color": "yellow"
   },
   "formula": {
-    "base": 47.54,
+    "base": 44.37,
     "boost": 0.0,
     "cross_confirmed": false,
-    "max1": 66.3,
-    "max2": 49.0,
+    "max1": 64.0,
+    "max2": 42.3,
     "max1_pillar": "geo"
   },
   "pillars": {
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 49.0,
+      "score": 42.3,
       "weight": 0.35,
       "effective_weight": 0.35,
-      "status": "ok",
-      "status_th": "ปกติ",
-      "status_en": "Normal",
+      "status": "market_closed",
+      "status_th": "ตลาดปิดสุดสัปดาห์",
+      "status_en": "Market closed (weekend)",
       "note": null,
       "top_events": [],
       "metrics": [
@@ -35,51 +35,51 @@
           "key": "vix",
           "label_th": "ดัชนีความผันผวน VIX",
           "label_en": "VIX volatility index",
-          "value": 25.68,
+          "value": 23.25,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "+18.5% (5 วันทำการ)",
-          "hint_en": "+18.5% (5 trading days)"
+          "hint": "+7.3% (5 วันทำการ)",
+          "hint_en": "+7.3% (5 trading days)"
         },
         {
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 82.2,
+          "value": 84.77,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
-          "hint": "-10.3% (5 วันทำการ)",
-          "hint_en": "-10.3% (5 trading days)"
+          "hint": "-7.5% (5 วันทำการ)",
+          "hint_en": "-7.5% (5 trading days)"
         },
         {
           "key": "gold",
           "label_th": "ทองคำ (Safe Haven)",
           "label_en": "Gold (safe haven)",
-          "value": 3714.4,
+          "value": 3743.7,
           "unit": "USD/ออนซ์",
           "unit_en": "USD/oz",
-          "hint": "-1.8% (5 วันทำการ)",
-          "hint_en": "-1.8% (5 trading days)"
+          "hint": "-1.1% (5 วันทำการ)",
+          "hint_en": "-1.1% (5 trading days)"
         },
         {
           "key": "spx",
           "label_th": "ดัชนี S&P 500",
           "label_en": "S&P 500 index",
-          "value": 7048.17,
+          "value": 7066.17,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "-3.4% (5 วันทำการ)",
-          "hint_en": "-3.4% (5 trading days)"
+          "hint": "-3.2% (5 วันทำการ)",
+          "hint_en": "-3.2% (5 trading days)"
         },
         {
           "key": "soxx",
           "label_th": "ดัชนีเซมิคอนดักเตอร์ SOXX",
           "label_en": "SOXX semiconductor ETF",
-          "value": 130.17,
+          "value": 133.75,
           "unit": "USD",
           "unit_en": "USD",
-          "hint": "-5.4% (5 วันทำการ)",
-          "hint_en": "-5.4% (5 trading days)"
+          "hint": "-2.8% (5 วันทำการ)",
+          "hint_en": "-2.8% (5 trading days)"
         }
       ],
       "indicators": [
@@ -91,11 +91,11 @@
           "unit_en": "pts",
           "ticker": "^VIX",
           "weight": 0.3,
-          "value": 25.68,
-          "change_pct": 18.5,
-          "drawdown_pct": -28.45,
-          "score": 52.0,
-          "status": "ok",
+          "value": 23.25,
+          "change_pct": 7.29,
+          "drawdown_pct": -35.22,
+          "score": 43.0,
+          "status": "market_closed",
           "last_date": "2026-12-11",
           "provider": "yfinance"
         },
@@ -107,11 +107,11 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 82.2,
-          "change_pct": -10.29,
-          "drawdown_pct": -30.54,
-          "score": 49.8,
-          "status": "ok",
+          "value": 84.77,
+          "change_pct": -7.49,
+          "drawdown_pct": -28.37,
+          "score": 36.8,
+          "status": "market_closed",
           "last_date": "2026-12-11",
           "provider": "yfinance"
         },
@@ -123,11 +123,11 @@
           "unit_en": "USD/oz",
           "ticker": "GC=F",
           "weight": 0.1,
-          "value": 3714.4,
-          "change_pct": -1.82,
-          "drawdown_pct": -30.16,
+          "value": 3743.7,
+          "change_pct": -1.05,
+          "drawdown_pct": -29.61,
           "score": 5.0,
-          "status": "ok",
+          "status": "market_closed",
           "last_date": "2026-12-11",
           "provider": "yfinance"
         },
@@ -139,11 +139,11 @@
           "unit_en": "pts",
           "ticker": "^GSPC",
           "weight": 0.2,
-          "value": 7048.17,
-          "change_pct": -3.41,
-          "drawdown_pct": -9.86,
-          "score": 34.3,
-          "status": "ok",
+          "value": 7066.17,
+          "change_pct": -3.16,
+          "drawdown_pct": -9.63,
+          "score": 33.1,
+          "status": "market_closed",
           "last_date": "2026-12-11",
           "provider": "yfinance"
         },
@@ -155,11 +155,11 @@
           "unit_en": "USD",
           "ticker": "SOXX",
           "weight": 0.15,
-          "value": 130.17,
-          "change_pct": -5.4,
-          "drawdown_pct": -40.38,
-          "score": 90.8,
-          "status": "ok",
+          "value": 133.75,
+          "change_pct": -2.8,
+          "drawdown_pct": -38.74,
+          "score": 87.5,
+          "status": "market_closed",
           "last_date": "2026-12-11",
           "provider": "yfinance"
         }
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 66.3,
+      "score": 64.0,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -185,7 +185,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Cubans' mental health at breaking point as US blockade bites",
           "severity": 85.0,
-          "score": 51.0,
+          "score": 45.0,
           "countries": [
             "cuba"
           ],
@@ -220,6 +220,43 @@
           "raw_score": null
         },
         {
+          "id": "geo:energy_infra:a59ee23b9a",
+          "pillar": "geo",
+          "category": "energy_infra",
+          "category_th": "การโจมตีโครงสร้างพื้นฐานพลังงาน",
+          "category_en": "Attack on energy infrastructure",
+          "title": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes - Reuters",
+          "severity": 75.0,
+          "score": 45.0,
+          "countries": [
+            "russia",
+            "ukraine"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "Reuters (Google News)"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-11-28T20:15:54Z",
+          "last_seen": "2026-12-12T09:43:34Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
           "id": "geo:invasion:a383595182",
           "pillar": "geo",
           "category": "invasion",
@@ -227,7 +264,7 @@
           "category_en": "Invasion or declaration of war",
           "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
           "severity": 80.0,
-          "score": 43.0,
+          "score": 37.9,
           "countries": [
             "lebanon",
             "israel"
@@ -256,42 +293,45 @@
           "raw_score": null
         },
         {
-          "id": "geo:conflict:8dfd5ff85f",
+          "id": "geo:conflict:a59ee23b9a",
           "pillar": "geo",
           "category": "conflict",
           "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
           "category_en": "Armed conflict",
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
           "severity": 30.0,
-          "score": 26.9,
+          "score": 30.0,
           "countries": [
-            "yemen",
-            "saudi arabia",
-            "iran",
+            "ukraine",
             "russia"
           ],
           "sources": [
             "Al Jazeera",
             "BBC World",
-            "Reuters (Google News)"
+            "Reuters (Google News)",
+            "abcnews.com",
+            "aol.co.uk",
+            "channelnewsasia.com",
+            "edp24.co.uk",
+            "freerepublic.com"
           ],
-          "article_count": 3,
+          "article_count": 4,
           "links": [
-            "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-            "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-            "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5"
+            "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+            "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+            "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUE2QzZ3dUpmeFpla19nUDhHTHlYaVhndS1vSi1PeXFubUxJT1hMeWVtUWRFMnl4aVNTYmtFTFZXSlpRSVAtcWVFQ216WHNpVHdzcl9WTk1YMmtreXoza2p2Y3BUV3pyalFYcmIxdHhUN202Y08xUmh1NXRIZVZFbzZlN1dTVnFxQ1Bvc3dUTUtyaGdqXzJOSVd2WWtWNUoxaWFNTnAxaTdwdmJqZVJ0UU5jUWc5T3NW?oc=5"
           ],
           "refs": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
             },
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
               "source": "Al Jazeera"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUE2QzZ3dUpmeFpla19nUDhHTHlYaVhndS1vSi1PeXFubUxJT1hMeWVtUWRFMnl4aVNTYmtFTFZXSlpRSVAtcWVFQ216WHNpVHdzcl9WTk1YMmtreXoza2p2Y3BUV3pyalFYcmIxdHhUN202Y08xUmh1NXRIZVZFbzZlN1dTVnFxQ1Bvc3dUTUtyaGdqXzJOSVd2WWtWNUoxaWFNTnAxaTdwdmJqZVJ0UU5jUWc5T3NW?oc=5",
               "source": "Reuters (Google News)"
             }
           ],
@@ -300,80 +340,43 @@
             "Al Jazeera",
             "Reuters (Google News)"
           ],
-          "first_seen": "2026-12-09T11:38:48Z",
-          "last_seen": "2026-12-10T23:00:44Z",
+          "first_seen": "2026-11-02T06:11:14Z",
+          "last_seen": "2026-12-12T09:43:34Z",
           "is_local": false,
           "location": null,
           "location_en": null,
           "raw_score": null
         },
         {
-          "id": "geo:missile_strike:8e62eec2ee",
+          "id": "geo:sanctions:3ab9380fa2",
           "pillar": "geo",
-          "category": "missile_strike",
-          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-          "category_en": "Air / missile strikes",
-          "title": "France Launches First Official Step Toward 2,500 km Ballistic Missile Ahead of 2035 Delivery - UNITED24 Media",
-          "severity": 55.0,
-          "score": 25.9,
+          "category": "sanctions",
+          "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+          "category_en": "Sanctions / trade war",
+          "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+          "severity": 40.0,
+          "score": 24.0,
           "countries": [
-            "france",
-            "united states"
+            "china"
           ],
           "sources": [
-            "Reuters (Google News)"
-          ],
-          "article_count": 2,
-          "links": [
-            "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUxYSFJuaTBhVlVKQjFrcEFOb1lra0YyRGtOUll3bnFYY1lnekpkTFo3LVhOYkNJd3RWSTdNa2szc1FjdnJFUURBNy1xZzJnX1I2Q1Q0QTV1QjFVU0tWeXdzb2JKWGdUYzZoTFZyR3Nrc3dqOFZodTlrOWJwb0xKcWc2MlRDXzhVbFJOUF9aZ1ZIRUdOX1dRS0dLNk9TWURGQzBuZFpQMGNoMVdhNW5xMUVNMkttTW1NeXdNbnAyQXI2Tkg0V1EwTg?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUxYSFJuaTBhVlVKQjFrcEFOb1lra0YyRGtOUll3bnFYY1lnekpkTFo3LVhOYkNJd3RWSTdNa2szc1FjdnJFUURBNy1xZzJnX1I2Q1Q0QTV1QjFVU0tWeXdzb2JKWGdUYzZoTFZyR3Nrc3dqOFZodTlrOWJwb0xKcWc2MlRDXzhVbFJOUF9aZ1ZIRUdOX1dRS0dLNk9TWURGQzBuZFpQMGNoMVdhNW5xMUVNMkttTW1NeXdNbnAyQXI2Tkg0V1EwTg?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-12-10T03:17:10Z",
-          "last_seen": "2026-12-10T03:17:10Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "geo:missile_strike:0aff96ead1",
-          "pillar": "geo",
-          "category": "missile_strike",
-          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-          "category_en": "Air / missile strikes",
-          "title": "Afghanistan Carries Out Airstrikes in Pakistan's Balochistan in Retaliation for Strikes - Deccan Chronicle",
-          "severity": 55.0,
-          "score": 25.9,
-          "countries": [
-            "afghanistan",
-            "pakistan"
-          ],
-          "sources": [
-            "Reuters (Google News)"
+            "BBC World"
           ],
           "article_count": 1,
           "links": [
-            "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXBRNy15UWpyX1NQSTkyY1NPV2hWWnYwUF9hS0NWWUF5OUpNQmtxRThjS2JJNlFqdHpkMzlKSV85d2Q4d2hlOTI3dWt2VkJLQ3lYcTllbmsxc0ZvM3Vha3lNTDl4VU5Cb0xIdi1URktDZnNNeDhtZlVPOWFtOFRqMWhfV1E4cHE5U0NzQm5iZVBTT3NPZ1l2bXE2VjM5RWFaZDI1bHllcXpfaGlCcHZINklFQXNKM25HUGdvVTF0ZFBENm5YbVRmX2NUQ3TSAdIBQVVfeXFMTnFWSExWejJuQlV6bW05QnktWlp6eGJCMEgzQXVyRjRBaTBjTmdsc256R3hmN0RMV3RuVElyV2hpdGhoa3dOdDZmZ1ZseTRNbVFtc292cktKZ2g3MlBfWlluY1V2QXg1WGJ4Z3FCZmx5ajNRMHEzdk5OLUN6cFZ4Y1NtWXp5ckZXamhCSlZNMUF6YXk5LTFHd1p2R1hWRlFGeEFoTXJkeGJ0SFpPa2JQdFBYUGpaMDBxUlA3aUZhWDdaT2tqN1JDTE9DSHMzQVhIOENB?oc=5"
+            "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss"
           ],
           "refs": [
             {
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXBRNy15UWpyX1NQSTkyY1NPV2hWWnYwUF9hS0NWWUF5OUpNQmtxRThjS2JJNlFqdHpkMzlKSV85d2Q4d2hlOTI3dWt2VkJLQ3lYcTllbmsxc0ZvM3Vha3lNTDl4VU5Cb0xIdi1URktDZnNNeDhtZlVPOWFtOFRqMWhfV1E4cHE5U0NzQm5iZVBTT3NPZ1l2bXE2VjM5RWFaZDI1bHllcXpfaGlCcHZINklFQXNKM25HUGdvVTF0ZFBENm5YbVRmX2NUQ3TSAdIBQVVfeXFMTnFWSExWejJuQlV6bW05QnktWlp6eGJCMEgzQXVyRjRBaTBjTmdsc256R3hmN0RMV3RuVElyV2hpdGhoa3dOdDZmZ1ZseTRNbVFtc292cktKZ2g3MlBfWlluY1V2QXg1WGJ4Z3FCZmx5ajNRMHEzdk5OLUN6cFZ4Y1NtWXp5ckZXamhCSlZNMUF6YXk5LTFHd1p2R1hWRlFGeEFoTXJkeGJ0SFpPa2JQdFBYUGpaMDBxUlA3aUZhWDdaT2tqN1JDTE9DSHMzQVhIOENB?oc=5",
-              "source": "Reuters (Google News)"
+              "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
             }
           ],
           "link_sources": [
-            "Reuters (Google News)"
+            "BBC World"
           ],
-          "first_seen": "2026-12-10T03:17:10Z",
-          "last_seen": "2026-12-10T03:17:10Z",
+          "first_seen": "2026-12-11T15:20:26Z",
+          "last_seen": "2026-12-12T09:43:34Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -385,7 +388,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 72,
+          "value": 71,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -405,18 +408,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 99,
+          "value": 98,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 9 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 9 event clusters"
+          "hint": "ยุบรวมเหลือ 8 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 8 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 6.4,
+      "score": 5.9,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -429,7 +432,7 @@
           "key": "quakes",
           "label_th": "แผ่นดินไหว M6.0+ (7 วัน)",
           "label_en": "M6.0+ earthquakes (7 days)",
-          "value": 2,
+          "value": 0,
           "unit": "ครั้ง",
           "unit_en": "quakes",
           "hint": null,
@@ -459,7 +462,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 145,
+          "value": 144,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -470,7 +473,7 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 41.5,
+      "score": 41.9,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -505,19 +508,121 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-04T08:00:47Z",
-          "last_seen": "2026-12-11T15:20:26Z",
+          "last_seen": "2026-12-12T09:43:34Z",
           "is_local": false,
           "location": null,
           "location_en": null,
           "raw_score": null
         },
         {
-          "id": "bio_infra:cyber_incident:134a9599b4",
+          "id": "bio_infra:cyber_incident:c583ef60d4",
           "pillar": "bio_infra",
           "category": "cyber_incident",
           "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
           "category_en": "Actual cyber incident",
-          "title": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data - The Standard (HK)",
+          "title": "Maryland declares State of Emergency over cyberattacks",
+          "severity": 40.0,
+          "score": 24.0,
+          "countries": [],
+          "sources": [
+            "Al Jazeera"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ],
+          "link_sources": [
+            "Al Jazeera"
+          ],
+          "first_seen": "2026-12-12T09:43:34Z",
+          "last_seen": "2026-12-12T09:43:34Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "bio_infra:cyber_incident:2aace5b5ed",
+          "pillar": "bio_infra",
+          "category": "cyber_incident",
+          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+          "category_en": "Actual cyber incident",
+          "title": "Ryanair confirms data breach affecting 500,000 customers",
+          "severity": 40.0,
+          "score": 24.0,
+          "countries": [],
+          "sources": [
+            "Al Jazeera"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ],
+          "link_sources": [
+            "Al Jazeera"
+          ],
+          "first_seen": "2026-12-12T09:43:34Z",
+          "last_seen": "2026-12-12T09:43:34Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "bio_infra:cyber_incident:75b298a477",
+          "pillar": "bio_infra",
+          "category": "cyber_incident",
+          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+          "category_en": "Actual cyber incident",
+          "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy - Reuters",
+          "severity": 40.0,
+          "score": 24.0,
+          "countries": [
+            "australia"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "Reuters (Google News)"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-12-09T11:38:48Z",
+          "last_seen": "2026-12-12T09:43:34Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "bio_infra:cyber_incident:4490ed8b75",
+          "pillar": "bio_infra",
+          "category": "cyber_incident",
+          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+          "category_en": "Actual cyber incident",
+          "title": "Czech ministry pulls services after serious cyberattack, but retains control of systems - Reuters",
           "severity": 40.0,
           "score": 24.0,
           "countries": [],
@@ -526,120 +631,19 @@
           ],
           "article_count": 1,
           "links": [
-            "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5"
+            "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5"
           ],
           "refs": [
             {
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2I1ZmNmWXFpQUMyQmpwTHRHZXFrdkM0VkpfMkoxLUV2bWZodXJVWmJHWTlaTmtYNWppd180LVl6NFlvWlVzV3YwWXRDXzNQeGx6ZHQxNUt5bnNOWGthejRDWFZFc0RwNzRIVnlKWXdobFpDVGk3UnJaUmQ5OHRqM3QzQzFNSm1oV3g5TzA2ZnlOYjBjQUpmNmxUa2pyc3RoQmNBLWc3c0FhRi1LSmFLNjhjNnlZMEtiQ3M4TkhhbVRTZmJBWlE?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5",
               "source": "Reuters (Google News)"
             }
           ],
           "link_sources": [
             "Reuters (Google News)"
           ],
-          "first_seen": "2026-12-10T23:00:44Z",
-          "last_seen": "2026-12-11T15:20:26Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "bio_infra:cyber_incident:499c3612d2",
-          "pillar": "bio_infra",
-          "category": "cyber_incident",
-          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-          "category_en": "Actual cyber incident",
-          "title": "Cyberattacks hit global companies from factory floors to IPO - The Business Standard",
-          "severity": 40.0,
-          "score": 21.5,
-          "countries": [],
-          "sources": [
-            "Reuters (Google News)"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDV1aG1WZnBOeWFxSHFTOGVkUEE5TUtmTzRpLW9HNXpNZkdFYndKRHNYczRpY0U0WWJoamZWaW4zRjJFOW40RFVNU2J3aTQ3YXJIVDA5TTktcmkxR0xjaFdUaW1XQTY2RTlKb0VNUTR6LVJHQm0ybmk0Ry1PYXY5N2RpNDNKbG5feDAtTUpnZnhEVE8w?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDV1aG1WZnBOeWFxSHFTOGVkUEE5TUtmTzRpLW9HNXpNZkdFYndKRHNYczRpY0U0WWJoamZWaW4zRjJFOW40RFVNU2J3aTQ3YXJIVDA5TTktcmkxR0xjaFdUaW1XQTY2RTlKb0VNUTR6LVJHQm0ybmk0Ry1PYXY5N2RpNDNKbG5feDAtTUpnZnhEVE8w?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-12-10T23:00:44Z",
-          "last_seen": "2026-12-10T23:00:44Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "bio_infra:cyber_incident:9204cf07e5",
-          "pillar": "bio_infra",
-          "category": "cyber_incident",
-          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-          "category_en": "Actual cyber incident",
-          "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-          "severity": 40.0,
-          "score": 18.8,
-          "countries": [],
-          "sources": [
-            "BBC World"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss"
-          ],
-          "refs": [
-            {
-              "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
-            }
-          ],
-          "link_sources": [
-            "BBC World"
-          ],
-          "first_seen": "2026-12-08T18:42:48Z",
-          "last_seen": "2026-12-10T03:17:10Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "bio_infra:cyber_incident:23e591e8c3",
-          "pillar": "bio_infra",
-          "category": "cyber_incident",
-          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-          "category_en": "Actual cyber incident",
-          "title": "Moment French billionaire is slapped in the face as he arrives at court",
-          "severity": 40.0,
-          "score": 16.9,
-          "countries": [
-            "france"
-          ],
-          "sources": [
-            "BBC World"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss"
-          ],
-          "refs": [
-            {
-              "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
-            }
-          ],
-          "link_sources": [
-            "BBC World"
-          ],
-          "first_seen": "2026-12-09T11:38:48Z",
-          "last_seen": "2026-12-09T11:38:48Z",
+          "first_seen": "2026-12-12T09:43:34Z",
+          "last_seen": "2026-12-12T09:43:34Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -661,7 +665,7 @@
           "key": "cyber",
           "label_th": "เหตุการณ์ไซเบอร์/ระบบล่ม",
           "label_en": "Cyber incidents / outages",
-          "value": 11,
+          "value": 14,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -685,8 +689,8 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 66.3,
-      "contribution": 23.2,
+      "score": 64.0,
+      "contribution": 22.4,
       "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Cubans' mental health at breaking point as US blockade bites",
       "headline_en": "Shipping chokepoint threat: Cubans' mental health at breaking point as US blockade bites"
     },
@@ -694,30 +698,34 @@
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 49.0,
-      "contribution": 17.1,
-      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 130.17 USD",
-      "headline_en": "SOXX semiconductor ETF 130.17 USD"
+      "score": 42.3,
+      "contribution": 14.8,
+      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 133.75 USD",
+      "headline_en": "SOXX semiconductor ETF 133.75 USD"
     },
     {
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 41.5,
-      "contribution": 6.2,
+      "score": 41.9,
+      "contribution": 6.3,
       "headline": "การระบาดของโรค: Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global",
       "headline_en": "Disease outbreak: Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global"
     }
   ],
   "summary": {
-    "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยความตึงเครียดทางภูมิรัฐศาสตร์และการโจมตีด้วยขีปนาวุธในหลายภูมิภาค ควบคู่ไปกับความผันผวนในตลาดการเงินที่ดัชนี VIX ปรับตัวสูงขึ้นและหุ้นสหรัฐฯ ปรับตัวลดลง",
+    "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานด้านพลังงาน ซึ่งส่งผลให้ผลผลิตน้ำมันของรัสเซียลดลง รวมถึงความตึงเครียดในตะวันออกกลางและเหตุการณ์ภัยคุกคามทางไซเบอร์ที่เพิ่มสูงขึ้น ขณะที่ตลาดการเงินมีความผันผวนสะท้อนจากดัชนี VIX และตลาดหุ้นที่ปรับตัวลดลง",
     "early_warnings_th": [
       {
-        "title": "ความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีด้วยขีปนาวุธ",
-        "signal_strength": "เฝ้าระวัง",
-        "timeframe": "1-3 เดือน",
-        "evidence_summary": "มีรายงานการโจมตีด้วยขีปนาวุธจากกลุ่มฮูตีใส่ตึกระฟ้าในกรุงริยาดประเทศซาอุดีอาระเบีย รวมถึงการโจมตีทางอากาศระหว่างอัฟกานิสถานและปากีสถาน",
+        "title": "ผลกระทบต่อโครงสร้างพื้นฐานด้านพลังงานและความขัดแย้งทางภูมิรัฐศาสตร์",
+        "signal_strength": "ปานกลาง",
+        "timeframe": "1-4 สัปดาห์",
+        "evidence_summary": "การผลิตน้ำมันของรัสเซียลดลงอย่างมากเนื่องจากโรงกลั่นได้รับผลกระทบจากการโจมตีของยูเครน และเหตุการณ์ขีปนาวุธฮูตีโจมตีตึกระฟ้าในกรุงริยาด",
         "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+            "source": "Reuters (Google News)"
+          },
           {
             "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
@@ -725,32 +733,41 @@
           {
             "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
             "source": "Al Jazeera"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
-            "source": "Reuters (Google News)"
           }
         ]
       },
       {
-        "title": "ความผันผวนของตลาดการเงินและดัชนีความผันผวน",
+        "title": "การแพร่ระบาดของภัยคุกคามทางไซเบอร์ต่อเศรษฐกิจ",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "ดัชนีความผันผวน VIX ปรับตัวเพิ่มขึ้นร้อยละ 18.5 ในขณะที่ดัชนี S&P 500 และหุ้นกลุ่มเซมิคอนดักเตอร์ปรับตัวลดลง",
-        "refs": []
+        "evidence_summary": "รัฐแมรีแลนด์ประกาศภาวะฉุกเฉินจากเหตุการณ์โจมตีทางไซเบอร์ และออสเตรเลียเตรียมพบซีอีโอ AI ท่ามกลางภัยคุกคามทางไซเบอร์ที่คุกคามเศรษฐกิจ",
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ]
       }
     ],
     "local_notes_th": [
-      "มีการรายงานข่าวการแพร่ระบาดของโรคติดเชื้อไวรัสอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก"
+      "มีการรายงานข่าวเหตุการณ์การระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก (DR Congo)"
     ],
-    "executive_summary_en": "Current global risk is driven by geopolitical tensions and missile strikes across multiple regions, coupled with financial market volatility as the VIX index surged and US equities declined.",
+    "executive_summary_en": "Global risk is currently driven by geopolitical conflicts and attacks on energy infrastructure leading to a drop in Russian oil output, alongside Middle East tensions and a surge in cyberattacks. Meanwhile, financial markets reflect volatility through the VIX index and declining stock markets.",
     "early_warnings_en": [
       {
-        "title": "Geopolitical Conflicts and Missile Strikes",
-        "signal_strength": "เฝ้าระวัง",
-        "timeframe": "1-3 months",
-        "evidence_summary": "Reports indicated a Houthi projectile hit a Riyadh skyscraper in Saudi Arabia, alongside airstrikes between Afghanistan and Pakistan.",
+        "title": "Impact on Energy Infrastructure and Geopolitical Conflicts",
+        "signal_strength": "ปานกลาง",
+        "timeframe": "1-4 weeks",
+        "evidence_summary": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes, and a Houthi projectile hits a Riyadh skyscraper.",
         "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+            "source": "Reuters (Google News)"
+          },
           {
             "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
@@ -758,27 +775,32 @@
           {
             "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
             "source": "Al Jazeera"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
-            "source": "Reuters (Google News)"
           }
         ]
       },
       {
-        "title": "Financial Market Volatility and Volatility Index",
+        "title": "Spread of Cyberthreats Threatening the Economy",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 months",
-        "evidence_summary": "The VIX volatility index rose by 18.5 percent while the S&P 500 index and semiconductor shares declined.",
-        "refs": []
+        "evidence_summary": "Maryland declares a State of Emergency over cyberattacks, and the Australia PM meets AI CEOs as a cyberattack surge threatens the economy.",
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ]
       }
     ],
     "local_notes_en": [
-      "An outbreak of Ebola disease caused by the Bundibugyo virus was reported in the Democratic Republic of the Congo."
+      "High-consequence disease outbreak of Ebola virus disease caused by Bundibugyo virus was reported in the Democratic Republic of the Congo (DR Congo)."
     ],
     "source": "gemini",
     "model": "gemini-2.5-flash",
-    "generated_at": "2026-12-11T15:20:26Z"
+    "generated_at": "2026-12-12T09:43:34Z"
   },
   "local_events": [
     {
@@ -812,7 +834,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-11T15:20:26Z",
+      "last_seen": "2026-12-12T09:43:34Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -820,15 +842,15 @@
     }
   ],
   "data_status": {
-    "key": "ok",
-    "label_th": "ปกติ",
-    "label_en": "Normal",
+    "key": "market_closed",
+    "label_th": "ตลาดปิดสุดสัปดาห์",
+    "label_en": "Market closed (weekend)",
     "sources": [
       {
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-11T15:20:28Z",
+        "fetched_at": "2026-12-12T09:43:35Z",
         "items": 5,
         "data_as_of": "2026-12-11",
         "error": null,
@@ -839,7 +861,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-11T15:20:38Z",
+        "fetched_at": "2026-12-12T09:43:46Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -850,9 +872,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-11T15:20:26Z",
-        "items": 25,
-        "data_as_of": "2026-12-11T15:11:21Z",
+        "fetched_at": "2026-12-12T09:43:34Z",
+        "items": 29,
+        "data_as_of": "2026-12-12T07:42:08Z",
         "error": null,
         "note": null,
         "optional": false
@@ -861,9 +883,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-11T15:20:26Z",
+        "fetched_at": "2026-12-12T09:43:34Z",
         "items": 25,
-        "data_as_of": "2026-12-11T14:55:38Z",
+        "data_as_of": "2026-12-12T09:24:17Z",
         "error": null,
         "note": null,
         "optional": false
@@ -872,9 +894,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-11T15:20:27Z",
-        "items": 49,
-        "data_as_of": "2026-12-11T15:12:51Z",
+        "fetched_at": "2026-12-12T09:43:35Z",
+        "items": 44,
+        "data_as_of": "2026-12-12T08:41:23Z",
         "error": null,
         "note": null,
         "optional": false
@@ -883,9 +905,9 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-11T15:20:27Z",
-        "items": 2,
-        "data_as_of": "2026-12-05T05:49:35Z",
+        "fetched_at": "2026-12-12T09:43:34Z",
+        "items": 0,
+        "data_as_of": null,
         "error": null,
         "note": null,
         "optional": false
@@ -894,9 +916,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-11T15:20:28Z",
-        "items": 161,
-        "data_as_of": "2026-12-11T12:41:42Z",
+        "fetched_at": "2026-12-12T09:43:36Z",
+        "items": 160,
+        "data_as_of": "2026-12-12T09:21:45Z",
         "error": null,
         "note": null,
         "optional": false
@@ -905,7 +927,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-11T15:20:26Z",
+        "fetched_at": "2026-12-12T09:43:34Z",
         "items": 20,
         "data_as_of": "2026-12-04T20:00:00Z",
         "error": null,
@@ -916,9 +938,9 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-11T15:20:26Z",
+        "fetched_at": "2026-12-12T09:43:34Z",
         "items": 30,
-        "data_as_of": "2026-12-10T12:00:00Z",
+        "data_as_of": "2026-12-11T12:00:00Z",
         "error": null,
         "note": null,
         "optional": false
