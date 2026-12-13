@@ -1,56 +1,37 @@
 {
   "active_events": {
     "geo": {
-      "geo:conflict:a59ee23b9a": {
-        "id": "geo:conflict:a59ee23b9a",
+      "geo:missile_strike:0c5abc2fdb": {
+        "id": "geo:missile_strike:0c5abc2fdb",
         "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-        "severity": 30.0,
-        "score": 30.0,
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+        "severity": 55.0,
+        "score": 33.0,
         "countries": [
-          "ukraine",
-          "russia"
+          "palestine",
+          "israel"
         ],
         "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "abcnews.com",
-          "aol.co.uk",
-          "channelnewsasia.com",
-          "edp24.co.uk",
-          "freerepublic.com"
+          "BBC World"
         ],
-        "article_count": 4,
+        "article_count": 1,
         "links": [
-          "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-          "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUE2QzZ3dUpmeFpla19nUDhHTHlYaVhndS1vSi1PeXFubUxJT1hMeWVtUWRFMnl4aVNTYmtFTFZXSlpRSVAtcWVFQ216WHNpVHdzcl9WTk1YMmtreXoza2p2Y3BUV3pyalFYcmIxdHhUN202Y08xUmh1NXRIZVZFbzZlN1dTVnFxQ1Bvc3dUTUtyaGdqXzJOSVd2WWtWNUoxaWFNTnAxaTdwdmJqZVJ0UU5jUWc5T3NW?oc=5"
+          "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
         ],
         "refs": [
           {
-            "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+            "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-            "source": "Al Jazeera"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUE2QzZ3dUpmeFpla19nUDhHTHlYaVhndS1vSi1PeXFubUxJT1hMeWVtUWRFMnl4aVNTYmtFTFZXSlpRSVAtcWVFQ216WHNpVHdzcl9WTk1YMmtreXoza2p2Y3BUV3pyalFYcmIxdHhUN202Y08xUmh1NXRIZVZFbzZlN1dTVnFxQ1Bvc3dUTUtyaGdqXzJOSVd2WWtWNUoxaWFNTnAxaTdwdmJqZVJ0UU5jUWc5T3NW?oc=5",
-            "source": "Reuters (Google News)"
           }
         ],
         "link_sources": [
-          "BBC World",
-          "Al Jazeera",
-          "Reuters (Google News)"
+          "BBC World"
         ],
-        "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "first_seen": "2026-12-13T04:37:55Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -83,7 +64,200 @@
           "BBC World"
         ],
         "first_seen": "2026-12-12T09:43:34Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:a59ee23b9a": {
+        "id": "geo:conflict:a59ee23b9a",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "severity": 30.0,
+        "score": 26.4,
+        "countries": [
+          "ukraine",
+          "russia"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "abcnews.com",
+          "aol.co.uk",
+          "channelnewsasia.com",
+          "edp24.co.uk",
+          "freerepublic.com"
+        ],
+        "article_count": 3,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-12-13T04:37:55Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:8809c12f03": {
+        "id": "geo:conflict:8809c12f03",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "haiti"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-13T04:37:55Z",
+        "last_seen": "2026-12-13T04:37:55Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:29886bc41b": {
+        "id": "geo:conflict:29886bc41b",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "iran",
+          "yemen",
+          "china"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-13T04:37:55Z",
+        "last_seen": "2026-12-13T04:37:55Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:energy_infra:8dfd5ff85f": {
+        "id": "geo:energy_infra:8dfd5ff85f",
+        "pillar": "geo",
+        "category": "energy_infra",
+        "category_th": "การโจมตีโครงสร้างพื้นฐานพลังงาน",
+        "category_en": "Attack on energy infrastructure",
+        "title": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
+        "severity": 75.0,
+        "score": 45.0,
+        "countries": [
+          "yemen",
+          "saudi arabia"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-13T04:37:55Z",
+        "last_seen": "2026-12-13T04:37:55Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:5d5e527238": {
+        "id": "geo:sanctions:5d5e527238",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "canada",
+          "india"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-13T04:37:55Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2156,78 +2330,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:5602dd41a4": {
-        "id": "geo:conflict:5602dd41a4",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "saudi arabia",
-          "syria",
-          "yemen"
-        ],
-        "sources": [
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-04T08:00:47Z",
-        "last_seen": "2026-12-04T20:57:56Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:38384a8522": {
-        "id": "geo:conflict:38384a8522",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "sudan"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-21T07:21:18Z",
-        "last_seen": "2026-12-04T20:57:56Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:sanctions:73ae71ea05": {
         "id": "geo:sanctions:73ae71ea05",
         "pillar": "geo",
@@ -2697,7 +2799,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -2730,7 +2832,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-04T08:00:47Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2763,7 +2865,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2796,7 +2898,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2829,7 +2931,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2862,7 +2964,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2895,7 +2997,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2928,7 +3030,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2961,7 +3063,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2994,7 +3096,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3027,7 +3129,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3060,7 +3162,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3093,7 +3195,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3126,7 +3228,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-12T09:43:34Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3159,7 +3261,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3192,7 +3294,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3225,7 +3327,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3258,7 +3360,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3291,7 +3393,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3324,7 +3426,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-02T02:55:59Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3357,7 +3459,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-02T02:55:59Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3390,7 +3492,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-02T02:55:59Z",
-        "last_seen": "2026-12-12T09:43:34Z",
+        "last_seen": "2026-12-13T04:37:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4047,19 +4149,19 @@
   "last_valid": {
     "econ": {
       "score": 42.3,
-      "as_of": "2026-12-12T09:43:34Z"
+      "as_of": "2026-12-13T04:37:55Z"
     },
     "geo": {
-      "score": 64.0,
-      "as_of": "2026-12-12T09:43:34Z"
+      "score": 63.3,
+      "as_of": "2026-12-13T04:37:55Z"
     },
     "nat": {
-      "score": 5.9,
-      "as_of": "2026-12-12T09:43:34Z"
+      "score": 5.7,
+      "as_of": "2026-12-13T04:37:55Z"
     },
     "bio_infra": {
-      "score": 41.9,
-      "as_of": "2026-12-12T09:43:34Z"
+      "score": 41.0,
+      "as_of": "2026-12-13T04:37:55Z"
     }
   },
   "econ_indicators": {
@@ -4068,7 +4170,7 @@
       "change_pct": 7.29,
       "drawdown_pct": -35.22,
       "last_date": "2026-12-11",
-      "as_of": "2026-12-12T09:43:34Z",
+      "as_of": "2026-12-13T04:37:55Z",
       "provider": "yfinance"
     },
     "brent": {
@@ -4076,7 +4178,7 @@
       "change_pct": -7.49,
       "drawdown_pct": -28.37,
       "last_date": "2026-12-11",
-      "as_of": "2026-12-12T09:43:34Z",
+      "as_of": "2026-12-13T04:37:55Z",
       "provider": "yfinance"
     },
     "gold": {
@@ -4084,7 +4186,7 @@
       "change_pct": -1.05,
       "drawdown_pct": -29.61,
       "last_date": "2026-12-11",
-      "as_of": "2026-12-12T09:43:34Z",
+      "as_of": "2026-12-13T04:37:55Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -4092,7 +4194,7 @@
       "change_pct": -3.16,
       "drawdown_pct": -9.63,
       "last_date": "2026-12-11",
-      "as_of": "2026-12-12T09:43:34Z",
+      "as_of": "2026-12-13T04:37:55Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -4100,7 +4202,7 @@
       "change_pct": -2.8,
       "drawdown_pct": -38.74,
       "last_date": "2026-12-11",
-      "as_of": "2026-12-12T09:43:34Z",
+      "as_of": "2026-12-13T04:37:55Z",
       "provider": "yfinance"
     }
   },
@@ -4108,42 +4210,39 @@
     "source": "gemini",
     "model": "gemini-2.5-flash",
     "prompt_version": 4,
-    "events_hash": "a23a5d296898b77b",
+    "events_hash": "9a0c870da3df272b",
     "event_ids": [
       "geo:chokepoint:c4e7ac099d",
-      "geo:conflict:a59ee23b9a",
+      "geo:energy_infra:8dfd5ff85f",
       "geo:energy_infra:a59ee23b9a",
-      "geo:invasion:a383595182"
+      "geo:invasion:a383595182",
+      "geo:missile_strike:0c5abc2fdb"
     ],
     "econ_score": 42.3,
     "summary": {
-      "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานด้านพลังงาน ซึ่งส่งผลให้ผลผลิตน้ำมันของรัสเซียลดลง รวมถึงความตึงเครียดในตะวันออกกลางและเหตุการณ์ภัยคุกคามทางไซเบอร์ที่เพิ่มสูงขึ้น ขณะที่ตลาดการเงินมีความผันผวนสะท้อนจากดัชนี VIX และตลาดหุ้นที่ปรับตัวลดลง",
+      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานด้านพลังงาน รวมถึงการโจมตีทางไซเบอร์ที่เพิ่มขึ้น ในขณะที่ตลาดการเงินสะท้อนความผันผวนจากความกังวลด้านเศรษฐกิจ",
       "early_warnings_th": [
         {
-          "title": "ผลกระทบต่อโครงสร้างพื้นฐานด้านพลังงานและความขัดแย้งทางภูมิรัฐศาสตร์",
+          "title": "การโจมตีโครงสร้างพื้นฐานด้านพลังงาน",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "การผลิตน้ำมันของรัสเซียลดลงอย่างมากเนื่องจากโรงกลั่นได้รับผลกระทบจากการโจมตีของยูเครน และเหตุการณ์ขีปนาวุธฮูตีโจมตีตึกระฟ้าในกรุงริยาด",
+          "evidence_summary": "กลุ่มฮูตีในเยเมนอ้างว่ามีการโจมตีท่าเรือเจดดาห์และท่อส่งน้ำมันของซาอุดีอาระเบีย และการผลิตน้ำมันของรัสเซียลดลงจากการโจมตีของยูเครน",
           "refs": [
             {
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
               "source": "Reuters (Google News)"
             },
             {
-              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
-            },
-            {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+              "source": "Reuters (Google News)"
             }
           ]
         },
         {
-          "title": "การแพร่ระบาดของภัยคุกคามทางไซเบอร์ต่อเศรษฐกิจ",
+          "title": "ภัยคุกคามจากการโจมตีทางไซเบอร์",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 เดือน",
-          "evidence_summary": "รัฐแมรีแลนด์ประกาศภาวะฉุกเฉินจากเหตุการณ์โจมตีทางไซเบอร์ และออสเตรเลียเตรียมพบซีอีโอ AI ท่ามกลางภัยคุกคามทางไซเบอร์ที่คุกคามเศรษฐกิจ",
+          "evidence_summary": "รัฐแมรีแลนด์ประกาศภาวะฉุกเฉินจากเหตุการณ์โจมตีทางไซเบอร์ และนายกรัฐมนตรีออสเตรเลียเตรียมพบกับผู้บริหาร AI ท่ามกลางการพุ่งขึ้นของการโจมตีทางไซเบอร์ที่คุกคามเศรษฐกิจ",
           "refs": [
             {
               "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
@@ -4157,35 +4256,31 @@
         }
       ],
       "local_notes_th": [
-        "มีการรายงานข่าวเหตุการณ์การระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก (DR Congo)"
+        "การระบาดของโรคติดเชื้อไวรัสอีโบลาสายพันธุ์บันบิบูเกียว (Bundibugyo virus) ในสาธารณรัฐประชาธิปไตยคองโก"
       ],
-      "executive_summary_en": "Global risk is currently driven by geopolitical conflicts and attacks on energy infrastructure leading to a drop in Russian oil output, alongside Middle East tensions and a surge in cyberattacks. Meanwhile, financial markets reflect volatility through the VIX index and declining stock markets.",
+      "executive_summary_en": "Global risk is currently driven by geopolitical conflicts, attacks on energy infrastructure, and a surge in cyberattacks, while financial markets reflect volatility driven by economic concerns.",
       "early_warnings_en": [
         {
-          "title": "Impact on Energy Infrastructure and Geopolitical Conflicts",
+          "title": "Energy Infrastructure Attacks",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes, and a Houthi projectile hits a Riyadh skyscraper.",
+          "evidence_summary": "Yemen's Houthis claimed attacks on Jeddah port and a Saudi oil pipeline, and Russia's oil output plunged following Ukraine strikes.",
           "refs": [
             {
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
               "source": "Reuters (Google News)"
             },
             {
-              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
-            },
-            {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+              "source": "Reuters (Google News)"
             }
           ]
         },
         {
-          "title": "Spread of Cyberthreats Threatening the Economy",
+          "title": "Cyberattack Threats",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 months",
-          "evidence_summary": "Maryland declares a State of Emergency over cyberattacks, and the Australia PM meets AI CEOs as a cyberattack surge threatens the economy.",
+          "evidence_summary": "Maryland declared a State of Emergency over cyberattacks, and the Australia PM is set to meet AI CEOs as a cyberattack surge threatens the economy.",
           "refs": [
             {
               "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
@@ -4199,11 +4294,11 @@
         }
       ],
       "local_notes_en": [
-        "High-consequence disease outbreak of Ebola virus disease caused by Bundibugyo virus was reported in the Democratic Republic of the Congo (DR Congo)."
+        "Outbreak of Ebola virus disease caused by Bundibugyo virus in the Democratic Republic of the Congo (DR Congo)"
       ]
     },
-    "generated_at": "2026-12-12T09:43:34Z"
+    "generated_at": "2026-12-13T04:37:55Z"
   },
-  "updated_at": "2026-12-12T09:43:34Z",
+  "updated_at": "2026-12-13T04:37:55Z",
   "version": 1
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T09:43:34Z",
+  "generated_at": "2026-12-13T04:37:55Z",
   "global_score": 44,
   "band": {
     "key": "watch",
@@ -11,10 +11,10 @@
     "color": "yellow"
   },
   "formula": {
-    "base": 44.37,
+    "base": 43.96,
     "boost": 0.0,
     "cross_confirmed": false,
-    "max1": 64.0,
+    "max1": 63.3,
     "max2": 42.3,
     "max1_pillar": "geo"
   },
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 64.0,
+      "score": 63.3,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -178,6 +178,42 @@
       "note": null,
       "top_events": [
         {
+          "id": "geo:energy_infra:8dfd5ff85f",
+          "pillar": "geo",
+          "category": "energy_infra",
+          "category_th": "การโจมตีโครงสร้างพื้นฐานพลังงาน",
+          "category_en": "Attack on energy infrastructure",
+          "title": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
+          "severity": 75.0,
+          "score": 45.0,
+          "countries": [
+            "yemen",
+            "saudi arabia"
+          ],
+          "sources": [
+            "Reuters (Google News)"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-12-13T04:37:55Z",
+          "last_seen": "2026-12-13T04:37:55Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
           "id": "geo:chokepoint:c4e7ac099d",
           "pillar": "geo",
           "category": "chokepoint",
@@ -185,7 +221,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Cubans' mental health at breaking point as US blockade bites",
           "severity": 85.0,
-          "score": 45.0,
+          "score": 39.6,
           "countries": [
             "cuba"
           ],
@@ -227,7 +263,7 @@
           "category_en": "Attack on energy infrastructure",
           "title": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes - Reuters",
           "severity": 75.0,
-          "score": 45.0,
+          "score": 39.6,
           "countries": [
             "russia",
             "ukraine"
@@ -264,7 +300,7 @@
           "category_en": "Invasion or declaration of war",
           "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
           "severity": 80.0,
-          "score": 37.9,
+          "score": 33.4,
           "countries": [
             "lebanon",
             "israel"
@@ -293,90 +329,36 @@
           "raw_score": null
         },
         {
-          "id": "geo:conflict:a59ee23b9a",
+          "id": "geo:missile_strike:0c5abc2fdb",
           "pillar": "geo",
-          "category": "conflict",
-          "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-          "category_en": "Armed conflict",
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "severity": 30.0,
-          "score": 30.0,
+          "category": "missile_strike",
+          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+          "category_en": "Air / missile strikes",
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "severity": 55.0,
+          "score": 33.0,
           "countries": [
-            "ukraine",
-            "russia"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "BBC World",
-            "Reuters (Google News)",
-            "abcnews.com",
-            "aol.co.uk",
-            "channelnewsasia.com",
-            "edp24.co.uk",
-            "freerepublic.com"
-          ],
-          "article_count": 4,
-          "links": [
-            "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-            "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-            "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUE2QzZ3dUpmeFpla19nUDhHTHlYaVhndS1vSi1PeXFubUxJT1hMeWVtUWRFMnl4aVNTYmtFTFZXSlpRSVAtcWVFQ216WHNpVHdzcl9WTk1YMmtreXoza2p2Y3BUV3pyalFYcmIxdHhUN202Y08xUmh1NXRIZVZFbzZlN1dTVnFxQ1Bvc3dUTUtyaGdqXzJOSVd2WWtWNUoxaWFNTnAxaTdwdmJqZVJ0UU5jUWc5T3NW?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
-            },
-            {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-              "source": "Al Jazeera"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUE2QzZ3dUpmeFpla19nUDhHTHlYaVhndS1vSi1PeXFubUxJT1hMeWVtUWRFMnl4aVNTYmtFTFZXSlpRSVAtcWVFQ216WHNpVHdzcl9WTk1YMmtreXoza2p2Y3BUV3pyalFYcmIxdHhUN202Y08xUmh1NXRIZVZFbzZlN1dTVnFxQ1Bvc3dUTUtyaGdqXzJOSVd2WWtWNUoxaWFNTnAxaTdwdmJqZVJ0UU5jUWc5T3NW?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "BBC World",
-            "Al Jazeera",
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-12T09:43:34Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "geo:sanctions:3ab9380fa2",
-          "pillar": "geo",
-          "category": "sanctions",
-          "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-          "category_en": "Sanctions / trade war",
-          "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-          "severity": 40.0,
-          "score": 24.0,
-          "countries": [
-            "china"
+            "palestine",
+            "israel"
           ],
           "sources": [
             "BBC World"
           ],
           "article_count": 1,
           "links": [
-            "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss"
+            "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
           ],
           "refs": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
             }
           ],
           "link_sources": [
             "BBC World"
           ],
-          "first_seen": "2026-12-11T15:20:26Z",
-          "last_seen": "2026-12-12T09:43:34Z",
+          "first_seen": "2026-12-13T04:37:55Z",
+          "last_seen": "2026-12-13T04:37:55Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -388,7 +370,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 71,
+          "value": 74,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -398,7 +380,7 @@
           "key": "new_events",
           "label_th": "เหตุการณ์ใหม่รอบนี้",
           "label_en": "New events this run",
-          "value": 0,
+          "value": 2,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -408,18 +390,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 98,
+          "value": 97,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 8 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 8 event clusters"
+          "hint": "ยุบรวมเหลือ 7 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 7 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 5.9,
+      "score": 5.7,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -473,7 +455,7 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 41.9,
+      "score": 41.0,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -508,7 +490,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-04T08:00:47Z",
-          "last_seen": "2026-12-12T09:43:34Z",
+          "last_seen": "2026-12-13T04:37:55Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -522,7 +504,7 @@
           "category_en": "Actual cyber incident",
           "title": "Maryland declares State of Emergency over cyberattacks",
           "severity": 40.0,
-          "score": 24.0,
+          "score": 21.1,
           "countries": [],
           "sources": [
             "Al Jazeera"
@@ -555,7 +537,7 @@
           "category_en": "Actual cyber incident",
           "title": "Ryanair confirms data breach affecting 500,000 customers",
           "severity": 40.0,
-          "score": 24.0,
+          "score": 21.1,
           "countries": [],
           "sources": [
             "Al Jazeera"
@@ -588,7 +570,7 @@
           "category_en": "Actual cyber incident",
           "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy - Reuters",
           "severity": 40.0,
-          "score": 24.0,
+          "score": 21.1,
           "countries": [
             "australia"
           ],
@@ -624,7 +606,7 @@
           "category_en": "Actual cyber incident",
           "title": "Czech ministry pulls services after serious cyberattack, but retains control of systems - Reuters",
           "severity": 40.0,
-          "score": 24.0,
+          "score": 21.1,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -689,10 +671,10 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 64.0,
-      "contribution": 22.4,
-      "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Cubans' mental health at breaking point as US blockade bites",
-      "headline_en": "Shipping chokepoint threat: Cubans' mental health at breaking point as US blockade bites"
+      "score": 63.3,
+      "contribution": 22.2,
+      "headline": "การโจมตีโครงสร้างพื้นฐานพลังงาน: Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
+      "headline_en": "Attack on energy infrastructure: Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters"
     },
     {
       "pillar": "econ",
@@ -707,40 +689,36 @@
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 41.9,
-      "contribution": 6.3,
+      "score": 41.0,
+      "contribution": 6.1,
       "headline": "การระบาดของโรค: Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global",
       "headline_en": "Disease outbreak: Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global"
     }
   ],
   "summary": {
-    "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานด้านพลังงาน ซึ่งส่งผลให้ผลผลิตน้ำมันของรัสเซียลดลง รวมถึงความตึงเครียดในตะวันออกกลางและเหตุการณ์ภัยคุกคามทางไซเบอร์ที่เพิ่มสูงขึ้น ขณะที่ตลาดการเงินมีความผันผวนสะท้อนจากดัชนี VIX และตลาดหุ้นที่ปรับตัวลดลง",
+    "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานด้านพลังงาน รวมถึงการโจมตีทางไซเบอร์ที่เพิ่มขึ้น ในขณะที่ตลาดการเงินสะท้อนความผันผวนจากความกังวลด้านเศรษฐกิจ",
     "early_warnings_th": [
       {
-        "title": "ผลกระทบต่อโครงสร้างพื้นฐานด้านพลังงานและความขัดแย้งทางภูมิรัฐศาสตร์",
+        "title": "การโจมตีโครงสร้างพื้นฐานด้านพลังงาน",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "การผลิตน้ำมันของรัสเซียลดลงอย่างมากเนื่องจากโรงกลั่นได้รับผลกระทบจากการโจมตีของยูเครน และเหตุการณ์ขีปนาวุธฮูตีโจมตีตึกระฟ้าในกรุงริยาด",
+        "evidence_summary": "กลุ่มฮูตีในเยเมนอ้างว่ามีการโจมตีท่าเรือเจดดาห์และท่อส่งน้ำมันของซาอุดีอาระเบีย และการผลิตน้ำมันของรัสเซียลดลงจากการโจมตีของยูเครน",
         "refs": [
           {
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
             "source": "Reuters (Google News)"
           },
           {
-            "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-            "source": "Al Jazeera"
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+            "source": "Reuters (Google News)"
           }
         ]
       },
       {
-        "title": "การแพร่ระบาดของภัยคุกคามทางไซเบอร์ต่อเศรษฐกิจ",
+        "title": "ภัยคุกคามจากการโจมตีทางไซเบอร์",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "รัฐแมรีแลนด์ประกาศภาวะฉุกเฉินจากเหตุการณ์โจมตีทางไซเบอร์ และออสเตรเลียเตรียมพบซีอีโอ AI ท่ามกลางภัยคุกคามทางไซเบอร์ที่คุกคามเศรษฐกิจ",
+        "evidence_summary": "รัฐแมรีแลนด์ประกาศภาวะฉุกเฉินจากเหตุการณ์โจมตีทางไซเบอร์ และนายกรัฐมนตรีออสเตรเลียเตรียมพบกับผู้บริหาร AI ท่ามกลางการพุ่งขึ้นของการโจมตีทางไซเบอร์ที่คุกคามเศรษฐกิจ",
         "refs": [
           {
             "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
@@ -754,35 +732,31 @@
       }
     ],
     "local_notes_th": [
-      "มีการรายงานข่าวเหตุการณ์การระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก (DR Congo)"
+      "การระบาดของโรคติดเชื้อไวรัสอีโบลาสายพันธุ์บันบิบูเกียว (Bundibugyo virus) ในสาธารณรัฐประชาธิปไตยคองโก"
     ],
-    "executive_summary_en": "Global risk is currently driven by geopolitical conflicts and attacks on energy infrastructure leading to a drop in Russian oil output, alongside Middle East tensions and a surge in cyberattacks. Meanwhile, financial markets reflect volatility through the VIX index and declining stock markets.",
+    "executive_summary_en": "Global risk is currently driven by geopolitical conflicts, attacks on energy infrastructure, and a surge in cyberattacks, while financial markets reflect volatility driven by economic concerns.",
     "early_warnings_en": [
       {
-        "title": "Impact on Energy Infrastructure and Geopolitical Conflicts",
+        "title": "Energy Infrastructure Attacks",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-4 weeks",
-        "evidence_summary": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes, and a Houthi projectile hits a Riyadh skyscraper.",
+        "evidence_summary": "Yemen's Houthis claimed attacks on Jeddah port and a Saudi oil pipeline, and Russia's oil output plunged following Ukraine strikes.",
         "refs": [
           {
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
             "source": "Reuters (Google News)"
           },
           {
-            "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-            "source": "Al Jazeera"
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+            "source": "Reuters (Google News)"
           }
         ]
       },
       {
-        "title": "Spread of Cyberthreats Threatening the Economy",
+        "title": "Cyberattack Threats",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 months",
-        "evidence_summary": "Maryland declares a State of Emergency over cyberattacks, and the Australia PM meets AI CEOs as a cyberattack surge threatens the economy.",
+        "evidence_summary": "Maryland declared a State of Emergency over cyberattacks, and the Australia PM is set to meet AI CEOs as a cyberattack surge threatens the economy.",
         "refs": [
           {
             "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
@@ -796,11 +770,11 @@
       }
     ],
     "local_notes_en": [
-      "High-consequence disease outbreak of Ebola virus disease caused by Bundibugyo virus was reported in the Democratic Republic of the Congo (DR Congo)."
+      "Outbreak of Ebola virus disease caused by Bundibugyo virus in the Democratic Republic of the Congo (DR Congo)"
     ],
     "source": "gemini",
     "model": "gemini-2.5-flash",
-    "generated_at": "2026-12-12T09:43:34Z"
+    "generated_at": "2026-12-13T04:37:55Z"
   },
   "local_events": [
     {
@@ -834,7 +808,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-12T09:43:34Z",
+      "last_seen": "2026-12-13T04:37:55Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -850,7 +824,7 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-12T09:43:35Z",
+        "fetched_at": "2026-12-13T04:37:57Z",
         "items": 5,
         "data_as_of": "2026-12-11",
         "error": null,
@@ -861,7 +835,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-12T09:43:46Z",
+        "fetched_at": "2026-12-13T04:38:05Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -872,9 +846,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-12T09:43:34Z",
-        "items": 29,
-        "data_as_of": "2026-12-12T07:42:08Z",
+        "fetched_at": "2026-12-13T04:37:55Z",
+        "items": 31,
+        "data_as_of": "2026-12-13T02:09:38Z",
         "error": null,
         "note": null,
         "optional": false
@@ -883,9 +857,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-12T09:43:34Z",
+        "fetched_at": "2026-12-13T04:37:55Z",
         "items": 25,
-        "data_as_of": "2026-12-12T09:24:17Z",
+        "data_as_of": "2026-12-13T04:18:59Z",
         "error": null,
         "note": null,
         "optional": false
@@ -894,9 +868,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-12T09:43:35Z",
-        "items": 44,
-        "data_as_of": "2026-12-12T08:41:23Z",
+        "fetched_at": "2026-12-13T04:37:55Z",
+        "items": 41,
+        "data_as_of": "2026-12-13T03:32:49Z",
         "error": null,
         "note": null,
         "optional": false
@@ -905,7 +879,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-12T09:43:34Z",
+        "fetched_at": "2026-12-13T04:37:55Z",
         "items": 0,
         "data_as_of": null,
         "error": null,
@@ -916,9 +890,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-12T09:43:36Z",
-        "items": 160,
-        "data_as_of": "2026-12-12T09:21:45Z",
+        "fetched_at": "2026-12-13T04:37:57Z",
+        "items": 157,
+        "data_as_of": "2026-12-13T01:01:26Z",
         "error": null,
         "note": null,
         "optional": false
@@ -927,7 +901,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-12T09:43:34Z",
+        "fetched_at": "2026-12-13T04:37:56Z",
         "items": 20,
         "data_as_of": "2026-12-04T20:00:00Z",
         "error": null,
@@ -938,7 +912,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-12T09:43:34Z",
+        "fetched_at": "2026-12-13T04:37:55Z",
         "items": 30,
         "data_as_of": "2026-12-11T12:00:00Z",
         "error": null,
