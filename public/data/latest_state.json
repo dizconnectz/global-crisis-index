@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T21:53:08Z",
+  "generated_at": "2026-12-14T14:26:17Z",
   "global_score": 46,
   "band": {
     "key": "high",
@@ -11,23 +11,23 @@
     "color": "orange"
   },
   "formula": {
-    "base": 46.02,
+    "base": 45.5,
     "boost": 0.0,
     "cross_confirmed": false,
-    "max1": 67.1,
-    "max2": 44.6,
+    "max1": 68.3,
+    "max2": 46.5,
     "max1_pillar": "geo"
   },
   "pillars": {
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 44.6,
+      "score": 39.3,
       "weight": 0.35,
       "effective_weight": 0.35,
-      "status": "market_closed",
-      "status_th": "ตลาดปิดสุดสัปดาห์",
-      "status_en": "Market closed (weekend)",
+      "status": "ok",
+      "status_th": "ปกติ",
+      "status_en": "Normal",
       "note": null,
       "top_events": [],
       "metrics": [
@@ -35,31 +35,31 @@
           "key": "vix",
           "label_th": "ดัชนีความผันผวน VIX",
           "label_en": "VIX volatility index",
-          "value": 23.25,
+          "value": 23.26,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "+7.3% (5 วันทำการ)",
-          "hint_en": "+7.3% (5 trading days)"
+          "hint": "+0.0% (5 วันทำการ)",
+          "hint_en": "+0.0% (5 trading days)"
         },
         {
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 83.04,
+          "value": 85.47,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
-          "hint": "-9.4% (5 วันทำการ)",
-          "hint_en": "-9.4% (5 trading days)"
+          "hint": "-4.9% (5 วันทำการ)",
+          "hint_en": "-4.9% (5 trading days)"
         },
         {
           "key": "gold",
           "label_th": "ทองคำ (Safe Haven)",
           "label_en": "Gold (safe haven)",
-          "value": 3743.7,
+          "value": 3725.2,
           "unit": "USD/ออนซ์",
           "unit_en": "USD/oz",
-          "hint": "-1.1% (5 วันทำการ)",
-          "hint_en": "-1.1% (5 trading days)"
+          "hint": "-1.6% (5 วันทำการ)",
+          "hint_en": "-1.6% (5 trading days)"
         },
         {
           "key": "spx",
@@ -91,12 +91,12 @@
           "unit_en": "pts",
           "ticker": "^VIX",
           "weight": 0.3,
-          "value": 23.25,
-          "change_pct": 7.29,
-          "drawdown_pct": -35.22,
+          "value": 23.26,
+          "change_pct": 0.0,
+          "drawdown_pct": -35.19,
           "score": 43.0,
-          "status": "market_closed",
-          "last_date": "2026-12-11",
+          "status": "ok",
+          "last_date": "2026-12-14",
           "provider": "yfinance"
         },
         {
@@ -107,12 +107,12 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 83.04,
-          "change_pct": -9.37,
-          "drawdown_pct": -29.84,
-          "score": 45.9,
-          "status": "market_closed",
-          "last_date": "2026-12-11",
+          "value": 85.47,
+          "change_pct": -4.92,
+          "drawdown_pct": -27.78,
+          "score": 24.6,
+          "status": "ok",
+          "last_date": "2026-12-14",
           "provider": "yfinance"
         },
         {
@@ -123,12 +123,12 @@
           "unit_en": "USD/oz",
           "ticker": "GC=F",
           "weight": 0.1,
-          "value": 3743.7,
-          "change_pct": -1.05,
-          "drawdown_pct": -29.61,
+          "value": 3725.2,
+          "change_pct": -1.57,
+          "drawdown_pct": -29.96,
           "score": 5.0,
-          "status": "market_closed",
-          "last_date": "2026-12-11",
+          "status": "ok",
+          "last_date": "2026-12-14",
           "provider": "yfinance"
         },
         {
@@ -143,7 +143,7 @@
           "change_pct": -3.16,
           "drawdown_pct": -9.63,
           "score": 33.1,
-          "status": "market_closed",
+          "status": "ok",
           "last_date": "2026-12-11",
           "provider": "yfinance"
         },
@@ -159,7 +159,7 @@
           "change_pct": -2.8,
           "drawdown_pct": -38.74,
           "score": 87.5,
-          "status": "market_closed",
+          "status": "ok",
           "last_date": "2026-12-11",
           "provider": "yfinance"
         }
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 67.1,
+      "score": 68.3,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -178,6 +178,39 @@
       "note": null,
       "top_events": [
         {
+          "id": "geo:chokepoint:f6a05a6662",
+          "pillar": "geo",
+          "category": "chokepoint",
+          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
+          "category_en": "Shipping chokepoint threat",
+          "title": "Five tankers strike mines in Strait of Hormuz",
+          "severity": 85.0,
+          "score": 51.0,
+          "countries": [],
+          "sources": [
+            "straitstimes.com"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz"
+          ],
+          "refs": [
+            {
+              "url": "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
+              "source": "straitstimes.com"
+            }
+          ],
+          "link_sources": [
+            "straitstimes.com"
+          ],
+          "first_seen": "2026-12-14T14:26:17Z",
+          "last_seen": "2026-12-14T14:26:17Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
           "id": "geo:chokepoint:73ae71ea05",
           "pillar": "geo",
           "category": "chokepoint",
@@ -185,7 +218,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Iran’s Guards say three tankers hit mines in Strait of Hormuz - Digg",
           "severity": 85.0,
-          "score": 51.0,
+          "score": 45.6,
           "countries": [
             "iran"
           ],
@@ -227,7 +260,7 @@
           "category_en": "Attack on energy infrastructure",
           "title": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
           "severity": 75.0,
-          "score": 40.0,
+          "score": 35.8,
           "countries": [
             "yemen",
             "saudi arabia"
@@ -256,115 +289,70 @@
           "raw_score": null
         },
         {
-          "id": "geo:chokepoint:c4e7ac099d",
-          "pillar": "geo",
-          "category": "chokepoint",
-          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-          "category_en": "Shipping chokepoint threat",
-          "title": "Cubans' mental health at breaking point as US blockade bites",
-          "severity": 85.0,
-          "score": 35.3,
-          "countries": [
-            "cuba"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "BBC World",
-            "dominicanrepublicpost.com",
-            "en.shafaqna.com",
-            "freemalaysiatoday.com",
-            "grenadachronicle.com",
-            "japantoday.com",
-            "spokesman.com"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss"
-          ],
-          "refs": [
-            {
-              "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
-            }
-          ],
-          "link_sources": [
-            "BBC World"
-          ],
-          "first_seen": "2026-11-25T08:47:06Z",
-          "last_seen": "2026-12-11T15:20:26Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "geo:energy_infra:a59ee23b9a",
-          "pillar": "geo",
-          "category": "energy_infra",
-          "category_th": "การโจมตีโครงสร้างพื้นฐานพลังงาน",
-          "category_en": "Attack on energy infrastructure",
-          "title": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes - Reuters",
-          "severity": 75.0,
-          "score": 35.2,
-          "countries": [
-            "russia",
-            "ukraine"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "Reuters (Google News)"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-11-28T20:15:54Z",
-          "last_seen": "2026-12-12T09:43:34Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "geo:missile_strike:0c5abc2fdb",
+          "id": "geo:missile_strike:ffd4002ff9",
           "pillar": "geo",
           "category": "missile_strike",
           "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
           "category_en": "Air / missile strikes",
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
           "severity": 55.0,
           "score": 33.0,
           "countries": [
-            "palestine",
-            "israel"
+            "colombia"
           ],
           "sources": [
             "BBC World"
           ],
           "article_count": 1,
           "links": [
-            "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+            "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
           ],
           "refs": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
             }
           ],
           "link_sources": [
             "BBC World"
           ],
-          "first_seen": "2026-12-13T04:37:55Z",
-          "last_seen": "2026-12-13T21:53:08Z",
+          "first_seen": "2026-12-14T14:26:17Z",
+          "last_seen": "2026-12-14T14:26:17Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "geo:missile_strike:73ae71ea05",
+          "pillar": "geo",
+          "category": "missile_strike",
+          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+          "category_en": "Air / missile strikes",
+          "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+          "severity": 55.0,
+          "score": 33.0,
+          "countries": [
+            "iran"
+          ],
+          "sources": [
+            "Al Jazeera"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ],
+          "link_sources": [
+            "Al Jazeera"
+          ],
+          "first_seen": "2026-12-14T14:26:17Z",
+          "last_seen": "2026-12-14T14:26:17Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -376,7 +364,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 67,
+          "value": 74,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -386,7 +374,7 @@
           "key": "new_events",
           "label_th": "เหตุการณ์ใหม่รอบนี้",
           "label_en": "New events this run",
-          "value": 0,
+          "value": 6,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -396,18 +384,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 90,
+          "value": 156,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 7 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 7 event clusters"
+          "hint": "ยุบรวมเหลือ 17 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 17 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 5.9,
+      "score": 5.8,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -450,7 +438,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 157,
+          "value": 138,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -461,7 +449,7 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 40.3,
+      "score": 46.5,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -469,6 +457,49 @@
       "status_en": "Normal",
       "note": null,
       "top_events": [
+        {
+          "id": "bio_infra:cyber_incident:09025d3659",
+          "pillar": "bio_infra",
+          "category": "cyber_incident",
+          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+          "category_en": "Actual cyber incident",
+          "title": "UK accuses Russia of cyberattack on energy sector this summer",
+          "severity": 40.0,
+          "score": 32.0,
+          "countries": [
+            "united kingdom",
+            "russia"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "Reuters (Google News)"
+          ],
+          "article_count": 2,
+          "links": [
+            "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+            "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVl9ZdXZmN3UydzBTMXNlRld5TFFpMUJ4ZjUtTXpUVGdNdUxMRXF4ekVqeEhLZWJ5RG5LbXk0U09ldkZkS205SXdUTXBxZTZ2bHl3YXVRR0lqX3JfVjJ2UjZrT3RpSzA5VmNjRmJzWGVsdk9lWXk1eWlQUjgta01rNm9MVFhKTHEzU05ab0g0MTdZdEhlS21pT0pJUXV5X1FYN0FEWFZSNWtKamtXbTRVeUpFRVJfSXlPWFHSAb8BQVVfeXFMTlQtWjdvQXlEZjZCb1lxX0t2ZlJoakxrdVR5a3pVU1hPMi1hRVpFbXBwdWVFNGlfQW5mdzZTMGdVc05mcmFXZkxYTEV2TFdUTlN4LUtnV2Q3c1A0c0xDNjRfeXQ2TldLck4yMm5SOGJ6TkRVczJUYkFQdldkN21RUG1COFB4MGFoTk1qZU94WXRETjVVbmMtUTBDMGkzWFFhaHhGXzBCVkR6dlJFZ04xYWFURDRBNG5LdTRsbDkxYmc?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+              "source": "Al Jazeera"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVl9ZdXZmN3UydzBTMXNlRld5TFFpMUJ4ZjUtTXpUVGdNdUxMRXF4ekVqeEhLZWJ5RG5LbXk0U09ldkZkS205SXdUTXBxZTZ2bHl3YXVRR0lqX3JfVjJ2UjZrT3RpSzA5VmNjRmJzWGVsdk9lWXk1eWlQUjgta01rNm9MVFhKTHEzU05ab0g0MTdZdEhlS21pT0pJUXV5X1FYN0FEWFZSNWtKamtXbTRVeUpFRVJfSXlPWFHSAb8BQVVfeXFMTlQtWjdvQXlEZjZCb1lxX0t2ZlJoakxrdVR5a3pVU1hPMi1hRVpFbXBwdWVFNGlfQW5mdzZTMGdVc05mcmFXZkxYTEV2TFdUTlN4LUtnV2Q3c1A0c0xDNjRfeXQ2TldLck4yMm5SOGJ6TkRVczJUYkFQdldkN21RUG1COFB4MGFoTk1qZU94WXRETjVVbmMtUTBDMGkzWFFhaHhGXzBCVkR6dlJFZ04xYWFURDRBNG5LdTRsbDkxYmc?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Al Jazeera",
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-12-14T14:26:17Z",
+          "last_seen": "2026-12-14T14:26:17Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
         {
           "id": "bio_infra:outbreak:6a854e9957",
           "pillar": "bio_infra",
@@ -496,7 +527,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-04T08:00:47Z",
-          "last_seen": "2026-12-13T21:53:08Z",
+          "last_seen": "2026-12-14T14:26:17Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -510,7 +541,7 @@
           "category_en": "Actual cyber incident",
           "title": "Maryland declares State of Emergency over cyberattacks",
           "severity": 40.0,
-          "score": 18.8,
+          "score": 16.8,
           "countries": [],
           "sources": [
             "Al Jazeera"
@@ -543,7 +574,7 @@
           "category_en": "Actual cyber incident",
           "title": "Ryanair confirms data breach affecting 500,000 customers",
           "severity": 40.0,
-          "score": 18.8,
+          "score": 16.8,
           "countries": [],
           "sources": [
             "Al Jazeera"
@@ -576,7 +607,7 @@
           "category_en": "Actual cyber incident",
           "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy - Reuters",
           "severity": 40.0,
-          "score": 18.8,
+          "score": 16.8,
           "countries": [
             "australia"
           ],
@@ -603,39 +634,6 @@
           "location": null,
           "location_en": null,
           "raw_score": null
-        },
-        {
-          "id": "bio_infra:cyber_incident:4490ed8b75",
-          "pillar": "bio_infra",
-          "category": "cyber_incident",
-          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-          "category_en": "Actual cyber incident",
-          "title": "Czech ministry pulls services after serious cyberattack, but retains control of systems - Reuters",
-          "severity": 40.0,
-          "score": 18.8,
-          "countries": [],
-          "sources": [
-            "Reuters (Google News)"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-12-12T09:43:34Z",
-          "last_seen": "2026-12-12T09:43:34Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
         }
       ],
       "metrics": [
@@ -653,7 +651,7 @@
           "key": "cyber",
           "label_th": "เหตุการณ์ไซเบอร์/ระบบล่ม",
           "label_en": "Cyber incidents / outages",
-          "value": 14,
+          "value": 15,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -677,17 +675,17 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 67.1,
-      "contribution": 23.5,
-      "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Iran’s Guards say three tankers hit mines in Strait of Hormuz - Digg",
-      "headline_en": "Shipping chokepoint threat: Iran’s Guards say three tankers hit mines in Strait of Hormuz - Digg"
+      "score": 68.3,
+      "contribution": 23.9,
+      "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Five tankers strike mines in Strait of Hormuz",
+      "headline_en": "Shipping chokepoint threat: Five tankers strike mines in Strait of Hormuz"
     },
     {
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 44.6,
-      "contribution": 15.6,
+      "score": 39.3,
+      "contribution": 13.8,
       "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 133.75 USD",
       "headline_en": "SOXX semiconductor ETF 133.75 USD"
     },
@@ -695,116 +693,108 @@
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 40.3,
-      "contribution": 6.0,
-      "headline": "การระบาดของโรค: Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global",
-      "headline_en": "Disease outbreak: Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global"
+      "score": 46.5,
+      "contribution": 7.0,
+      "headline": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง: UK accuses Russia of cyberattack on energy sector this summer",
+      "headline_en": "Actual cyber incident: UK accuses Russia of cyberattack on energy sector this summer"
     }
   ],
   "summary": {
-    "executive_summary_th": "ความเสี่ยงทั่วโลกในปัจจุบันขับเคลื่อนโดยเหตุการณ์ความขัดแย้งทางภูมิรัฐศาสตร์ การโจมตีโครงสร้างพื้นฐานด้านพลังงาน และภัยคุกคามต่อจุดยุทธศาสตร์การขนส่ง ซึ่งส่งผลให้ดัชนีความผันผวน VIX ปรับตัวสูงขึ้น ขณะที่ตลาดหุ้น S&P 500 ปรับตัวลดลง",
+    "executive_summary_th": "แรงกดดันหลักมาจากความขัดแย้งและภูมิรัฐศาสตร์ โดยเฉพาะการปิด/คุกคามช่องแคบเดินเรือเกี่ยวกับหลายพื้นที่ รองลงมาคือเศรษฐกิจ การเงิน และพลังงาน จากความเคลื่อนไหวของดัชนีเซมิคอนดักเตอร์ SOXX และดัชนีความผันผวน VIX ทั้งนี้ข่าวหลักบางส่วนยังมีแหล่งยืนยันเพียงแหล่งเดียว และยังไม่พบสัญญาณว่าวิกฤตลุกลามข้ามหมวด",
     "early_warnings_th": [
       {
-        "title": "ภัยคุกคามต่อโครงสร้างพื้นฐานด้านพลังงานและการขนส่งทางเรือ",
+        "title": "การปิด/คุกคามช่องแคบเดินเรือ: หลายพื้นที่",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "กองกำลังพิทักษ์การปฏิวัติอิสลามของอิหร่านระบุว่ามีเรือบรรทุกน้ำมันสามลำถูกทุ่นระเบิดโจมตีในช่องแคบฮอร์มุซ และกลุ่มฮูตีในเยเมนอ้างความรับผิดชอบในการโจมตีท่าเรือเจดดาห์และท่อส่งน้ำมันของซาอุดีอาระเบีย",
         "refs": [
           {
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YNEFkVTVDcExIUC0yUHRiLWJHVzJ3blhxWnJCYmVVUzNnTkx3a0Z5NkpPNFNfZlYxUGZGbzg1WFE1eHk0bXlweDJkTzVSTTFYLXc?oc=5",
-            "source": "Reuters (Google News)"
-          },
+            "url": "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
+            "source": "straitstimes.com"
+          }
+        ],
+        "evidence_summary": "พบรายงาน 1 ชิ้นจาก 1 แหล่งข่าว เช่น “Five tankers strike mines in Strait of Hormuz”"
+      },
+      {
+        "title": "การโจมตีโครงสร้างพื้นฐานพลังงาน: เยเมน–ซาอุดีอาระเบีย",
+        "signal_strength": "เฝ้าระวัง",
+        "timeframe": "1-4 สัปดาห์",
+        "refs": [
           {
             "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
             "source": "Reuters (Google News)"
           }
-        ]
+        ],
+        "evidence_summary": "พบรายงาน 1 ชิ้นจาก 1 แหล่งข่าว เช่น “Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters”"
       },
       {
-        "title": "ผลกระทบต่อการผลิตน้ำมันรัสเซียจากเหตุโจมตี",
-        "signal_strength": "เฝ้าระวัง",
-        "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "การผลิตน้ำมันของรัสเซียลดลงอย่างรวดเร็ว เนื่องจากผลผลิตของโรงกลั่นลดลงสู่ระดับต่ำสุดนับตั้งแต่ยุคหลังสหภาพโซเวียตจากการโจมตีของยูเครน",
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ]
-      },
-      {
-        "title": "เหตุการณ์โจมตีทางไซเบอร์ที่ส่งผลกระทบต่อโครงสร้างพื้นฐาน",
+        "title": "มาตรการคว่ำบาตร/สงครามการค้า: สหราชอาณาจักร–รัสเซีย",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "รัฐแมรีแลนด์ประกาศภาวะฉุกเฉินเนื่องจากการโจมตีทางไซเบอร์ และกระทรวงของเช็กต้องระงับบริการหลังเกิดเหตุโจมตีทางไซเบอร์ครั้งใหญ่",
         "refs": [
           {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+            "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
             "source": "Al Jazeera"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVl9ZdXZmN3UydzBTMXNlRld5TFFpMUJ4ZjUtTXpUVGdNdUxMRXF4ekVqeEhLZWJ5RG5LbXk0U09ldkZkS205SXdUTXBxZTZ2bHl3YXVRR0lqX3JfVjJ2UjZrT3RpSzA5VmNjRmJzWGVsdk9lWXk1eWlQUjgta01rNm9MVFhKTHEzU05ab0g0MTdZdEhlS21pT0pJUXV5X1FYN0FEWFZSNWtKamtXbTRVeUpFRVJfSXlPWFHSAb8BQVVfeXFMTlQtWjdvQXlEZjZCb1lxX0t2ZlJoakxrdVR5a3pVU1hPMi1hRVpFbXBwdWVFNGlfQW5mdzZTMGdVc05mcmFXZkxYTEV2TFdUTlN4LUtnV2Q3c1A0c0xDNjRfeXQ2TldLck4yMm5SOGJ6TkRVczJUYkFQdldkN21RUG1COFB4MGFoTk1qZU94WXRETjVVbmMtUTBDMGkzWFFhaHhGXzBCVkR6dlJFZ04xYWFURDRBNG5LdTRsbDkxYmc?oc=5",
             "source": "Reuters (Google News)"
           }
-        ]
+        ],
+        "evidence_summary": "พบรายงาน 2 ชิ้นจาก 2 แหล่งข่าว เช่น “UK accuses Russia of cyberattack on energy sector this summer”"
       }
     ],
     "local_notes_th": [
-      "มีการระบุถึงการระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก ซึ่งถูกจำกัดน้ำหนักความสำคัญไว้"
+      "โรคติดต่อร้ายแรง — คองโก: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (น้ำหนักในดัชนีโลกถูกจำกัดไว้ที่ 25 คะแนนในหมวด)"
     ],
-    "executive_summary_en": "Global risk is currently driven by geopolitical conflicts, attacks on energy infrastructure, and threats to shipping chokepoints, resulting in an elevated VIX volatility index alongside declines in the S&P 500 stock index.",
+    "executive_summary_en": "Pressure comes mainly from conflict & geopolitics, especially shipping chokepoint threat involving multiple areas, followed by economy, finance & energy, driven by SOXX semiconductor ETF and VIX volatility index. Some key reports still rest on a single source, and there is no sign yet of the crisis spreading across pillars.",
     "early_warnings_en": [
       {
-        "title": "Threats to Energy Infrastructure and Shipping Chokepoints",
+        "title": "Shipping chokepoint threat: multiple areas",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-4 weeks",
-        "evidence_summary": "Iran's Guards stated that three tankers were hit by mines in the Strait of Hormuz, and Yemen's Houthis claimed attacks on the Jeddah port and a Saudi oil pipeline.",
         "refs": [
           {
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YNEFkVTVDcExIUC0yUHRiLWJHVzJ3blhxWnJCYmVVUzNnTkx3a0Z5NkpPNFNfZlYxUGZGbzg1WFE1eHk0bXlweDJkTzVSTTFYLXc?oc=5",
-            "source": "Reuters (Google News)"
-          },
+            "url": "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
+            "source": "straitstimes.com"
+          }
+        ],
+        "evidence_summary": "1 report(s) from 1 outlet(s), e.g. “Five tankers strike mines in Strait of Hormuz”"
+      },
+      {
+        "title": "Attack on energy infrastructure: Yemen–Saudi Arabia",
+        "signal_strength": "เฝ้าระวัง",
+        "timeframe": "1-4 weeks",
+        "refs": [
           {
             "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
             "source": "Reuters (Google News)"
           }
-        ]
+        ],
+        "evidence_summary": "1 report(s) from 1 outlet(s), e.g. “Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters”"
       },
       {
-        "title": "Impact on Russian Oil Production from Attacks",
-        "signal_strength": "เฝ้าระวัง",
-        "timeframe": "1-4 weeks",
-        "evidence_summary": "Russia's oil output has plunged as refinery production hit post-Soviet lows due to Ukraine strikes.",
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ]
-      },
-      {
-        "title": "Cyberattack Incidents Impacting Infrastructure",
+        "title": "Sanctions / trade war: UK–Russia",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 months",
-        "evidence_summary": "Maryland declared a State of Emergency over cyberattacks, and the Czech ministry pulled services after a serious cyberattack.",
         "refs": [
           {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+            "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
             "source": "Al Jazeera"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVl9ZdXZmN3UydzBTMXNlRld5TFFpMUJ4ZjUtTXpUVGdNdUxMRXF4ekVqeEhLZWJ5RG5LbXk0U09ldkZkS205SXdUTXBxZTZ2bHl3YXVRR0lqX3JfVjJ2UjZrT3RpSzA5VmNjRmJzWGVsdk9lWXk1eWlQUjgta01rNm9MVFhKTHEzU05ab0g0MTdZdEhlS21pT0pJUXV5X1FYN0FEWFZSNWtKamtXbTRVeUpFRVJfSXlPWFHSAb8BQVVfeXFMTlQtWjdvQXlEZjZCb1lxX0t2ZlJoakxrdVR5a3pVU1hPMi1hRVpFbXBwdWVFNGlfQW5mdzZTMGdVc05mcmFXZkxYTEV2TFdUTlN4LUtnV2Q3c1A0c0xDNjRfeXQ2TldLck4yMm5SOGJ6TkRVczJUYkFQdldkN21RUG1COFB4MGFoTk1qZU94WXRETjVVbmMtUTBDMGkzWFFhaHhGXzBCVkR6dlJFZ04xYWFURDRBNG5LdTRsbDkxYmc?oc=5",
             "source": "Reuters (Google News)"
           }
-        ]
+        ],
+        "evidence_summary": "2 report(s) from 2 outlet(s), e.g. “UK accuses Russia of cyberattack on energy sector this summer”"
       }
     ],
     "local_notes_en": [
-      "An outbreak of Ebola disease caused by the Bundibugyo virus was reported in the Democratic Republic of the Congo, with its weight capped."
+      "High-consequence disease — DR Congo: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (weight in the global index capped at 25 points in its pillar)"
     ],
-    "source": "gemini",
-    "model": "gemini-2.5-flash",
-    "generated_at": "2026-12-13T21:53:08Z"
+    "source": "template",
+    "model": null,
+    "generated_at": "2026-12-14T14:26:17Z"
   },
   "local_events": [
     {
@@ -838,7 +828,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-13T21:53:08Z",
+      "last_seen": "2026-12-14T14:26:17Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -846,17 +836,17 @@
     }
   ],
   "data_status": {
-    "key": "market_closed",
-    "label_th": "ตลาดปิดสุดสัปดาห์",
-    "label_en": "Market closed (weekend)",
+    "key": "ok",
+    "label_th": "ปกติ",
+    "label_en": "Normal",
     "sources": [
       {
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-13T21:53:10Z",
+        "fetched_at": "2026-12-14T14:26:19Z",
         "items": 5,
-        "data_as_of": "2026-12-11",
+        "data_as_of": "2026-12-14",
         "error": null,
         "note": null,
         "optional": false
@@ -864,11 +854,11 @@
       {
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
-        "status": "error",
-        "fetched_at": "2026-12-13T21:53:20Z",
-        "items": null,
-        "data_as_of": null,
-        "error": "HTTP 429",
+        "status": "ok",
+        "fetched_at": "2026-12-14T14:26:36Z",
+        "items": 59,
+        "data_as_of": "2026-12-13T16:45:00Z",
+        "error": null,
         "note": null,
         "optional": true
       },
@@ -876,9 +866,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-13T21:53:09Z",
-        "items": 29,
-        "data_as_of": "2026-12-13T20:59:41Z",
+        "fetched_at": "2026-12-14T14:26:17Z",
+        "items": 23,
+        "data_as_of": "2026-12-14T14:14:09Z",
         "error": null,
         "note": null,
         "optional": false
@@ -887,9 +877,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-13T21:53:09Z",
+        "fetched_at": "2026-12-14T14:26:17Z",
         "items": 25,
-        "data_as_of": "2026-12-13T21:29:51Z",
+        "data_as_of": "2026-12-14T13:56:38Z",
         "error": null,
         "note": null,
         "optional": false
@@ -898,9 +888,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-13T21:53:09Z",
-        "items": 36,
-        "data_as_of": "2026-12-13T19:52:30Z",
+        "fetched_at": "2026-12-14T14:26:18Z",
+        "items": 49,
+        "data_as_of": "2026-12-14T13:29:30Z",
         "error": null,
         "note": null,
         "optional": false
@@ -909,7 +899,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-13T21:53:09Z",
+        "fetched_at": "2026-12-14T14:26:17Z",
         "items": 0,
         "data_as_of": null,
         "error": null,
@@ -920,9 +910,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-13T21:53:11Z",
-        "items": 178,
-        "data_as_of": "2026-12-13T21:14:53Z",
+        "fetched_at": "2026-12-14T14:26:21Z",
+        "items": 156,
+        "data_as_of": "2026-12-14T13:43:45Z",
         "error": null,
         "note": null,
         "optional": false
@@ -931,7 +921,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-13T21:53:09Z",
+        "fetched_at": "2026-12-14T14:26:17Z",
         "items": 20,
         "data_as_of": "2026-12-04T20:00:00Z",
         "error": null,
@@ -942,7 +932,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-13T21:53:09Z",
+        "fetched_at": "2026-12-14T14:26:17Z",
         "items": 30,
         "data_as_of": "2026-12-11T12:00:00Z",
         "error": null,
