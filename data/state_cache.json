@@ -7,14 +7,13 @@
         "category": "conflict",
         "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
         "category_en": "Armed conflict",
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
         "severity": 30.0,
-        "score": 30.0,
+        "score": 27.6,
         "countries": [
-          "russia",
           "ukraine",
-          "belarus",
-          "uae"
+          "russia",
+          "belarus"
         ],
         "sources": [
           "Al Jazeera",
@@ -26,20 +25,15 @@
           "edp24.co.uk",
           "freerepublic.com"
         ],
-        "article_count": 5,
+        "article_count": 3,
         "links": [
-          "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+          "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
           "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5"
         ],
         "refs": [
           {
-            "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+            "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-            "source": "Al Jazeera"
           },
           {
             "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
@@ -48,11 +42,220 @@
         ],
         "link_sources": [
           "BBC World",
-          "Al Jazeera",
           "Reuters (Google News)"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:19c2104d9a": {
+        "id": "geo:sanctions:19c2104d9a",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "european union"
+        ],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-16T21:11:59Z",
+        "last_seen": "2026-12-16T21:11:59Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:mobilization:aa3802e483": {
+        "id": "geo:mobilization:aa3802e483",
+        "pillar": "geo",
+        "category": "mobilization",
+        "category_th": "การเคลื่อนกำลังพล",
+        "category_en": "Military mobilisation",
+        "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+        "severity": 45.0,
+        "score": 27.0,
+        "countries": [
+          "united states",
+          "cuba"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-16T21:11:59Z",
+        "last_seen": "2026-12-16T21:11:59Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:b6a18e0a51": {
+        "id": "geo:missile_strike:b6a18e0a51",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
+        "severity": 55.0,
+        "score": 33.0,
+        "countries": [
+          "israel",
+          "syria"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-16T21:11:59Z",
+        "last_seen": "2026-12-16T21:11:59Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:8f4f9f2dcb": {
+        "id": "geo:sanctions:8f4f9f2dcb",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "International coalition appeals to church leaders to act on Palestine",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "israel"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-16T21:11:59Z",
+        "last_seen": "2026-12-16T21:11:59Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:chokepoint:7a3d474ec2": {
+        "id": "geo:chokepoint:7a3d474ec2",
+        "pillar": "geo",
+        "category": "chokepoint",
+        "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
+        "category_en": "Shipping chokepoint threat",
+        "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
+        "severity": 85.0,
+        "score": 51.0,
+        "countries": [
+          "iraq"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-16T21:11:59Z",
+        "last_seen": "2026-12-16T21:11:59Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:8836f19700": {
+        "id": "geo:sanctions:8836f19700",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Zimbabwe opens door to talks with lithium miners over looming export ban - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUNVdTlyaWN6NGw0enczTjhZOGxpZ01GeE96RW5QYmlpVlM1ZE1BMVBVVktFellIUUVzVnQ3aWNtSGQwWG9saFBVWlg5MHl6U3hLNUE4RGRRUnA3N3F3TzJzQWVZU1hHRWRxaE0wYXpjY3FpUWhvemd3Z1V2UWdZQkFiOWhXZlJlX0FWNkVjS01qc29teTlWZDU5Z1J0TEpUSmo0N2xSUHhnY2t6clItV2JTWDFrWXF2M1E?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUNVdTlyaWN6NGw0enczTjhZOGxpZ01GeE96RW5QYmlpVlM1ZE1BMVBVVktFellIUUVzVnQ3aWNtSGQwWG9saFBVWlg5MHl6U3hLNUE4RGRRUnA3N3F3TzJzQWVZU1hHRWRxaE0wYXpjY3FpUWhvemd3Z1V2UWdZQkFiOWhXZlJlX0FWNkVjS01qc29teTlWZDU5Z1J0TEpUSmo0N2xSUHhnY2t6clItV2JTWDFrWXF2M1E?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-16T21:11:59Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2201,41 +2404,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:6179c355b9": {
-        "id": "geo:conflict:6179c355b9",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "dr congo"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-06T07:45:50Z",
-        "last_seen": "2026-12-08T18:42:48Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:sanctions:a0b737dcc6": {
         "id": "geo:sanctions:a0b737dcc6",
         "pillar": "geo",
@@ -2270,76 +2438,6 @@
         ],
         "link_sources": [
           "Al Jazeera",
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-08T18:42:48Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:dd01598568": {
-        "id": "geo:conflict:dd01598568",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Could China hold the key to ending the Russia-Ukraine war?",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "china",
-          "russia",
-          "ukraine"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-08T18:42:48Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:7559761218": {
-        "id": "geo:conflict:7559761218",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "More than 100 states sign declaration to uphold rules of war amid rising global violations, World News - AsiaOne.com",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdVhRWU9ic01hdlBrS0pxYUZEc1NrWkxLNURmMTJ2N0FTcVNMTzNCV25MRzBya3gyUHBiOVRqUC1nQTlPNldZQjM3eEhOZ0FqT0VfUGhyM192YTM2bjFCVzhIbWpQMzQza2daa1h2YWlKZ0ljRExWSTlOQUExRDhiNEtsRXFEMlNCNFBuUE5jQjAxNzFPdFJQNGk1OU54R1RGRk15c20wMXpLVTNDdnc?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdVhRWU9ic01hdlBrS0pxYUZEc1NrWkxLNURmMTJ2N0FTcVNMTzNCV25MRzBya3gyUHBiOVRqUC1nQTlPNldZQjM3eEhOZ0FqT0VfUGhyM192YTM2bjFCVzhIbWpQMzQza2daa1h2YWlKZ0ljRExWSTlOQUExRDhiNEtsRXFEMlNCNFBuUE5jQjAxNzFPdFJQNGk1OU54R1RGRk15c20wMXpLVTNDdnc?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
           "Reuters (Google News)"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
@@ -2469,52 +2567,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:missile_strike:f843cdaf4d": {
-        "id": "geo:missile_strike:f843cdaf4d",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-        "severity": 55.0,
-        "score": 44.0,
-        "countries": [
-          "germany",
-          "ukraine",
-          "russia",
-          "nato",
-          "poland"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World"
-        ],
-        "article_count": 4,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "BBC World",
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-03T07:43:42Z",
-        "last_seen": "2026-12-03T07:43:42Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:chokepoint:53b16f6dfd": {
         "id": "geo:chokepoint:53b16f6dfd",
         "pillar": "geo",
@@ -2579,7 +2631,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-15T14:06:38Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2616,7 +2668,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -2649,7 +2701,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-04T08:00:47Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2682,7 +2734,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2715,7 +2767,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2748,7 +2800,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2781,7 +2833,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2814,7 +2866,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2847,7 +2899,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2880,7 +2932,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2913,7 +2965,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2946,7 +2998,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2979,7 +3031,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3012,7 +3064,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3045,7 +3097,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3078,7 +3130,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3111,7 +3163,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3144,7 +3196,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3177,7 +3229,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3210,7 +3262,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3243,7 +3295,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3276,7 +3328,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3309,7 +3361,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3342,7 +3394,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3375,7 +3427,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3408,7 +3460,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3441,7 +3493,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3474,7 +3526,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3507,7 +3559,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3540,7 +3592,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-16T21:11:59Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4272,181 +4324,165 @@
   },
   "last_valid": {
     "econ": {
-      "score": 46.4,
-      "as_of": "2026-12-16T08:41:07Z"
+      "score": 40.1,
+      "as_of": "2026-12-16T21:11:59Z"
     },
     "geo": {
-      "score": 62.0,
-      "as_of": "2026-12-16T08:41:07Z"
+      "score": 67.2,
+      "as_of": "2026-12-16T21:11:59Z"
     },
     "nat": {
       "score": 5.9,
-      "as_of": "2026-12-16T08:41:07Z"
+      "as_of": "2026-12-16T21:11:59Z"
     },
     "bio_infra": {
-      "score": 57.5,
-      "as_of": "2026-12-16T08:41:07Z"
+      "score": 57.3,
+      "as_of": "2026-12-16T21:11:59Z"
     }
   },
   "econ_indicators": {
     "vix": {
-      "last": 24.40999984741211,
-      "change_pct": 11.82,
-      "drawdown_pct": -31.99,
+      "last": 23.43000030517578,
+      "change_pct": 13.02,
+      "drawdown_pct": -34.72,
       "last_date": "2026-12-16",
-      "as_of": "2026-12-16T08:41:07Z",
+      "as_of": "2026-12-16T21:11:59Z",
       "provider": "yfinance"
     },
     "brent": {
-      "last": 82.37000274658203,
-      "change_pct": -8.17,
-      "drawdown_pct": -30.4,
+      "last": 85.0199966430664,
+      "change_pct": -5.22,
+      "drawdown_pct": -28.16,
       "last_date": "2026-12-16",
-      "as_of": "2026-12-16T08:41:07Z",
+      "as_of": "2026-12-16T21:11:59Z",
       "provider": "yfinance"
     },
     "gold": {
-      "last": 3688.89990234375,
-      "change_pct": -2.97,
-      "drawdown_pct": -30.64,
+      "last": 3673.10009765625,
+      "change_pct": -3.39,
+      "drawdown_pct": -30.94,
       "last_date": "2026-12-16",
-      "as_of": "2026-12-16T08:41:07Z",
+      "as_of": "2026-12-16T21:11:59Z",
       "provider": "yfinance"
     },
     "spx": {
-      "last": 6984.580078125,
-      "change_pct": -3.29,
-      "drawdown_pct": -10.67,
-      "last_date": "2026-12-14",
-      "as_of": "2026-12-16T08:41:07Z",
+      "last": 6974.080078125,
+      "change_pct": -3.91,
+      "drawdown_pct": -10.81,
+      "last_date": "2026-12-16",
+      "as_of": "2026-12-16T21:11:59Z",
       "provider": "yfinance"
     },
     "soxx": {
-      "last": 129.36000061035156,
-      "change_pct": -1.9,
-      "drawdown_pct": -40.75,
-      "last_date": "2026-12-14",
-      "as_of": "2026-12-16T08:41:07Z",
+      "last": 136.83999633789062,
+      "change_pct": 0.95,
+      "drawdown_pct": -37.33,
+      "last_date": "2026-12-16",
+      "as_of": "2026-12-16T21:11:59Z",
       "provider": "yfinance"
     }
   },
   "ai": {
-    "source": "gemini",
-    "model": "gemini-2.5-flash",
-    "prompt_version": 4,
-    "events_hash": "2fbc616029700675",
+    "source": "template",
+    "model": null,
+    "events_hash": "742215a740f0b8eb",
     "event_ids": [
       "bio_infra:high_consequence:38384a8522",
       "geo:chokepoint:73ae71ea05",
+      "geo:chokepoint:7a3d474ec2",
       "geo:chokepoint:f6a05a6662",
-      "geo:conflict:a59ee23b9a",
-      "geo:missile_strike:a59ee23b9a"
+      "geo:missile_strike:a59ee23b9a",
+      "geo:missile_strike:b6a18e0a51"
     ],
-    "econ_score": 46.4,
+    "econ_score": 40.1,
     "summary": {
-      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยเหตุการณ์เรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ การโจมตีโครงสร้างพื้นฐานด้านพลังงาน และตลาดการเงินที่ผันผวน",
+      "executive_summary_th": "แรงกดดันหลักมาจากความขัดแย้งและภูมิรัฐศาสตร์ โดยเฉพาะการปิด/คุกคามช่องแคบเดินเรือเกี่ยวกับอิรัก รองลงมาคือเศรษฐกิจ การเงิน และพลังงาน จากความเคลื่อนไหวของดัชนีเซมิคอนดักเตอร์ SOXX และดัชนีความผันผวน VIX ทั้งนี้ข่าวหลักบางส่วนยังมีแหล่งยืนยันเพียงแหล่งเดียว และยังไม่พบสัญญาณว่าวิกฤตลุกลามข้ามหมวด",
       "early_warnings_th": [
         {
-          "title": "ภัยคุกคามจุดยุทธศาสตร์การเดินเรือและพลังงาน",
+          "title": "การปิด/คุกคามช่องแคบเดินเรือ: อิรัก",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "เรือบรรทุกน้ำมัน 5 ลำเกิดเพลิงไหม้ในช่องแคบฮอร์มุซหลังจากถูกทุ่นระเบิด ตามรายงานของอิหร่านและรอยเตอร์",
           "refs": [
             {
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
               "source": "Reuters (Google News)"
-            },
-            {
-              "url": "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
-              "source": "straitstimes.com"
             }
-          ]
+          ],
+          "evidence_summary": "พบรายงาน 1 ชิ้นจาก 1 แหล่งข่าว เช่น “Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters”"
         },
         {
-          "title": "การโจมตีโครงสร้างพื้นฐานด้านพลังงาน",
+          "title": "โรคติดต่อร้ายแรง: ซูดาน",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-3 เดือน",
+          "refs": [
+            {
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+              "source": "WHO DON"
+            }
+          ],
+          "evidence_summary": "พบรายงาน 1 ชิ้นจาก 1 แหล่งข่าว เช่น “Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025”"
+        },
+        {
+          "title": "การเคลื่อนกำลังพล: สหรัฐฯ–คิวบา",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "กลุ่มฮูตีในเยเมนอ้างความรับผิดชอบในการโจมตีท่าเรือเจดดาห์และท่อส่งน้ำมันของซาอุดีอาระเบีย",
           "refs": [
             {
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ]
-        },
-        {
-          "title": "เหตุการณ์ด้านความมั่นคงปลอดภัยไซเบอร์และเทคโนโลยี",
-          "signal_strength": "เฝ้าระวัง",
-          "timeframe": "1-3 เดือน",
-          "evidence_summary": "สหราชอาณาจักรกล่าวหาว่ารัสเซียโจมตีไซเบอร์ใส่ภาคพลังงานในช่วงฤดูร้อนนี้",
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
               "source": "Al Jazeera"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVl9ZdXZmN3UydzBTMXNlRld5TFFpMUJ4ZjUtTXpUVGdNdUxMRXF4ekVqeEhLZWJ5RG5LbXk0U09ldkZkS205SXdUTXBxZTZ2bHl3YXVRR0lqX3JfVjJ2UjZrT3RpSzA5VmNjRmJzWGVsdk9lWXk1eWlQUjgta01rNm9MVFhKTHEzU05ab0g0MTdZdEhlS21pT0pJUXV5X1FYN0FEWFZSNWtKamtXbTRVeUpFRVJfSXlPWFHSAb8BQVVfeXFMTlQtWjdvQXlEZjZCb1lxX0t2ZlJoakxrdVR5a3pVU1hPMi1hRVpFbXBwdWVFNGlfQW5mdzZTMGdVc05mcmFXZkxYTEV2TFdUTlN4LUtnV2Q3c1A0c0xDNjRfeXQ2TldLck4yMm5SOGJ6TkRVczJUYkFQdldkN21RUG1COFB4MGFoTk1qZU94WXRETjVVbmMtUTBDMGkzWFFhaHhGXzBCVkR6dlJFZ04xYWFURDRBNG5LdTRsbDkxYmc?oc=5",
-              "source": "Reuters (Google News)"
             }
-          ]
+          ],
+          "evidence_summary": "พบรายงาน 1 ชิ้นจาก 1 แหล่งข่าว เช่น “Pentagon declines to deny reports of troop buildup at Guantanamo Bay”"
         }
       ],
       "local_notes_th": [
-        "การระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก"
+        "โรคติดต่อร้ายแรง — คองโก: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (น้ำหนักในดัชนีโลกถูกจำกัดไว้ที่ 25 คะแนนในหมวด)"
       ],
-      "executive_summary_en": "Global risk is currently driven by tanker attacks in the Strait of Hormuz, strikes on energy infrastructure, and volatile financial markets.",
+      "executive_summary_en": "Pressure comes mainly from conflict & geopolitics, especially shipping chokepoint threat involving Iraq, followed by economy, finance & energy, driven by SOXX semiconductor ETF and VIX volatility index. Some key reports still rest on a single source, and there is no sign yet of the crisis spreading across pillars.",
       "early_warnings_en": [
         {
-          "title": "Shipping Chokepoint and Energy Threat",
+          "title": "Shipping chokepoint threat: Iraq",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "Five tankers caught fire in the Strait of Hormuz after striking mines, according to Iran and Reuters.",
           "refs": [
             {
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
               "source": "Reuters (Google News)"
-            },
-            {
-              "url": "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
-              "source": "straitstimes.com"
             }
-          ]
+          ],
+          "evidence_summary": "1 report(s) from 1 outlet(s), e.g. “Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters”"
         },
         {
-          "title": "Attacks on Energy Infrastructure",
+          "title": "High-consequence disease: Sudan",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-3 months",
+          "refs": [
+            {
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+              "source": "WHO DON"
+            }
+          ],
+          "evidence_summary": "1 report(s) from 1 outlet(s), e.g. “Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025”"
+        },
+        {
+          "title": "Military mobilisation: US–Cuba",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "Yemen's Houthis claimed attacks on the Jeddah port and a Saudi oil pipeline.",
           "refs": [
             {
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ]
-        },
-        {
-          "title": "Cybersecurity and Technology Incidents",
-          "signal_strength": "เฝ้าระวัง",
-          "timeframe": "1-3 months",
-          "evidence_summary": "The UK accused Russia of a cyberattack on the energy sector this summer.",
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
               "source": "Al Jazeera"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVl9ZdXZmN3UydzBTMXNlRld5TFFpMUJ4ZjUtTXpUVGdNdUxMRXF4ekVqeEhLZWJ5RG5LbXk0U09ldkZkS205SXdUTXBxZTZ2bHl3YXVRR0lqX3JfVjJ2UjZrT3RpSzA5VmNjRmJzWGVsdk9lWXk1eWlQUjgta01rNm9MVFhKTHEzU05ab0g0MTdZdEhlS21pT0pJUXV5X1FYN0FEWFZSNWtKamtXbTRVeUpFRVJfSXlPWFHSAb8BQVVfeXFMTlQtWjdvQXlEZjZCb1lxX0t2ZlJoakxrdVR5a3pVU1hPMi1hRVpFbXBwdWVFNGlfQW5mdzZTMGdVc05mcmFXZkxYTEV2TFdUTlN4LUtnV2Q3c1A0c0xDNjRfeXQ2TldLck4yMm5SOGJ6TkRVczJUYkFQdldkN21RUG1COFB4MGFoTk1qZU94WXRETjVVbmMtUTBDMGkzWFFhaHhGXzBCVkR6dlJFZ04xYWFURDRBNG5LdTRsbDkxYmc?oc=5",
-              "source": "Reuters (Google News)"
             }
-          ]
+          ],
+          "evidence_summary": "1 report(s) from 1 outlet(s), e.g. “Pentagon declines to deny reports of troop buildup at Guantanamo Bay”"
         }
       ],
       "local_notes_en": [
-        "Ebola disease outbreak caused by the Bundibugyo virus in the Democratic Republic of the Congo."
+        "High-consequence disease — DR Congo: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (weight in the global index capped at 25 points in its pillar)"
       ]
     },
-    "generated_at": "2026-12-16T08:41:07Z"
+    "generated_at": "2026-12-16T21:11:59Z"
   },
-  "updated_at": "2026-12-16T08:41:07Z",
+  "updated_at": "2026-12-16T21:11:59Z",
   "version": 1
 }
