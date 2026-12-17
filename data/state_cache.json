@@ -9,37 +9,174 @@
         "category_en": "Sanctions / trade war",
         "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
         "severity": 40.0,
-        "score": 32.0,
+        "score": 30.1,
         "countries": [
           "india",
-          "european union",
-          "venezuela"
+          "european union"
         ],
         "sources": [
           "BBC World",
           "Reuters (Google News)"
         ],
-        "article_count": 2,
+        "article_count": 1,
         "links": [
-          "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-          "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRF9sc3p2TUxCVTRIZ21LU0VxVmtHYWFfMkYybGYxOVp1OENBX1k0STFJNzZqN2c5UkRaRC16djlQZnlDeFBzaFBPTWxfV1RjWVB6ZUQ1YkZnblNqR3FPbUcyTUEzUlM0Tl85aTFiWmZGa0tORWhwbC1JUzMtbkRxQjQ1TnZDZnAxYzNLS2QwZnYtano2VnpWOTJWZDZDQWxxTTBMM1RnRjgtck9mREpz?oc=5"
+          "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
         ],
         "refs": [
           {
             "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
-          },
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-17T13:23:12Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:b6a18e0a51": {
+        "id": "geo:conflict:b6a18e0a51",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "israel",
+          "syria"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss"
+        ],
+        "refs": [
           {
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRF9sc3p2TUxCVTRIZ21LU0VxVmtHYWFfMkYybGYxOVp1OENBX1k0STFJNzZqN2c5UkRaRC16djlQZnlDeFBzaFBPTWxfV1RjWVB6ZUQ1YkZnblNqR3FPbUcyTUEzUlM0Tl85aTFiWmZGa0tORWhwbC1JUzMtbkRxQjQ1TnZDZnAxYzNLS2QwZnYtano2VnpWOTJWZDZDQWxxTTBMM1RnRjgtck9mREpz?oc=5",
+            "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-17T06:03:36Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:ca08f97077": {
+        "id": "geo:conflict:ca08f97077",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-17T22:13:28Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:73ae71ea05": {
+        "id": "geo:conflict:73ae71ea05",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Iran attacks most tankers in single day since start of war",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "nypost.com",
+          "truthout.org",
+          "wfmz.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-02T07:08:00Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:chokepoint:7a3d474ec2": {
+        "id": "geo:chokepoint:7a3d474ec2",
+        "pillar": "geo",
+        "category": "chokepoint",
+        "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
+        "category_en": "Shipping chokepoint threat",
+        "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
+        "severity": 85.0,
+        "score": 51.0,
+        "countries": [
+          "iraq"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
             "source": "Reuters (Google News)"
           }
         ],
         "link_sources": [
-          "BBC World",
           "Reuters (Google News)"
         ],
-        "first_seen": "2026-12-17T13:23:12Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "first_seen": "2026-12-16T21:11:59Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -225,117 +362,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-17T13:23:12Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:b6a18e0a51": {
-        "id": "geo:conflict:b6a18e0a51",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "israel",
-          "syria"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-17T06:03:36Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:chokepoint:7a3d474ec2": {
-        "id": "geo:chokepoint:7a3d474ec2",
-        "pillar": "geo",
-        "category": "chokepoint",
-        "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-        "category_en": "Shipping chokepoint threat",
-        "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
-        "severity": 85.0,
-        "score": 51.0,
-        "countries": [
-          "iraq"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-16T21:11:59Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:73ae71ea05": {
-        "id": "geo:conflict:73ae71ea05",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Top US Senate Republican sees no path for Iran war restrictions in funding talks - Reuters",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "iran"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "nypost.com",
-          "truthout.org",
-          "wfmz.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGd5ek15ZUM4aXFUbGhINmdlZ24wZm0tSC1JX1lKSjBKckgtT0VwTkxrSURXZkZhOVVvWGNVSFZuTXpNWDhCR1F1UXczYWh2Nl9CNHNLdlI2TW1uMmxOc255VGNOUF9qT3c1SHNCQnYzZHZlRUVnWW9QQ2lmTFZLY1pzUGFUbUJFMjZIZ1d4REoxQXB3TUpFdk1BT2lyYllxVWtibTBRV0dRZE5nanE1azdXclEzZw?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGd5ek15ZUM4aXFUbGhINmdlZ24wZm0tSC1JX1lKSjBKckgtT0VwTkxrSURXZkZhOVVvWGNVSFZuTXpNWDhCR1F1UXczYWh2Nl9CNHNLdlI2TW1uMmxOc255VGNOUF9qT3c1SHNCQnYzZHZlRUVnWW9QQ2lmTFZLY1pzUGFUbUJFMjZIZ1d4REoxQXB3TUpFdk1BT2lyYllxVWtibTBRV0dRZE5nanE1azdXclEzZw?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-02T07:08:00Z",
         "last_seen": "2026-12-17T13:23:12Z",
         "is_local": false,
         "location": null,
@@ -2767,39 +2793,6 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "geo:chokepoint:53b16f6dfd": {
-        "id": "geo:chokepoint:53b16f6dfd",
-        "pillar": "geo",
-        "category": "chokepoint",
-        "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-        "category_en": "Shipping chokepoint threat",
-        "title": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says - Reuters",
-        "severity": 85.0,
-        "score": 51.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcml4d0VfeVNNd2V2NXI0dGk4MlIxdG93YUJVWmdMaGNkanpsZVJ2bUhUWHZmM1JRWmpVQWdpM29GRmx5dWFsdi0xb256UWhOTmZvNEFsS20tbkI1dHFzcXdtaUtodE1McUhHRlhlU2JKSERUa3BEamo3Vktoa0k2RkpISmFMWXB4Vk5uS2hQM1dxWHlENzlwaVAtM01VTXNUS3dCMTdzR2hZdm8?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcml4d0VfeVNNd2V2NXI0dGk4MlIxdG93YUJVWmdMaGNkanpsZVJ2bUhUWHZmM1JRWmpVQWdpM29GRmx5dWFsdi0xb256UWhOTmZvNEFsS20tbkI1dHFzcXdtaUtodE1McUhHRlhlU2JKSERUa3BEamo3Vktoa0k2RkpISmFMWXB4Vk5uS2hQM1dxWHlENzlwaVAtM01VTXNUS3dCMTdzR2hZdm8?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-03T07:43:42Z",
-        "last_seen": "2026-12-03T07:43:42Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     },
     "bio_infra": {
@@ -2832,7 +2825,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-15T14:06:38Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2869,40 +2862,172 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
         "raw_score": 45.0
       },
-      "bio_infra:outbreak:6a854e9957": {
-        "id": "bio_infra:outbreak:6a854e9957",
+      "bio_infra:vuln_advisory:a737eea8e4": {
+        "id": "bio_infra:vuln_advisory:a737eea8e4",
         "pillar": "bio_infra",
-        "category": "outbreak",
-        "category_th": "การระบาดของโรค",
-        "category_en": "Disease outbreak",
-        "title": "Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global",
-        "severity": 25.0,
-        "score": 25.0,
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Inductive Automation Ignition",
+        "severity": 5.0,
+        "score": 5.0,
         "countries": [],
         "sources": [
-          "WHO DON"
+          "CISA"
         ],
         "article_count": 1,
         "links": [
-          "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
         ],
         "refs": [
           {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
-            "source": "WHO DON"
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+            "source": "CISA"
           }
         ],
         "link_sources": [
-          "WHO DON"
+          "CISA"
         ],
-        "first_seen": "2026-12-04T08:00:47Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "first_seen": "2026-12-17T22:13:28Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:5f7165366d": {
+        "id": "bio_infra:vuln_advisory:5f7165366d",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Lantronix Inc. EDS5000",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-17T22:13:28Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:dabd093341": {
+        "id": "bio_infra:vuln_advisory:dabd093341",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "DPS Telecom NetGuardian832-G5",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-17T22:13:28Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:d835f61be0": {
+        "id": "bio_infra:vuln_advisory:d835f61be0",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Crebri Technologies ERP",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-17T22:13:28Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:00129128cd": {
+        "id": "bio_infra:vuln_advisory:00129128cd",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Tenda Technology Co. HG15",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-17T22:13:28Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2914,7 +3039,7 @@
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -2923,11 +3048,11 @@
         ],
         "article_count": 3,
         "links": [
-          "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+          "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+            "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
             "source": "CISA"
           }
         ],
@@ -2935,19 +3060,19 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:52327b26eb": {
-        "id": "bio_infra:vuln_advisory:52327b26eb",
+      "bio_infra:vuln_advisory:6c2231abe0": {
+        "id": "bio_infra:vuln_advisory:6c2231abe0",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "Siemens Polarion",
+        "title": "Tozed Kangwei ZLT X300 5G CPE Router",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -2956,31 +3081,31 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "first_seen": "2026-12-17T22:13:28Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:ea8ae2a23e": {
-        "id": "bio_infra:vuln_advisory:ea8ae2a23e",
+      "bio_infra:vuln_advisory:f3e32db5b8": {
+        "id": "bio_infra:vuln_advisory:f3e32db5b8",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "Siemens COMOS",
+        "title": "Tycon Systems TPDIN-SC48-20",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -2989,19 +3114,151 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "first_seen": "2026-12-17T22:13:28Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:4ca9680f8d": {
+        "id": "bio_infra:vuln_advisory:4ca9680f8d",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "OFFIS DCMTK",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-17T22:13:28Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:867679eb5d": {
+        "id": "bio_infra:vuln_advisory:867679eb5d",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Netis Systems MW5360",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-17T22:13:28Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:6570f67499": {
+        "id": "bio_infra:vuln_advisory:6570f67499",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Oxford Instruments Imaris Viewer",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-17T22:13:28Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:18ba45b22e": {
+        "id": "bio_infra:vuln_advisory:18ba45b22e",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "LPD-MAX LPD-503",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-17T22:13:28Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3034,469 +3291,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:0c9382903b": {
-        "id": "bio_infra:vuln_advisory:0c9382903b",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Schneider Electric PowerLogic Engineering Suite",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:830221b9ec": {
-        "id": "bio_infra:vuln_advisory:830221b9ec",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:ec16177046": {
-        "id": "bio_infra:vuln_advisory:ec16177046",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens SIMATIC S7 PLCs Web Server",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:96b4d8c28a": {
-        "id": "bio_infra:vuln_advisory:96b4d8c28a",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:90b6cda882": {
-        "id": "bio_infra:vuln_advisory:90b6cda882",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Schneider Electric Google Brotli Decoder",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:a2f3a2c6c7": {
-        "id": "bio_infra:vuln_advisory:a2f3a2c6c7",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens SCALANCE LPE9403 and LPE9423",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:0878cfd1ca": {
-        "id": "bio_infra:vuln_advisory:0878cfd1ca",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens debsbom",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:aff435f1ed": {
-        "id": "bio_infra:vuln_advisory:aff435f1ed",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens Tecnomatix Plant Simulation",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:0731487e4e": {
-        "id": "bio_infra:vuln_advisory:0731487e4e",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens Building X Access for Android/iOS",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:c20e5524ce": {
-        "id": "bio_infra:vuln_advisory:c20e5524ce",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Advance Care IP Nurse Call System",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:9be8f4c0ef": {
-        "id": "bio_infra:vuln_advisory:9be8f4c0ef",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens Private Mendix Platform",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:3218196f3b": {
-        "id": "bio_infra:vuln_advisory:3218196f3b",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens SIMATIC S7-1500",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:e06e04999e": {
-        "id": "bio_infra:vuln_advisory:e06e04999e",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "Siemens SICAM FCM Configurator",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:vuln_advisory:dd27139276": {
-        "id": "bio_infra:vuln_advisory:dd27139276",
-        "pillar": "bio_infra",
-        "category": "vuln_advisory",
-        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
-        "category_en": "Routine vulnerability advisory",
-        "title": "CISA Malcolm",
-        "severity": 5.0,
-        "score": 5.0,
-        "countries": [],
-        "sources": [
-          "CISA"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
-        ],
-        "refs": [
-          {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-            "source": "CISA"
-          }
-        ],
-        "link_sources": [
-          "CISA"
-        ],
-        "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3529,19 +3324,19 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:14dbd3ffa6": {
-        "id": "bio_infra:vuln_advisory:14dbd3ffa6",
+      "bio_infra:vuln_advisory:52327b26eb": {
+        "id": "bio_infra:vuln_advisory:52327b26eb",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "Systerel S2OPC",
+        "title": "Siemens Polarion",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -3550,31 +3345,31 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:db4b48c3dc": {
-        "id": "bio_infra:vuln_advisory:db4b48c3dc",
+      "bio_infra:vuln_advisory:e06e04999e": {
+        "id": "bio_infra:vuln_advisory:e06e04999e",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "Sunhillo Sureline",
+        "title": "Siemens SICAM FCM Configurator",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -3583,31 +3378,31 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:2a66f7d789": {
-        "id": "bio_infra:vuln_advisory:2a66f7d789",
+      "bio_infra:vuln_advisory:3218196f3b": {
+        "id": "bio_infra:vuln_advisory:3218196f3b",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "Dynon SkyView HDX EFIS",
+        "title": "Siemens SIMATIC S7-1500",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -3616,31 +3411,31 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:24abb06105": {
-        "id": "bio_infra:vuln_advisory:24abb06105",
+      "bio_infra:vuln_advisory:9be8f4c0ef": {
+        "id": "bio_infra:vuln_advisory:9be8f4c0ef",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "Sungrow Logger1000A",
+        "title": "Siemens Private Mendix Platform",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -3649,31 +3444,64 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:c79dfa5b01": {
-        "id": "bio_infra:vuln_advisory:c79dfa5b01",
+      "bio_infra:vuln_advisory:ec16177046": {
+        "id": "bio_infra:vuln_advisory:ec16177046",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+        "title": "Siemens SIMATIC S7 PLCs Web Server",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:0878cfd1ca": {
+        "id": "bio_infra:vuln_advisory:0878cfd1ca",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens debsbom",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -3682,31 +3510,31 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:a0e96e2f52": {
-        "id": "bio_infra:vuln_advisory:a0e96e2f52",
+      "bio_infra:vuln_advisory:0c9382903b": {
+        "id": "bio_infra:vuln_advisory:0c9382903b",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+        "title": "Schneider Electric PowerLogic Engineering Suite",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -3715,31 +3543,31 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-17T13:23:12Z",
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-17T22:13:28Z",
         "is_local": false,
         "location": null,
         "location_en": null,
         "raw_score": null
       },
-      "bio_infra:vuln_advisory:de9051faf6": {
-        "id": "bio_infra:vuln_advisory:de9051faf6",
+      "bio_infra:vuln_advisory:aff435f1ed": {
+        "id": "bio_infra:vuln_advisory:aff435f1ed",
         "pillar": "bio_infra",
         "category": "vuln_advisory",
         "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
         "category_en": "Routine vulnerability advisory",
-        "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+        "title": "Siemens Tecnomatix Plant Simulation",
         "severity": 5.0,
         "score": 5.0,
         "countries": [],
@@ -3748,18 +3576,216 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
         ],
         "refs": [
           {
-            "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
             "source": "CISA"
           }
         ],
         "link_sources": [
           "CISA"
         ],
-        "first_seen": "2026-12-10T23:00:44Z",
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:c20e5524ce": {
+        "id": "bio_infra:vuln_advisory:c20e5524ce",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Advance Care IP Nurse Call System",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:0731487e4e": {
+        "id": "bio_infra:vuln_advisory:0731487e4e",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens Building X Access for Android/iOS",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:96b4d8c28a": {
+        "id": "bio_infra:vuln_advisory:96b4d8c28a",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:90b6cda882": {
+        "id": "bio_infra:vuln_advisory:90b6cda882",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Schneider Electric Google Brotli Decoder",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:vuln_advisory:a2f3a2c6c7": {
+        "id": "bio_infra:vuln_advisory:a2f3a2c6c7",
+        "pillar": "bio_infra",
+        "category": "vuln_advisory",
+        "category_th": "ประกาศเตือนช่องโหว่ทั่วไป",
+        "category_en": "Routine vulnerability advisory",
+        "title": "Siemens SCALANCE LPE9403 and LPE9423",
+        "severity": 5.0,
+        "score": 5.0,
+        "countries": [],
+        "sources": [
+          "CISA"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
+        ],
+        "refs": [
+          {
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+            "source": "CISA"
+          }
+        ],
+        "link_sources": [
+          "CISA"
+        ],
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-17T22:13:28Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:outbreak:6a854e9957": {
+        "id": "bio_infra:outbreak:6a854e9957",
+        "pillar": "bio_infra",
+        "category": "outbreak",
+        "category_th": "การระบาดของโรค",
+        "category_en": "Disease outbreak",
+        "title": "Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global",
+        "severity": 25.0,
+        "score": 25.0,
+        "countries": [],
+        "sources": [
+          "WHO DON"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+        ],
+        "refs": [
+          {
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+            "source": "WHO DON"
+          }
+        ],
+        "link_sources": [
+          "WHO DON"
+        ],
+        "first_seen": "2026-12-04T08:00:47Z",
         "last_seen": "2026-12-17T13:23:12Z",
         "is_local": false,
         "location": null,
@@ -4282,203 +4308,66 @@
         "location": "ไนจีเรีย",
         "location_en": "Nigeria",
         "raw_score": 27.0
-      },
-      "bio_infra:cyber_incident:b794b0d588": {
-        "id": "bio_infra:cyber_incident:b794b0d588",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "South Korean battery maker LGES resumes some production after cyberattack - Reuters",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "south korea"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-08T02:14:48Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:cyber_incident:bc40808a94": {
-        "id": "bio_infra:cyber_incident:bc40808a94",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "EXCLUSIVE: Bain-backed software firm WHI pulls IPO after cyberattack - Reuters",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUdSRzZGc3BuOFd4eV9ZOF8xeXc0SmE3OXNkeWxWVVZjTGVWX01NZ0N1LVUxc2d0Zkx3MjAzX2t2X3RmZlFHNW5sTWZXYlZaRmllUWZuQzgzMHBRVnBualdDLWRIbElfeEU0bWE0cWg0VFZPUWIxeXdoNlZyNmxsbmhXM01JdzF3UzJIaEZfenVIeWl1MFFaSG5tb0R2ZmU1WGY1NjVSRTNSWjZvUnUtMG1uMi0?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUdSRzZGc3BuOFd4eV9ZOF8xeXc0SmE3OXNkeWxWVVZjTGVWX01NZ0N1LVUxc2d0Zkx3MjAzX2t2X3RmZlFHNW5sTWZXYlZaRmllUWZuQzgzMHBRVnBualdDLWRIbElfeEU0bWE0cWg0VFZPUWIxeXdoNlZyNmxsbmhXM01JdzF3UzJIaEZfenVIeWl1MFFaSG5tb0R2ZmU1WGY1NjVSRTNSWjZvUnUtMG1uMi0?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-08T02:14:48Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:cyber_incident:c8168d47cc": {
-        "id": "bio_infra:cyber_incident:c8168d47cc",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "Cyberattack in Asia Halts LG Energy Battery Plants Worldwide - Gotrade",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeFR5eWNoVEl6M3NQX3I3czk0cTFoalFYaWtTLXN2SkZNcVp6cTQ1WGUyeF9sSjlGNy1YR0pZZXJ5Q1lGR2c0eGRHR1J2bWNPa1gtby1RTWlhT294aDlyTW5mMXpITmsxYkNaMmRmSFJvTWtIM1BfM0RyenR5bjJfcw?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeFR5eWNoVEl6M3NQX3I3czk0cTFoalFYaWtTLXN2SkZNcVp6cTQ1WGUyeF9sSjlGNy1YR0pZZXJ5Q1lGR2c0eGRHR1J2bWNPa1gtby1RTWlhT294aDlyTW5mMXpITmsxYkNaMmRmSFJvTWtIM1BfM0RyenR5bjJfcw?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-08T02:14:48Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:high_consequence:08ddd752fb": {
-        "id": "bio_infra:high_consequence:08ddd752fb",
-        "pillar": "bio_infra",
-        "category": "high_consequence",
-        "category_th": "โรคติดต่อร้ายแรง",
-        "category_en": "High-consequence disease",
-        "title": "Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
-        "severity": 45.0,
-        "score": 45.0,
-        "countries": [
-          "dr congo",
-          "nigeria"
-        ],
-        "sources": [
-          "WHO DON"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
-        ],
-        "refs": [
-          {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
-            "source": "WHO DON"
-          }
-        ],
-        "link_sources": [
-          "WHO DON"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-04T08:00:47Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     }
   },
   "last_valid": {
     "econ": {
-      "score": 38.8,
-      "as_of": "2026-12-17T13:23:12Z"
+      "score": 32.7,
+      "as_of": "2026-12-17T22:13:28Z"
     },
     "geo": {
-      "score": 66.2,
-      "as_of": "2026-12-17T13:23:12Z"
+      "score": 65.4,
+      "as_of": "2026-12-17T22:13:28Z"
     },
     "nat": {
-      "score": 5.9,
-      "as_of": "2026-12-17T13:23:12Z"
+      "score": 5.8,
+      "as_of": "2026-12-17T22:13:28Z"
     },
     "bio_infra": {
-      "score": 57.0,
-      "as_of": "2026-12-17T13:23:12Z"
+      "score": 56.7,
+      "as_of": "2026-12-17T22:13:28Z"
     }
   },
   "econ_indicators": {
     "vix": {
-      "last": 21.850000381469727,
-      "change_pct": -16.7,
-      "drawdown_pct": -39.12,
+      "last": 20.3799991607666,
+      "change_pct": -22.3,
+      "drawdown_pct": -43.22,
       "last_date": "2026-12-17",
-      "as_of": "2026-12-17T13:23:12Z",
+      "as_of": "2026-12-17T22:13:28Z",
       "provider": "yfinance"
     },
     "brent": {
-      "last": 87.04000091552734,
-      "change_pct": -3.48,
-      "drawdown_pct": -26.46,
+      "last": 87.45999908447266,
+      "change_pct": -3.02,
+      "drawdown_pct": -26.1,
       "last_date": "2026-12-17",
-      "as_of": "2026-12-17T13:23:12Z",
+      "as_of": "2026-12-17T22:13:28Z",
       "provider": "yfinance"
     },
     "gold": {
-      "last": 3707.199951171875,
-      "change_pct": -1.03,
-      "drawdown_pct": -30.29,
+      "last": 3714.199951171875,
+      "change_pct": -0.84,
+      "drawdown_pct": -30.16,
       "last_date": "2026-12-17",
-      "as_of": "2026-12-17T13:23:12Z",
+      "as_of": "2026-12-17T22:13:28Z",
       "provider": "yfinance"
     },
     "spx": {
-      "last": 6974.080078125,
-      "change_pct": -3.91,
-      "drawdown_pct": -10.81,
-      "last_date": "2026-12-16",
-      "as_of": "2026-12-17T13:23:12Z",
+      "last": 7196.60009765625,
+      "change_pct": 2.13,
+      "drawdown_pct": -7.96,
+      "last_date": "2026-12-17",
+      "as_of": "2026-12-17T22:13:28Z",
       "provider": "yfinance"
     },
     "soxx": {
-      "last": 136.83999633789062,
-      "change_pct": 0.95,
-      "drawdown_pct": -37.33,
-      "last_date": "2026-12-16",
-      "as_of": "2026-12-17T13:23:12Z",
+      "last": 148.77999877929688,
+      "change_pct": 15.57,
+      "drawdown_pct": -31.86,
+      "last_date": "2026-12-17",
+      "as_of": "2026-12-17T22:13:28Z",
       "provider": "yfinance"
     }
   },
@@ -4486,26 +4375,24 @@
     "source": "gemini",
     "model": "gemini-2.5-flash",
     "prompt_version": 4,
-    "events_hash": "4fbf4ca841bc89f5",
+    "events_hash": "89db88d0f6fe21b9",
     "event_ids": [
       "bio_infra:high_consequence:38384a8522",
       "geo:chokepoint:73ae71ea05",
       "geo:chokepoint:7a3d474ec2",
-      "geo:chokepoint:f6a05a6662",
       "geo:missile_strike:8dfd5ff85f",
-      "geo:missile_strike:a59ee23b9a",
       "geo:missile_strike:afa09db868",
       "geo:sanctions:fb4e34a81b"
     ],
-    "econ_score": 38.8,
+    "econ_score": 32.7,
     "summary": {
-      "executive_summary_th": "ความเสี่ยงทั่วโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์ โดยเฉพาะเหตุการณ์เรือบรรทุกน้ำมันถูกโจมตีและชนทุ่นระเบิดในช่องแคบฮอร์มุซและใกล้ท่าเรือบัสรา ขณะที่ตลาดการเงินเคลื่อนไหวโดยดัชนี VIX และราคาน้ำมันดิบเบรนท์ปรับตัวลดลง",
+      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์ โดยเฉพาะการโจมตีโครงสร้างพื้นฐานด้านพลังงานและเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซและใกล้ท่าเรือบัศรา ขณะที่ตลาดการเงินมีความผันผวนลดลง",
       "early_warnings_th": [
         {
-          "title": "ภัยคุกคามต่อจุดคอขวดของการขนส่งน้ำมันและโครงสร้างพื้นฐานด้านพลังงาน",
+          "title": "ภัยคุกคามต่อจุดยุทธศาสตร์การขนส่งน้ำมัน",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "เรือบรรทุกน้ำมันห้าลำเกิดเพลิงลุกไหม้ในช่องแคบฮอร์มุซเนื่องจากทุ่นระเบิด และเรือบรรทุกน้ำมันถูกโจมตีด้วยโดรนใกล้ท่าเรือบัสราของอิรัก",
+          "evidence_summary": "เรือบรรทุกน้ำมันถูกโจมตีด้วยโดรนและทุ่นระเบิดในช่องแคบฮอร์มุซและใกล้ท่าเรือบัศราของอิรัก",
           "refs": [
             {
               "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
@@ -4522,10 +4409,10 @@
           ]
         },
         {
-          "title": "ความขัดแย้งทางทหารและการโจมตีด้วยมิสไซล์ในภูมิภาคต่างๆ",
+          "title": "ความขัดแย้งทางอากาศและการโจมตีด้วยขีปนาวุธ",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 เดือน",
-          "evidence_summary": "การโจมตีด้วยมิสไซล์ของรัสเซียทำให้มีผู้เสียชีวิตในกรุงเคียฟ และกองกำลังเยเมนปะทะกันในเมืองทาอิซพร้อมขีปนาวุธที่ถูกยิงตกเหนืองดงามซาอุดีอาระเบีย",
+          "evidence_summary": "เกิดการโจมตีด้วยขีปนาวุธในยูเครนและซาอุดีอาระเบีย รวมถึงการปะทะกันของกลุ่มฮูตีในเยเมน",
           "refs": [
             {
               "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
@@ -4536,24 +4423,20 @@
               "source": "Reuters (Google News)"
             },
             {
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
+              "source": "Reuters (Google News)"
             }
           ]
         },
         {
-          "title": "มาตรการคว่ำบาตรและสงครามการค้าระหว่างประเทศ",
+          "title": "มาตรการคว่ำบาตรและสงครามการค้า",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 เดือน",
-          "evidence_summary": "สหภาพยุโรปตอบโต้ด้วยมาตรการคว่ำบาตรใหม่ต่อรัสเซีย ขณะที่อินเดียและอียูลงนามในข้อตกลงการค้าท่ามกลางการปรับเปลี่ยนการค้าโลกของทรัมป์",
+          "evidence_summary": "สหภาพยุโรปตอบโต้ด้วยการคว่ำบาตรครั้งใหม่ต่อรัสเซีย ในขณะที่อินเดียและอียูบรรลุข้อตกลงทางการค้า",
           "refs": [
             {
               "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRF9sc3p2TUxCVTRIZ21LU0VxVmtHYWFfMkYybGYxOVp1OENBX1k0STFJNzZqN2c5UkRaRC16djlQZnlDeFBzaFBPTWxfV1RjWVB6ZUQ1YkZnblNqR3FPbUcyTUEzUlM0Tl85aTFiWmZGa0tORWhwbC1JUzMtbkRxQjQ1TnZDZnAxYzNLS2QwZnYtano2VnpWOTJWZDZDQWxxTTBMM1RnRjgtck9mREpz?oc=5",
-              "source": "Reuters (Google News)"
             },
             {
               "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
@@ -4563,15 +4446,15 @@
         }
       ],
       "local_notes_th": [
-        "รายงานข่าวระบุถึงการระบาดของโรคเอบอลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก"
+        "การระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก"
       ],
-      "executive_summary_en": "Global risk is currently driven by geopolitical conflicts, specifically oil tankers being hit by drones and striking mines in the Strait of Hormuz and near Iraq's Basra port, while financial markets show declines in the VIX volatility index and Brent crude oil prices.",
+      "executive_summary_en": "Global risk is currently driven by geopolitical conflicts, specifically attacks on energy infrastructure and oil tankers in the Strait of Hormuz and near Basra port, while financial market volatility has decreased.",
       "early_warnings_en": [
         {
-          "title": "Threats to Shipping Chokepoints and Energy Infrastructure",
+          "title": "Threats to Oil Shipping Chokepoints",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "Five tankers are ablaze in the Strait of Hormuz due to mines, and oil tankers were hit by drones near Iraq's Basra port.",
+          "evidence_summary": "Oil tankers were hit by drones and mines in the Strait of Hormuz and near Iraq's Basra port.",
           "refs": [
             {
               "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
@@ -4588,10 +4471,10 @@
           ]
         },
         {
-          "title": "Military Conflicts and Missile Strikes Across Regions",
+          "title": "Air Conflicts and Missile Strikes",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 months",
-          "evidence_summary": "Russian missile attacks killed people in Kyiv, and Yemeni forces clashed in Taiz with missiles downed over Saudi Arabia.",
+          "evidence_summary": "Missile attacks occurred in Ukraine and Saudi Arabia, alongside clashes involving Houthis in Yemen.",
           "refs": [
             {
               "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
@@ -4602,24 +4485,20 @@
               "source": "Reuters (Google News)"
             },
             {
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
+              "source": "Reuters (Google News)"
             }
           ]
         },
         {
-          "title": "Sanctions and International Trade Wars",
+          "title": "Sanctions and Trade War Measures",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 months",
-          "evidence_summary": "The EU responded with new sanctions on Russia, while India and EU signed a major deal as Trump reshapes global trade.",
+          "evidence_summary": "The EU responded with new sanctions against Russia, while India and the EU signed a major trade deal.",
           "refs": [
             {
               "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRF9sc3p2TUxCVTRIZ21LU0VxVmtHYWFfMkYybGYxOVp1OENBX1k0STFJNzZqN2c5UkRaRC16djlQZnlDeFBzaFBPTWxfV1RjWVB6ZUQ1YkZnblNqR3FPbUcyTUEzUlM0Tl85aTFiWmZGa0tORWhwbC1JUzMtbkRxQjQ1TnZDZnAxYzNLS2QwZnYtano2VnpWOTJWZDZDQWxxTTBMM1RnRjgtck9mREpz?oc=5",
-              "source": "Reuters (Google News)"
             },
             {
               "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
@@ -4629,11 +4508,11 @@
         }
       ],
       "local_notes_en": [
-        "News reports indicate an Ebola disease outbreak caused by the Bundibugyo virus in the Democratic Republic of the Congo."
+        "Outbreak of Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo"
       ]
     },
-    "generated_at": "2026-12-17T13:23:12Z"
+    "generated_at": "2026-12-17T22:13:28Z"
   },
-  "updated_at": "2026-12-17T13:23:12Z",
+  "updated_at": "2026-12-17T22:13:28Z",
   "version": 1
 }
