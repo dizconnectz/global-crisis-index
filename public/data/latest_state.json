@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T21:11:59Z",
+  "generated_at": "2026-12-17T06:03:36Z",
   "global_score": 47,
   "band": {
     "key": "high",
@@ -11,18 +11,18 @@
     "color": "orange"
   },
   "formula": {
-    "base": 47.03,
+    "base": 47.09,
     "boost": 0.0,
     "cross_confirmed": false,
-    "max1": 67.2,
-    "max2": 57.3,
+    "max1": 66.6,
+    "max2": 57.1,
     "max1_pillar": "geo"
   },
   "pillars": {
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 40.1,
+      "score": 41.0,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -35,31 +35,31 @@
           "key": "vix",
           "label_th": "ดัชนีความผันผวน VIX",
           "label_en": "VIX volatility index",
-          "value": 23.43,
+          "value": 23.77,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "+13.0% (5 วันทำการ)",
-          "hint_en": "+13.0% (5 trading days)"
+          "hint": "+14.7% (5 วันทำการ)",
+          "hint_en": "+14.7% (5 trading days)"
         },
         {
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 85.02,
+          "value": 86.38,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
-          "hint": "-5.2% (5 วันทำการ)",
-          "hint_en": "-5.2% (5 trading days)"
+          "hint": "-4.2% (5 วันทำการ)",
+          "hint_en": "-4.2% (5 trading days)"
         },
         {
           "key": "gold",
           "label_th": "ทองคำ (Safe Haven)",
           "label_en": "Gold (safe haven)",
-          "value": 3673.1,
+          "value": 3696.0,
           "unit": "USD/ออนซ์",
           "unit_en": "USD/oz",
-          "hint": "-3.4% (5 วันทำการ)",
-          "hint_en": "-3.4% (5 trading days)"
+          "hint": "-1.3% (5 วันทำการ)",
+          "hint_en": "-1.3% (5 trading days)"
         },
         {
           "key": "spx",
@@ -91,10 +91,10 @@
           "unit_en": "pts",
           "ticker": "^VIX",
           "weight": 0.3,
-          "value": 23.43,
-          "change_pct": 13.02,
-          "drawdown_pct": -34.72,
-          "score": 43.7,
+          "value": 23.77,
+          "change_pct": 14.66,
+          "drawdown_pct": -33.77,
+          "score": 45.1,
           "status": "ok",
           "last_date": "2026-12-16",
           "provider": "yfinance"
@@ -107,12 +107,12 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 85.02,
-          "change_pct": -5.22,
-          "drawdown_pct": -28.16,
-          "score": 24.0,
+          "value": 86.38,
+          "change_pct": -4.21,
+          "drawdown_pct": -27.01,
+          "score": 25.7,
           "status": "ok",
-          "last_date": "2026-12-16",
+          "last_date": "2026-12-17",
           "provider": "yfinance"
         },
         {
@@ -123,12 +123,12 @@
           "unit_en": "USD/oz",
           "ticker": "GC=F",
           "weight": 0.1,
-          "value": 3673.1,
-          "change_pct": -3.39,
-          "drawdown_pct": -30.94,
+          "value": 3696.0,
+          "change_pct": -1.33,
+          "drawdown_pct": -30.51,
           "score": 5.0,
           "status": "ok",
-          "last_date": "2026-12-16",
+          "last_date": "2026-12-17",
           "provider": "yfinance"
         },
         {
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 67.2,
+      "score": 66.6,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -206,7 +206,7 @@
             "Reuters (Google News)"
           ],
           "first_seen": "2026-12-16T21:11:59Z",
-          "last_seen": "2026-12-16T21:11:59Z",
+          "last_seen": "2026-12-17T06:03:36Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -220,7 +220,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters",
           "severity": 85.0,
-          "score": 41.3,
+          "score": 38.9,
           "countries": [
             "iran"
           ],
@@ -262,7 +262,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Five tankers strike mines in Strait of Hormuz",
           "severity": 85.0,
-          "score": 35.2,
+          "score": 33.1,
           "countries": [],
           "sources": [
             "straitstimes.com"
@@ -288,50 +288,14 @@
           "raw_score": null
         },
         {
-          "id": "geo:missile_strike:b6a18e0a51",
-          "pillar": "geo",
-          "category": "missile_strike",
-          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-          "category_en": "Air / missile strikes",
-          "title": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
-          "severity": 55.0,
-          "score": 33.0,
-          "countries": [
-            "israel",
-            "syria"
-          ],
-          "sources": [
-            "Al Jazeera"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss"
-          ],
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-              "source": "Al Jazeera"
-            }
-          ],
-          "link_sources": [
-            "Al Jazeera"
-          ],
-          "first_seen": "2026-12-16T21:11:59Z",
-          "last_seen": "2026-12-16T21:11:59Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
           "id": "geo:missile_strike:a59ee23b9a",
           "pillar": "geo",
           "category": "missile_strike",
           "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
           "category_en": "Air / missile strikes",
-          "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+          "title": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts - Reuters",
           "severity": 55.0,
-          "score": 30.3,
+          "score": 33.0,
           "countries": [
             "russia",
             "ukraine"
@@ -348,19 +312,54 @@
           ],
           "article_count": 1,
           "links": [
-            "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss"
+            "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpPd1o3TjJKSVlhZm9Ycl92VHdfYXZYcGlwcW5hcDg0T3VUbVE4NHZ6VXRRNjRsUmd0WTN3ODVkNzhmVjdzMV9FbFl0dWdFNEN4NlRnRWVNWjA5SC1uRG5mb29ZYkVZUkY0TkllQ0x5YlRJbVVaMTg4Q3VmMlhPRXFlel96WXEyWHZ1T3JLcUJ0amFCc04ydHF1MU9maGxVZWhrNVBtSl9EUQ?oc=5"
           ],
           "refs": [
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpPd1o3TjJKSVlhZm9Ycl92VHdfYXZYcGlwcW5hcDg0T3VUbVE4NHZ6VXRRNjRsUmd0WTN3ODVkNzhmVjdzMV9FbFl0dWdFNEN4NlRnRWVNWjA5SC1uRG5mb29ZYkVZUkY0TkllQ0x5YlRJbVVaMTg4Q3VmMlhPRXFlel96WXEyWHZ1T3JLcUJ0amFCc04ydHF1MU9maGxVZWhrNVBtSl9EUQ?oc=5",
+              "source": "Reuters (Google News)"
             }
           ],
           "link_sources": [
-            "Al Jazeera"
+            "Reuters (Google News)"
           ],
           "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-16T08:41:07Z",
+          "last_seen": "2026-12-17T06:03:36Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "geo:missile_strike:afa09db868",
+          "pillar": "geo",
+          "category": "missile_strike",
+          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+          "category_en": "Air / missile strikes",
+          "title": "US Air Force Puts Sentinel Nuclear Missile Cost at up to $185 Billion - U.S. News & World Report",
+          "severity": 55.0,
+          "score": 33.0,
+          "countries": [
+            "united states"
+          ],
+          "sources": [
+            "Reuters (Google News)"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTUlzcjVNQ0JkdjhiR2E0RjZDa2lVM1p0ZV9wa0hMVDgwTG9Lcndub2lGNl81SnVuakJyZmplOG9ORWV4b2xuWlYxaVJzYUNSMVJDS042Ymx1dzZTQXFNczNlVHNpNVFkMnJ6b0swMTFDMU85S0FyeHVyd1RoeGhRajBXeXdtT2VDa3Brc1ptVjhKUlZ3eEMyenJWZ0NpeWU4MXI4enh6cmYtVGJETlBPVHJURk12Y3dmby1kQW9mRQ?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTUlzcjVNQ0JkdjhiR2E0RjZDa2lVM1p0ZV9wa0hMVDgwTG9Lcndub2lGNl81SnVuakJyZmplOG9ORWV4b2xuWlYxaVJzYUNSMVJDS042Ymx1dzZTQXFNczNlVHNpNVFkMnJ6b0swMTFDMU85S0FyeHVyd1RoeGhRajBXeXdtT2VDa3Brc1ptVjhKUlZ3eEMyenJWZ0NpeWU4MXI4enh6cmYtVGJETlBPVHJURk12Y3dmby1kQW9mRQ?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-12-17T06:03:36Z",
+          "last_seen": "2026-12-17T06:03:36Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -372,7 +371,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 70,
+          "value": 73,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -382,7 +381,7 @@
           "key": "new_events",
           "label_th": "เหตุการณ์ใหม่รอบนี้",
           "label_en": "New events this run",
-          "value": 2,
+          "value": 1,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -392,18 +391,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 101,
+          "value": 98,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 7 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 7 event clusters"
+          "hint": "ยุบรวมเหลือ 9 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 9 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 5.9,
+      "score": 5.8,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -446,7 +445,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 180,
+          "value": 165,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -457,7 +456,7 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 57.3,
+      "score": 57.1,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -494,7 +493,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-15T14:06:38Z",
-          "last_seen": "2026-12-16T21:11:59Z",
+          "last_seen": "2026-12-17T06:03:36Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -527,7 +526,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-04T08:00:47Z",
-          "last_seen": "2026-12-16T21:11:59Z",
+          "last_seen": "2026-12-17T06:03:36Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -541,7 +540,7 @@
           "category_en": "Actual cyber incident",
           "title": "UK accuses Russia of cyberattack on energy sector this summer",
           "severity": 40.0,
-          "score": 22.1,
+          "score": 20.8,
           "countries": [
             "united kingdom",
             "russia"
@@ -584,7 +583,7 @@
           "category_en": "Actual cyber incident",
           "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
           "severity": 40.0,
-          "score": 22.0,
+          "score": 20.8,
           "countries": [
             "australia"
           ],
@@ -620,7 +619,7 @@
           "category_en": "Actual cyber incident",
           "title": "Spain's Redsys says November cyberattack may have affected 500,000 bank cards - Reuters",
           "severity": 40.0,
-          "score": 22.0,
+          "score": 20.8,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -661,7 +660,7 @@
           "key": "cyber",
           "label_th": "เหตุการณ์ไซเบอร์/ระบบล่ม",
           "label_en": "Cyber incidents / outages",
-          "value": 16,
+          "value": 15,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -671,7 +670,7 @@
           "key": "advisories",
           "label_th": "ประกาศช่องโหว่ทั่วไป",
           "label_en": "Routine vulnerability advisories",
-          "value": 27,
+          "value": 26,
           "unit": "รายการ",
           "unit_en": "items",
           "hint": null,
@@ -685,8 +684,8 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 67.2,
-      "contribution": 23.5,
+      "score": 66.6,
+      "contribution": 23.3,
       "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
       "headline_en": "Shipping chokepoint threat: Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters"
     },
@@ -694,8 +693,8 @@
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 40.1,
-      "contribution": 14.0,
+      "score": 41.0,
+      "contribution": 14.3,
       "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 136.84 USD",
       "headline_en": "SOXX semiconductor ETF 136.84 USD"
     },
@@ -703,100 +702,100 @@
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 57.3,
+      "score": 57.1,
       "contribution": 8.6,
       "headline": "โรคติดต่อร้ายแรง: Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025",
       "headline_en": "High-consequence disease: Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025"
     }
   ],
   "summary": {
-    "executive_summary_th": "แรงกดดันหลักมาจากความขัดแย้งและภูมิรัฐศาสตร์ โดยเฉพาะการปิด/คุกคามช่องแคบเดินเรือเกี่ยวกับอิรัก รองลงมาคือเศรษฐกิจ การเงิน และพลังงาน จากความเคลื่อนไหวของดัชนีเซมิคอนดักเตอร์ SOXX และดัชนีความผันผวน VIX ทั้งนี้ข่าวหลักบางส่วนยังมีแหล่งยืนยันเพียงแหล่งเดียว และยังไม่พบสัญญาณว่าวิกฤตลุกลามข้ามหมวด",
+    "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยเหตุการณ์การโจมตีโครงสร้างพื้นฐานด้านพลังงานและเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซและอิรัก ซึ่งส่งผลกระทบต่อตลาดพลังงานและความผันผวนในตลาดการเงิน ขณะที่ดัชนี VIX ปรับตัวสูงขึ้นและความเชื่อมั่นในตลาดหุ้นปรับตัวลดลง",
     "early_warnings_th": [
       {
-        "title": "การปิด/คุกคามช่องแคบเดินเรือ: อิรัก",
+        "title": "ภัยคุกคามต่อจุดยุทธศาสตร์การขนส่งและโครงสร้างพื้นฐานด้านพลังงาน",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-4 สัปดาห์",
+        "evidence_summary": "เรือบรรทุกน้ำมันหลายลำถูกโจมตีด้วยโดนัลและระเบิดจนเกิดเพลิงไหม้ในช่องแคบฮอร์มุซและใกล้ท่าเรือบัสราของอิรัก",
         "refs": [
           {
             "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
             "source": "Reuters (Google News)"
-          }
-        ],
-        "evidence_summary": "พบรายงาน 1 ชิ้นจาก 1 แหล่งข่าว เช่น “Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters”"
-      },
-      {
-        "title": "โรคติดต่อร้ายแรง: ซูดาน",
-        "signal_strength": "ปานกลาง",
-        "timeframe": "1-3 เดือน",
-        "refs": [
+          },
           {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-            "source": "WHO DON"
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
+            "source": "Reuters (Google News)"
+          },
+          {
+            "url": "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
+            "source": "straitstimes.com"
           }
-        ],
-        "evidence_summary": "พบรายงาน 1 ชิ้นจาก 1 แหล่งข่าว เช่น “Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025”"
+        ]
       },
       {
-        "title": "การเคลื่อนกำลังพล: สหรัฐฯ–คิวบา",
+        "title": "สถานการณ์ความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีทางอากาศ",
         "signal_strength": "เฝ้าระวัง",
-        "timeframe": "1-4 สัปดาห์",
+        "timeframe": "1-3 เดือน",
+        "evidence_summary": "การโจมตีด้วยขีปนาวุธของรัสเซียในกรุงเคียฟส่งผลให้มีผู้เสียชีวิต และคูเวตประณามการโจมตีด้วยโดนัลและขีปนาวุธ",
         "refs": [
           {
-            "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpPd1o3TjJKSVlhZm9Ycl92VHdfYXZYcGlwcW5hcDg0T3VUbVE4NHZ6VXRRNjRsUmd0WTN3ODVkNzhmVjdzMV9FbFl0dWdFNEN4NlRnRWVNWjA5SC1uRG5mb29ZYkVZUkY0TkllQ0x5YlRJbVVaMTg4Q3VmMlhPRXFlel96WXEyWHZ1T3JLcUJ0amFCc04ydHF1MU9maGxVZWhrNVBtSl9EUQ?oc=5",
+            "source": "Reuters (Google News)"
+          },
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
             "source": "Al Jazeera"
           }
-        ],
-        "evidence_summary": "พบรายงาน 1 ชิ้นจาก 1 แหล่งข่าว เช่น “Pentagon declines to deny reports of troop buildup at Guantanamo Bay”"
+        ]
       }
     ],
     "local_notes_th": [
-      "โรคติดต่อร้ายแรง — คองโก: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (น้ำหนักในดัชนีโลกถูกจำกัดไว้ที่ 25 คะแนนในหมวด)"
+      "รายงานข่าวการระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก"
     ],
-    "executive_summary_en": "Pressure comes mainly from conflict & geopolitics, especially shipping chokepoint threat involving Iraq, followed by economy, finance & energy, driven by SOXX semiconductor ETF and VIX volatility index. Some key reports still rest on a single source, and there is no sign yet of the crisis spreading across pillars.",
+    "executive_summary_en": "Current global risk is driven by attacks on energy infrastructure and oil tankers in the Strait of Hormuz and Iraq, impacting energy markets and financial market volatility as the VIX volatility index rises and equity markets decline.",
     "early_warnings_en": [
       {
-        "title": "Shipping chokepoint threat: Iraq",
+        "title": "Shipping Chokepoint and Energy Infrastructure Threats",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-4 weeks",
+        "evidence_summary": "Multiple oil tankers were hit by drones and mines, catching fire in the Strait of Hormuz and near Iraq's Basra port.",
         "refs": [
           {
             "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
             "source": "Reuters (Google News)"
-          }
-        ],
-        "evidence_summary": "1 report(s) from 1 outlet(s), e.g. “Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters”"
-      },
-      {
-        "title": "High-consequence disease: Sudan",
-        "signal_strength": "ปานกลาง",
-        "timeframe": "1-3 months",
-        "refs": [
+          },
           {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-            "source": "WHO DON"
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
+            "source": "Reuters (Google News)"
+          },
+          {
+            "url": "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
+            "source": "straitstimes.com"
           }
-        ],
-        "evidence_summary": "1 report(s) from 1 outlet(s), e.g. “Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025”"
+        ]
       },
       {
-        "title": "Military mobilisation: US–Cuba",
+        "title": "Geopolitical Conflicts and Air Strikes",
         "signal_strength": "เฝ้าระวัง",
-        "timeframe": "1-4 weeks",
+        "timeframe": "1-3 months",
+        "evidence_summary": "A Russian missile attack in Kyiv killed seven people, and Kuwait condemned Iranian drone and missile attacks.",
         "refs": [
           {
-            "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpPd1o3TjJKSVlhZm9Ycl92VHdfYXZYcGlwcW5hcDg0T3VUbVE4NHZ6VXRRNjRsUmd0WTN3ODVkNzhmVjdzMV9FbFl0dWdFNEN4NlRnRWVNWjA5SC1uRG5mb29ZYkVZUkY0TkllQ0x5YlRJbVVaMTg4Q3VmMlhPRXFlel96WXEyWHZ1T3JLcUJ0amFCc04ydHF1MU9maGxVZWhrNVBtSl9EUQ?oc=5",
+            "source": "Reuters (Google News)"
+          },
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
             "source": "Al Jazeera"
           }
-        ],
-        "evidence_summary": "1 report(s) from 1 outlet(s), e.g. “Pentagon declines to deny reports of troop buildup at Guantanamo Bay”"
+        ]
       }
     ],
     "local_notes_en": [
-      "High-consequence disease — DR Congo: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (weight in the global index capped at 25 points in its pillar)"
+      "Outbreak news of Ebola disease caused by the Bundibugyo virus in the Democratic Republic of the Congo (DR Congo)."
     ],
-    "source": "template",
-    "model": null,
-    "generated_at": "2026-12-16T21:11:59Z"
+    "source": "gemini",
+    "model": "gemini-2.5-flash",
+    "generated_at": "2026-12-17T06:03:36Z"
   },
   "local_events": [
     {
@@ -830,7 +829,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-16T21:11:59Z",
+      "last_seen": "2026-12-17T06:03:36Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -846,9 +845,9 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-16T21:12:01Z",
+        "fetched_at": "2026-12-17T06:03:38Z",
         "items": 5,
-        "data_as_of": "2026-12-16",
+        "data_as_of": "2026-12-17",
         "error": null,
         "note": null,
         "optional": false
@@ -857,7 +856,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-16T21:12:11Z",
+        "fetched_at": "2026-12-17T06:03:48Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -868,9 +867,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-16T21:11:59Z",
-        "items": 27,
-        "data_as_of": "2026-12-16T20:46:34Z",
+        "fetched_at": "2026-12-17T06:03:36Z",
+        "items": 28,
+        "data_as_of": "2026-12-17T05:07:15Z",
         "error": null,
         "note": null,
         "optional": false
@@ -879,9 +878,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-16T21:11:59Z",
+        "fetched_at": "2026-12-17T06:03:36Z",
         "items": 25,
-        "data_as_of": "2026-12-16T20:35:55Z",
+        "data_as_of": "2026-12-17T05:40:54Z",
         "error": null,
         "note": null,
         "optional": false
@@ -890,9 +889,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-16T21:12:00Z",
-        "items": 49,
-        "data_as_of": "2026-12-16T20:17:22Z",
+        "fetched_at": "2026-12-17T06:03:37Z",
+        "items": 45,
+        "data_as_of": "2026-12-17T05:33:06Z",
         "error": null,
         "note": null,
         "optional": false
@@ -901,7 +900,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-16T21:11:59Z",
+        "fetched_at": "2026-12-17T06:03:36Z",
         "items": 0,
         "data_as_of": null,
         "error": null,
@@ -912,9 +911,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-16T21:12:00Z",
-        "items": 208,
-        "data_as_of": "2026-12-16T20:57:26Z",
+        "fetched_at": "2026-12-17T06:03:39Z",
+        "items": 191,
+        "data_as_of": "2026-12-17T05:07:04Z",
         "error": null,
         "note": null,
         "optional": false
@@ -923,7 +922,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-16T21:11:59Z",
+        "fetched_at": "2026-12-17T06:03:36Z",
         "items": 20,
         "data_as_of": "2026-12-15T19:00:00Z",
         "error": null,
@@ -934,9 +933,9 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-16T21:11:59Z",
+        "fetched_at": "2026-12-17T06:03:36Z",
         "items": 30,
-        "data_as_of": "2026-12-15T12:00:00Z",
+        "data_as_of": "2026-12-16T12:00:00Z",
         "error": null,
         "note": null,
         "optional": false
