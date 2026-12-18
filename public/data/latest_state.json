@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T05:34:13Z",
-  "global_score": 45,
+  "generated_at": "2026-12-18T12:57:58Z",
+  "global_score": 46,
   "band": {
-    "key": "watch",
-    "min": 21,
-    "max": 45,
-    "label_th": "เฝ้าระวัง / ผันผวนระดับภูมิภาค",
-    "label_en": "Watch / regional volatility",
-    "color": "yellow"
+    "key": "high",
+    "min": 46,
+    "max": 70,
+    "label_th": "ตึงเครียดสูง / กระทบห่วงโซ่โลก",
+    "label_en": "High tension / global supply-chain impact",
+    "color": "orange"
   },
   "formula": {
-    "base": 45.21,
-    "boost": 0.0,
-    "cross_confirmed": false,
-    "max1": 69.7,
-    "max2": 57.0,
+    "base": 45.92,
+    "boost": 0.48,
+    "cross_confirmed": true,
+    "max1": 71.1,
+    "max2": 57.1,
     "max1_pillar": "geo"
   },
   "pillars": {
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 32.6,
+      "score": 33.1,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -35,17 +35,17 @@
           "key": "vix",
           "label_th": "ดัชนีความผันผวน VIX",
           "label_en": "VIX volatility index",
-          "value": 20.38,
+          "value": 20.7,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "-22.3% (5 วันทำการ)",
-          "hint_en": "-22.3% (5 trading days)"
+          "hint": "-11.0% (5 วันทำการ)",
+          "hint_en": "-11.0% (5 trading days)"
         },
         {
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 87.28,
+          "value": 87.3,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
           "hint": "+3.0% (5 วันทำการ)",
@@ -55,11 +55,11 @@
           "key": "gold",
           "label_th": "ทองคำ (Safe Haven)",
           "label_en": "Gold (safe haven)",
-          "value": 3695.8,
+          "value": 3675.1,
           "unit": "USD/ออนซ์",
           "unit_en": "USD/oz",
-          "hint": "-1.3% (5 วันทำการ)",
-          "hint_en": "-1.3% (5 trading days)"
+          "hint": "-1.8% (5 วันทำการ)",
+          "hint_en": "-1.8% (5 trading days)"
         },
         {
           "key": "spx",
@@ -91,12 +91,12 @@
           "unit_en": "pts",
           "ticker": "^VIX",
           "weight": 0.3,
-          "value": 20.38,
-          "change_pct": -22.3,
-          "drawdown_pct": -43.22,
-          "score": 31.5,
+          "value": 20.7,
+          "change_pct": -10.97,
+          "drawdown_pct": -42.32,
+          "score": 32.8,
           "status": "ok",
-          "last_date": "2026-12-17",
+          "last_date": "2026-12-18",
           "provider": "yfinance"
         },
         {
@@ -107,10 +107,10 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 87.28,
-          "change_pct": 2.96,
-          "drawdown_pct": -26.25,
-          "score": 26.7,
+          "value": 87.3,
+          "change_pct": 2.98,
+          "drawdown_pct": -26.24,
+          "score": 26.8,
           "status": "ok",
           "last_date": "2026-12-18",
           "provider": "yfinance"
@@ -123,9 +123,9 @@
           "unit_en": "USD/oz",
           "ticker": "GC=F",
           "weight": 0.1,
-          "value": 3695.8,
-          "change_pct": -1.28,
-          "drawdown_pct": -30.51,
+          "value": 3675.1,
+          "change_pct": -1.83,
+          "drawdown_pct": -30.9,
           "score": 5.0,
           "status": "ok",
           "last_date": "2026-12-18",
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 69.7,
+      "score": 71.1,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -178,6 +178,84 @@
       "note": null,
       "top_events": [
         {
+          "id": "geo:chokepoint:0c5abc2fdb",
+          "pillar": "geo",
+          "category": "chokepoint",
+          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
+          "category_en": "Shipping chokepoint threat",
+          "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+          "severity": 85.0,
+          "score": 51.0,
+          "countries": [
+            "palestine",
+            "israel"
+          ],
+          "sources": [
+            "Al Jazeera"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ],
+          "link_sources": [
+            "Al Jazeera"
+          ],
+          "first_seen": "2026-12-18T12:57:58Z",
+          "last_seen": "2026-12-18T12:57:58Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "geo:chokepoint:73ae71ea05",
+          "pillar": "geo",
+          "category": "chokepoint",
+          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
+          "category_en": "Shipping chokepoint threat",
+          "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+          "severity": 85.0,
+          "score": 51.0,
+          "countries": [
+            "iran"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "Reuters (Google News)",
+            "article.wn.com",
+            "bignewsnetwork.com",
+            "enca.com",
+            "euronews.com",
+            "hngn.com",
+            "jpost.com"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ],
+          "link_sources": [
+            "Al Jazeera"
+          ],
+          "first_seen": "2026-11-02T06:11:14Z",
+          "last_seen": "2026-12-18T12:57:58Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
           "id": "geo:chokepoint:ed9a73c4e5",
           "pillar": "geo",
           "category": "chokepoint",
@@ -185,7 +263,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
           "severity": 85.0,
-          "score": 51.0,
+          "score": 48.5,
           "countries": [
             "iran",
             "israel"
@@ -221,7 +299,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
           "severity": 85.0,
-          "score": 48.5,
+          "score": 46.2,
           "countries": [
             "iraq"
           ],
@@ -256,7 +334,7 @@
           "category_en": "Attack on energy infrastructure",
           "title": "Ukraine : Attacks on Energy Infrastructure Threaten Essential Services",
           "severity": 75.0,
-          "score": 45.0,
+          "score": 42.8,
           "countries": [
             "ukraine"
           ],
@@ -282,86 +360,6 @@
           "location": null,
           "location_en": null,
           "raw_score": null
-        },
-        {
-          "id": "geo:chokepoint:73ae71ea05",
-          "pillar": "geo",
-          "category": "chokepoint",
-          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-          "category_en": "Shipping chokepoint threat",
-          "title": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters",
-          "severity": 85.0,
-          "score": 33.2,
-          "countries": [
-            "iran"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "Reuters (Google News)",
-            "article.wn.com",
-            "bignewsnetwork.com",
-            "enca.com",
-            "euronews.com",
-            "hngn.com",
-            "jpost.com"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-15T14:06:38Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "geo:missile_strike:93ccf76418",
-          "pillar": "geo",
-          "category": "missile_strike",
-          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-          "category_en": "Air / missile strikes",
-          "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
-          "severity": 55.0,
-          "score": 33.0,
-          "countries": [
-            "japan",
-            "north korea",
-            "china",
-            "russia"
-          ],
-          "sources": [
-            "naturalnews.com"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html"
-          ],
-          "refs": [
-            {
-              "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
-              "source": "naturalnews.com"
-            }
-          ],
-          "link_sources": [
-            "naturalnews.com"
-          ],
-          "first_seen": "2026-12-18T05:34:13Z",
-          "last_seen": "2026-12-18T05:34:13Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
         }
       ],
       "metrics": [
@@ -369,7 +367,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 83,
+          "value": 86,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -379,7 +377,7 @@
           "key": "new_events",
           "label_th": "เหตุการณ์ใหม่รอบนี้",
           "label_en": "New events this run",
-          "value": 5,
+          "value": 1,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -389,18 +387,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 168,
+          "value": 85,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 12 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 12 event clusters"
+          "hint": "ยุบรวมเหลือ 6 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 6 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 5.7,
+      "score": 5.9,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -443,7 +441,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 196,
+          "value": 203,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -454,7 +452,7 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 57.0,
+      "score": 57.1,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -491,7 +489,40 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-15T14:06:38Z",
-          "last_seen": "2026-12-18T05:34:13Z",
+          "last_seen": "2026-12-18T12:57:58Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "bio_infra:cyber_incident:01c2352d07",
+          "pillar": "bio_infra",
+          "category": "cyber_incident",
+          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+          "category_en": "Actual cyber incident",
+          "title": "Crypto Hackers Set a Record for the Amount of Cryptocurrency Stolen in a Year — Reuters - UA.NEWS",
+          "severity": 40.0,
+          "score": 24.0,
+          "countries": [],
+          "sources": [
+            "Reuters (Google News)"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0ZlT012NE10alBSd0VBM3oyWmtCRlk2WFZha0RzQ0ZvNmpRempCSm1CV3BuOWFTbVNMTUVVZHR5TFY1RFRMOThIUnRlMXhxVlVjT1poMWNXNW43TGIwRnNvT2NodnM5NWljVXc3Qnd1VktMckZoNEg4dkhxQlpJQlEzRV80d3U1ZmVQdjB1QlEzWndBUXc?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0ZlT012NE10alBSd0VBM3oyWmtCRlk2WFZha0RzQ0ZvNmpRempCSm1CV3BuOWFTbVNMTUVVZHR5TFY1RFRMOThIUnRlMXhxVlVjT1poMWNXNW43TGIwRnNvT2NodnM5NWljVXc3Qnd1VktMckZoNEg4dkhxQlpJQlEzRV80d3U1ZmVQdjB1QlEzWndBUXc?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-12-18T12:57:58Z",
+          "last_seen": "2026-12-18T12:57:58Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -505,7 +536,7 @@
           "category_en": "Actual cyber incident",
           "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
           "severity": 40.0,
-          "score": 24.0,
+          "score": 22.8,
           "countries": [
             "canada"
           ],
@@ -540,7 +571,7 @@
           "category_en": "Disease outbreak",
           "title": "Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global",
           "severity": 25.0,
-          "score": 22.4,
+          "score": 21.3,
           "countries": [],
           "sources": [
             "WHO DON"
@@ -573,7 +604,7 @@
           "category_en": "Actual cyber incident",
           "title": "UK accuses Russia of cyberattack on energy sector this summer",
           "severity": 40.0,
-          "score": 17.7,
+          "score": 16.9,
           "countries": [
             "united kingdom",
             "russia"
@@ -603,42 +634,6 @@
           ],
           "first_seen": "2026-12-14T14:26:17Z",
           "last_seen": "2026-12-14T14:26:17Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "bio_infra:cyber_incident:75b298a477",
-          "pillar": "bio_infra",
-          "category": "cyber_incident",
-          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-          "category_en": "Actual cyber incident",
-          "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-          "severity": 40.0,
-          "score": 17.7,
-          "countries": [
-            "australia"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "Reuters (Google News)"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss"
-          ],
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-              "source": "Al Jazeera"
-            }
-          ],
-          "link_sources": [
-            "Al Jazeera"
-          ],
-          "first_seen": "2026-12-09T11:38:48Z",
-          "last_seen": "2026-12-16T08:41:07Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -684,17 +679,17 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 69.7,
-      "contribution": 24.4,
-      "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-      "headline_en": "Shipping chokepoint threat: Iran war live: Eight oil tankers hit in Hormuz in record single-day toll"
+      "score": 71.1,
+      "contribution": 25.4,
+      "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+      "headline_en": "Shipping chokepoint threat: Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade"
     },
     {
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 32.6,
-      "contribution": 11.4,
+      "score": 33.1,
+      "contribution": 11.6,
       "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 148.78 USD",
       "headline_en": "SOXX semiconductor ETF 148.78 USD"
     },
@@ -702,21 +697,25 @@
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 57.0,
-      "contribution": 8.5,
+      "score": 57.1,
+      "contribution": 8.6,
       "headline": "โรคติดต่อร้ายแรง: Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025",
       "headline_en": "High-consequence disease: Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025"
     }
   ],
   "summary": {
-    "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยวิกฤตการณ์ด้านการขนส่งทางเรือและพลังงาน จากเหตุการณ์เรือบรรทุกน้ำมันถูกโจมตีและโดนทุ่นระเบิดในช่องแคบฮอร์มุซและใกล้เมืองบัสรา ขณะที่ราคาน้ำมันดิบเบรนต์ปรับตัวสูงขึ้น",
+    "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานด้านพลังงาน โดยมีรายงานการโจมตีเรือบรรทุกน้ำมันและท่าเรือในตะวันออกกลาง รวมถึงความตึงเครียดที่ส่งผลให้ราคาน้ำมันดิบ Brent ปรับตัวสูงขึ้น ขณะที่ดัชนีตลาดหุ้นและราคาทองคำยังคงมีความผันผวน",
     "early_warnings_th": [
       {
         "title": "ภัยคุกคามต่อจุดยุทธศาสตร์การเดินเรือและโครงสร้างพื้นฐานด้านพลังงาน",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "เกิดเหตุเรือบรรทุกน้ำมันหลายลำถูกโจมตีและโดนทุ่นระเบิดในช่องแคบฮอร์มุซและใกล้ท่าเรือบัสราของอิรัก ขณะที่ยูเครนเผชิญการโจมตีโครงสร้างพื้นฐานด้านพลังงาน",
+        "evidence_summary": "มีการรายงานเหตุการณ์เรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซและใกล้ท่าเรือบัสราของอิรัก รวมถึงการโจมตีโครงสร้างพื้นฐานด้านพลังงานในยูเครน",
         "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
           {
             "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
             "source": "Al Jazeera"
@@ -724,65 +723,45 @@
           {
             "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
             "source": "Reuters (Google News)"
-          },
-          {
-            "url": "http://www.philippinetimes.com/news/279508920/ukraine-attacks-on-energy-infrastructure-threaten-essential-services",
-            "source": "philippinetimes.com"
           }
         ]
       },
       {
-        "title": "ความตึงเครียดทางภูมิรัฐศาสตร์และข้อตกลงด้านการทหาร",
+        "title": "ความตึงเครียดทางทหารและการยกระดับมาตรการคว่ำบาตร",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "ญี่ปุ่นจัดทำข้อตกลงมิสไซลพิสัยไกลมูลค่า 5 หมื่นล้านดอลลาร์ และเยอรมนีไฟเขียวข้อตกลงมิสไซล์กับบริษัท Elbit รวมถึงการปะทะและเหตุโจมตีในภูมิภาคต่างๆ",
+        "evidence_summary": "ญี่ปุ่นจัดซื้อขีปนาวุธพิสัยไกลมูลค่า 5 หมื่นล้านดอลลาร์ ขณะที่สหภาพยุโรปประกาศคว่ำบาตรเพิ่มเติมและการลงนามข้อตกลงทางการค้าระหว่างอินเดียกับอียู",
         "refs": [
           {
             "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
             "source": "naturalnews.com"
           },
           {
-            "url": "https://www.i24news.tv/en/news/israel/defense/artc-germany-greenlights-elbit-missiles-and-german-production-line-in-potential-7-billion-deal",
-            "source": "i24news.tv"
+            "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ]
-      },
-      {
-        "title": "ความเสี่ยงด้านโรคระบาดและการเตรียมพร้อมทางไซเบอร์",
-        "signal_strength": "ปานกลาง",
-        "timeframe": "1-3 เดือน",
-        "evidence_summary": "องค์การอนามัยโลกรายงานกิจกรรมด้านข่าวกรองสาธารณสุขระดับโลกเกี่ยวกับโรคระบาด และนายกรัฐมนตรีแคนาดาเรียกร้องให้เตรียมพร้อมรับมือการโจมตีทางไซเบอร์ที่ใช้ปัญญาประดิษฐ์",
-        "refs": [
-          {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-            "source": "WHO DON"
-          },
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-            "source": "Al Jazeera"
-          },
-          {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
-            "source": "WHO DON"
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsZ2RPRXBiUS1tN014anJfQm5LUkc2bnF2SGNJazdvY1FJeVpsbzd0cUxZU1RHUTFQemlMZVczWlMyWEt0NjRtcjR2VHJrQlNSbHc?oc=5",
+            "source": "Reuters (Google News)"
           }
         ]
       }
     ],
     "local_notes_th": [
-      "มีการรายงานข่าวกรองและสถานการณ์โรคระบาดที่มีความรุนแรงสูงจากสาธารณรัฐประชาธิปไตยคองโก (โรคติดเชื้อไวรัสอีโบลาสายพันธุ์บันดิบูจโย)"
+      "การระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูเกียว (Bundibugyo virus) ในสาธารณรัฐประชาธิปไตยคองโก"
     ],
-    "executive_summary_en": "Global risk is currently driven by shipping chokepoint and energy crises following multiple oil tanker attacks and mine strikes in the Strait of Hormuz and near Iraq's Basra port, alongside rising Brent crude oil prices.",
+    "executive_summary_en": "Global risk is currently driven by geopolitical conflicts and attacks on energy infrastructure, featuring reported strikes on oil tankers and ports in the Middle East alongside rising Brent crude oil prices, while stock indices and safe-haven gold show ongoing volatility.",
     "early_warnings_en": [
       {
-        "title": "Threats to Shipping Chokepoints and Energy Infrastructure",
+        "title": "Shipping chokepoint threats and energy infrastructure attacks",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-4 weeks",
-        "evidence_summary": "Multiple oil tankers were hit and struck mines in the Strait of Hormuz and near Iraq's Basra port, while Ukraine faced attacks on energy infrastructure.",
+        "evidence_summary": "Oil tankers have been reportedly hit in the Strait of Hormuz and near Iraq's Basra port, alongside ongoing attacks on energy infrastructure in Ukraine.",
         "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
           {
             "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
             "source": "Al Jazeera"
@@ -790,60 +769,36 @@
           {
             "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
             "source": "Reuters (Google News)"
-          },
-          {
-            "url": "http://www.philippinetimes.com/news/279508920/ukraine-attacks-on-energy-infrastructure-threaten-essential-services",
-            "source": "philippinetimes.com"
           }
         ]
       },
       {
-        "title": "Geopolitical Tensions and Military Agreements",
+        "title": "Military tensions and escalation of sanctions",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 months",
-        "evidence_summary": "Japan secured a $50 billion long-range missile deal, Germany greenlit an Elbit missile deal, and regional clashes and attacks continued.",
+        "evidence_summary": "Japan established a $50 billion long-range missile deal while the European Union introduced new sanctions and India signed a major deal with the EU.",
         "refs": [
           {
             "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
             "source": "naturalnews.com"
           },
           {
-            "url": "https://www.i24news.tv/en/news/israel/defense/artc-germany-greenlights-elbit-missiles-and-german-production-line-in-potential-7-billion-deal",
-            "source": "i24news.tv"
+            "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ]
-      },
-      {
-        "title": "Disease Outbreak Risks and Cyber Preparedness",
-        "signal_strength": "ปานกลาง",
-        "timeframe": "1-3 months",
-        "evidence_summary": "The WHO reported on global public health intelligence activities regarding diseases, and Canada's Prime Minister urged preparedness for AI cyberattacks.",
-        "refs": [
-          {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-            "source": "WHO DON"
-          },
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-            "source": "Al Jazeera"
-          },
-          {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
-            "source": "WHO DON"
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsZ2RPRXBiUS1tN014anJfQm5LUkc2bnF2SGNJazdvY1FJeVpsbzd0cUxZU1RHUTFQemlMZVczWlMyWEt0NjRtcjR2VHJrQlNSbHc?oc=5",
+            "source": "Reuters (Google News)"
           }
         ]
       }
     ],
     "local_notes_en": [
-      "High-consequence disease outbreak news reported regarding Ebola disease caused by the Bundibugyo virus in the Democratic Republic of the Congo (DR Congo)."
+      "Ebola disease outbreak caused by the Bundibugyo virus in the Democratic Republic of the Congo (DR Congo)."
     ],
     "source": "gemini",
     "model": "gemini-2.5-flash",
-    "generated_at": "2026-12-18T05:34:13Z"
+    "generated_at": "2026-12-18T12:57:58Z"
   },
   "local_events": [
     {
@@ -877,7 +832,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-18T05:34:13Z",
+      "last_seen": "2026-12-18T12:57:58Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -893,7 +848,7 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-18T05:34:15Z",
+        "fetched_at": "2026-12-18T12:57:59Z",
         "items": 5,
         "data_as_of": "2026-12-18",
         "error": null,
@@ -903,11 +858,11 @@
       {
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
-        "status": "ok",
-        "fetched_at": "2026-12-18T05:34:31Z",
-        "items": 72,
-        "data_as_of": "2026-12-17T10:00:00Z",
-        "error": null,
+        "status": "error",
+        "fetched_at": "2026-12-18T12:58:08Z",
+        "items": null,
+        "data_as_of": null,
+        "error": "HTTP 429",
         "note": null,
         "optional": true
       },
@@ -915,9 +870,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-18T05:34:14Z",
-        "items": 29,
-        "data_as_of": "2026-12-18T02:38:57Z",
+        "fetched_at": "2026-12-18T12:57:58Z",
+        "items": 22,
+        "data_as_of": "2026-12-18T12:44:35Z",
         "error": null,
         "note": null,
         "optional": false
@@ -926,9 +881,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-18T05:34:14Z",
+        "fetched_at": "2026-12-18T12:57:58Z",
         "items": 25,
-        "data_as_of": "2026-12-18T05:06:11Z",
+        "data_as_of": "2026-12-18T12:31:23Z",
         "error": null,
         "note": null,
         "optional": false
@@ -937,9 +892,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-18T05:34:14Z",
-        "items": 42,
-        "data_as_of": "2026-12-18T05:25:00Z",
+        "fetched_at": "2026-12-18T12:57:59Z",
+        "items": 38,
+        "data_as_of": "2026-12-18T12:29:21Z",
         "error": null,
         "note": null,
         "optional": false
@@ -948,7 +903,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-18T05:34:14Z",
+        "fetched_at": "2026-12-18T12:57:58Z",
         "items": 0,
         "data_as_of": null,
         "error": null,
@@ -959,9 +914,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-18T05:34:15Z",
-        "items": 220,
-        "data_as_of": "2026-12-18T02:11:14Z",
+        "fetched_at": "2026-12-18T12:58:03Z",
+        "items": 235,
+        "data_as_of": "2026-12-18T12:41:30Z",
         "error": null,
         "note": null,
         "optional": false
@@ -970,7 +925,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-18T05:34:14Z",
+        "fetched_at": "2026-12-18T12:57:58Z",
         "items": 20,
         "data_as_of": "2026-12-15T19:00:00Z",
         "error": null,
@@ -981,7 +936,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-18T05:34:14Z",
+        "fetched_at": "2026-12-18T12:57:58Z",
         "items": 30,
         "data_as_of": "2026-12-17T12:00:00Z",
         "error": null,
