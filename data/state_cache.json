@@ -1,6 +1,309 @@
 {
   "active_events": {
     "geo": {
+      "geo:great_power:d48f9ad5c9": {
+        "id": "geo:great_power:d48f9ad5c9",
+        "pillar": "geo",
+        "category": "great_power",
+        "category_th": "การปะทะของมหาอำนาจ",
+        "category_en": "Great-power clash",
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "severity": 90.0,
+        "score": 54.0,
+        "countries": [
+          "russia",
+          "nato",
+          "ukraine"
+        ],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-19T21:27:51Z",
+        "last_seen": "2026-12-19T21:27:51Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:c4e7ac099d": {
+        "id": "geo:conflict:c4e7ac099d",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "cuba"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-19T21:27:51Z",
+        "last_seen": "2026-12-19T21:27:51Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:8dfd5ff85f": {
+        "id": "geo:conflict:8dfd5ff85f",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "yemen",
+          "saudi arabia"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-09T11:38:48Z",
+        "last_seen": "2026-12-19T21:27:51Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:0c5abc2fdb": {
+        "id": "geo:conflict:0c5abc2fdb",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "palestine",
+          "israel"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "islamicinvitationturkey.com",
+          "straitstimes.com"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-12-19T21:27:51Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:8dfd5ff85f": {
+        "id": "geo:missile_strike:8dfd5ff85f",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+        "severity": 55.0,
+        "score": 33.0,
+        "countries": [
+          "saudi arabia",
+          "yemen"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "asiaone.com",
+          "bignewsnetwork.com",
+          "clickorlando.com",
+          "freemalaysiatoday.com",
+          "gulfnews.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-02T10:22:19Z",
+        "last_seen": "2026-12-19T21:27:51Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:73ae71ea05": {
+        "id": "geo:conflict:73ae71ea05",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "nypost.com",
+          "truthout.org",
+          "wfmz.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-02T07:08:00Z",
+        "last_seen": "2026-12-19T21:27:51Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:c705264ec3": {
+        "id": "geo:conflict:c705264ec3",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "russia"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-17T13:23:12Z",
+        "last_seen": "2026-12-19T21:27:51Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:c705264ec3": {
+        "id": "geo:missile_strike:c705264ec3",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea - Reuters",
+        "severity": 55.0,
+        "score": 33.0,
+        "countries": [
+          "russia"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-14T14:26:17Z",
+        "last_seen": "2026-12-19T21:27:51Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
       "geo:conflict:3ab9380fa2": {
         "id": "geo:conflict:3ab9380fa2",
         "pillar": "geo",
@@ -303,46 +606,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:73ae71ea05": {
-        "id": "geo:conflict:73ae71ea05",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "iran"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "nypost.com",
-          "truthout.org",
-          "wfmz.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T07:08:00Z",
-        "last_seen": "2026-12-19T05:25:04Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:sanctions:c4e7ac099d": {
         "id": "geo:sanctions:c4e7ac099d",
         "pillar": "geo",
@@ -406,47 +669,6 @@
         ],
         "first_seen": "2026-12-19T05:25:04Z",
         "last_seen": "2026-12-19T05:25:04Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:0c5abc2fdb": {
-        "id": "geo:conflict:0c5abc2fdb",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "israel",
-          "palestine",
-          "lebanon"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "islamicinvitationturkey.com",
-          "straitstimes.com"
-        ],
-        "article_count": 4,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-18T22:08:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -1240,49 +1462,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:missile_strike:8dfd5ff85f": {
-        "id": "geo:missile_strike:8dfd5ff85f",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [
-          "yemen",
-          "saudi arabia"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "asiaone.com",
-          "bignewsnetwork.com",
-          "clickorlando.com",
-          "freemalaysiatoday.com",
-          "gulfnews.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T10:22:19Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:sanctions:a7c3f587ef": {
         "id": "geo:sanctions:a7c3f587ef",
         "pillar": "geo",
@@ -1308,41 +1487,6 @@
         ],
         "link_sources": [
           "Al Jazeera"
-        ],
-        "first_seen": "2026-12-17T13:23:12Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:c705264ec3": {
-        "id": "geo:conflict:c705264ec3",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war - Reuters",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "russia"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
         ],
         "first_seen": "2026-12-17T13:23:12Z",
         "last_seen": "2026-12-17T13:23:12Z",
@@ -2358,41 +2502,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:missile_strike:c705264ec3": {
-        "id": "geo:missile_strike:c705264ec3",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Putin puts ‘invincible’ missile on combat duty before facing Trump at G20 - The Sun",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [
-          "russia"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3dJY2ljYjVYdW0wa3BadFNhakFpLUUwZk5nZVFsZEVEU25Cd0N4VFh3X3BSd0gxRnhBa2FlM3VaT2Q2Z19hbVp1MzFFOXdGdmVpLXlJWjc2STdyQzN6eHlGZDFpUDhLSFE5MEpUQ2VZNmdPdFVNbUJESThfUkt2UVBR?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3dJY2ljYjVYdW0wa3BadFNhakFpLUUwZk5nZVFsZEVEU25Cd0N4VFh3X3BSd0gxRnhBa2FlM3VaT2Q2Z19hbVp1MzFFOXdGdmVpLXlJWjc2STdyQzN6eHlGZDFpUDhLSFE5MEpUQ2VZNmdPdFVNbUJESThfUkt2UVBR?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-14T14:26:17Z",
-        "last_seen": "2026-12-14T14:26:17Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:sanctions:5d5e527238": {
         "id": "geo:sanctions:5d5e527238",
         "pillar": "geo",
@@ -2796,41 +2905,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:ffd4002ff9": {
-        "id": "geo:conflict:ffd4002ff9",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "colombia"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-10T03:17:10Z",
-        "last_seen": "2026-12-11T15:20:26Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:sanctions:77a2b38ba5": {
         "id": "geo:sanctions:77a2b38ba5",
         "pillar": "geo",
@@ -2895,130 +2969,6 @@
         ],
         "first_seen": "2026-12-11T15:20:26Z",
         "last_seen": "2026-12-11T15:20:26Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:terror:33e49263a0": {
-        "id": "geo:terror:33e49263a0",
-        "pillar": "geo",
-        "category": "terror",
-        "category_th": "การก่อการร้าย",
-        "category_en": "Terrorism",
-        "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
-        "severity": 35.0,
-        "score": 21.0,
-        "countries": [
-          "nigeria"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T23:00:44Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:terror:ffd4002ff9": {
-        "id": "geo:terror:ffd4002ff9",
-        "pillar": "geo",
-        "category": "terror",
-        "category_th": "การก่อการร้าย",
-        "category_en": "Terrorism",
-        "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-        "severity": 35.0,
-        "score": 21.0,
-        "countries": [
-          "colombia"
-        ],
-        "sources": [
-          "BBC World",
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-10T03:17:10Z",
-        "last_seen": "2026-12-10T23:00:44Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:8dfd5ff85f": {
-        "id": "geo:conflict:8dfd5ff85f",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-        "severity": 30.0,
-        "score": 30.0,
-        "countries": [
-          "yemen",
-          "saudi arabia",
-          "iran",
-          "russia"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)"
-        ],
-        "article_count": 3,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-          "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-            "source": "Al Jazeera"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "BBC World",
-          "Al Jazeera",
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-09T11:38:48Z",
-        "last_seen": "2026-12-10T23:00:44Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3211,41 +3161,6 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "geo:nuclear:c705264ec3": {
-        "id": "geo:nuclear:c705264ec3",
-        "pillar": "geo",
-        "category": "nuclear",
-        "category_th": "ภัยคุกคามนิวเคลียร์",
-        "category_en": "Nuclear threat",
-        "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
-        "severity": 95.0,
-        "score": 57.0,
-        "countries": [
-          "russia"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-04T20:57:56Z",
-        "last_seen": "2026-12-04T20:57:56Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     },
     "bio_infra": {
@@ -3280,7 +3195,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": true,
         "location": "อินเดีย",
         "location_en": "India",
@@ -3315,7 +3230,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3352,7 +3267,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3389,7 +3304,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -3424,7 +3339,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-15T14:06:38Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3457,7 +3372,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3490,7 +3405,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3523,7 +3438,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3556,7 +3471,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3589,7 +3504,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3622,7 +3537,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3655,7 +3570,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3688,7 +3603,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3721,7 +3636,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3754,7 +3669,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3787,7 +3702,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3820,7 +3735,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3853,7 +3768,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3886,7 +3801,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3919,7 +3834,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3952,7 +3867,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3985,7 +3900,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4018,7 +3933,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4051,7 +3966,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4084,7 +3999,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4117,7 +4032,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4150,7 +4065,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4183,7 +4098,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4216,7 +4131,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4249,7 +4164,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4282,7 +4197,73 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-19T21:27:51Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:cyber_incident:c9185d2bab": {
+        "id": "bio_infra:cyber_incident:c9185d2bab",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-19T21:27:51Z",
+        "last_seen": "2026-12-19T21:27:51Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:cyber_incident:ca6f978df2": {
+        "id": "bio_infra:cyber_incident:ca6f978df2",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "US jobless claims fall to 181,000, but cyberattacks cloud the drop, Reuters reports - Digg",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZNGlHT1BmUm9jOGVCb0Z2bV9Sd0hEZjkzbjRjaXk0UmFTeEhvaEcxV0F3SE9halhhRVoxQ2dxYl9xQ3dneWRiVGg4YUF6OWtWa2c?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZNGlHT1BmUm9jOGVCb0Z2bV9Sd0hEZjkzbjRjaXk0UmFTeEhvaEcxV0F3SE9halhhRVoxQ2dxYl9xQ3dneWRiVGg4YUF6OWtWa2c?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-18T22:08:50Z",
+        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4349,39 +4330,6 @@
         ],
         "first_seen": "2026-12-18T12:57:58Z",
         "last_seen": "2026-12-19T05:25:04Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:cyber_incident:ca6f978df2": {
-        "id": "bio_infra:cyber_incident:ca6f978df2",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "US jobless claims fall to 181,000, but cyberattacks cloud the drop, Reuters reports - Digg",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZNGlHT1BmUm9jOGVCb0Z2bV9Sd0hEZjkzbjRjaXk0UmFTeEhvaEcxV0F3SE9halhhRVoxQ2dxYl9xQ3dneWRiVGg4YUF6OWtWa2c?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZNGlHT1BmUm9jOGVCb0Z2bV9Sd0hEZjkzbjRjaXk0UmFTeEhvaEcxV0F3SE9halhhRVoxQ2dxYl9xQ3dneWRiVGg4YUF6OWtWa2c?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-18T22:08:50Z",
-        "last_seen": "2026-12-18T22:08:50Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4764,58 +4712,25 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "bio_infra:cyber_incident:9204cf07e5": {
-        "id": "bio_infra:cyber_incident:9204cf07e5",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-08T18:42:48Z",
-        "last_seen": "2026-12-10T03:17:10Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     }
   },
   "last_valid": {
     "econ": {
       "score": 28.7,
-      "as_of": "2026-12-19T12:27:21Z"
+      "as_of": "2026-12-19T21:27:51Z"
     },
     "geo": {
-      "score": 63.8,
-      "as_of": "2026-12-19T12:27:21Z"
+      "score": 70.1,
+      "as_of": "2026-12-19T21:27:51Z"
     },
     "nat": {
       "score": 30.9,
-      "as_of": "2026-12-19T12:27:21Z"
+      "as_of": "2026-12-19T21:27:51Z"
     },
     "bio_infra": {
       "score": 57.6,
-      "as_of": "2026-12-19T12:27:21Z"
+      "as_of": "2026-12-19T21:27:51Z"
     }
   },
   "econ_indicators": {
@@ -4824,7 +4739,7 @@
       "change_pct": -25.2,
       "drawdown_pct": -51.55,
       "last_date": "2026-12-18",
-      "as_of": "2026-12-19T12:27:21Z",
+      "as_of": "2026-12-19T21:27:51Z",
       "provider": "yfinance"
     },
     "brent": {
@@ -4832,7 +4747,7 @@
       "change_pct": 6.19,
       "drawdown_pct": -23.94,
       "last_date": "2026-12-18",
-      "as_of": "2026-12-19T12:27:21Z",
+      "as_of": "2026-12-19T21:27:51Z",
       "provider": "yfinance"
     },
     "gold": {
@@ -4840,7 +4755,7 @@
       "change_pct": -1.76,
       "drawdown_pct": -30.85,
       "last_date": "2026-12-18",
-      "as_of": "2026-12-19T12:27:21Z",
+      "as_of": "2026-12-19T21:27:51Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -4848,7 +4763,7 @@
       "change_pct": 3.33,
       "drawdown_pct": -6.62,
       "last_date": "2026-12-18",
-      "as_of": "2026-12-19T12:27:21Z",
+      "as_of": "2026-12-19T21:27:51Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -4856,7 +4771,7 @@
       "change_pct": 11.21,
       "drawdown_pct": -31.88,
       "last_date": "2026-12-18",
-      "as_of": "2026-12-19T12:27:21Z",
+      "as_of": "2026-12-19T21:27:51Z",
       "provider": "yfinance"
     }
   },
@@ -4864,27 +4779,27 @@
     "source": "gemini",
     "model": "gemini-2.5-flash",
     "prompt_version": 4,
-    "events_hash": "775451643babbe12",
+    "events_hash": "abc5fce0f6571507",
     "event_ids": [
       "bio_infra:high_consequence:38384a8522",
       "geo:chokepoint:0c5abc2fdb",
       "geo:chokepoint:73ae71ea05",
       "geo:chokepoint:7a3d474ec2",
       "geo:chokepoint:ed9a73c4e5",
-      "geo:conflict:b794b0d588",
       "geo:energy_infra:0c4fb5956d",
-      "geo:missile_strike:b32329f92b",
-      "usgs:us7000u727"
+      "geo:great_power:d48f9ad5c9",
+      "geo:missile_strike:8dfd5ff85f",
+      "geo:missile_strike:c705264ec3"
     ],
     "econ_score": 28.7,
     "summary": {
-      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานด้านพลังงาน โดยเฉพาะการโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซ ซึ่งส่งผลให้ราคาน้ำมันดิบเบรนต์ปรับตัวสูงขึ้นถึงร้อยละ 6.19",
+      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์ โดยเฉพาะการโจมตีเรือสินค้าและโครงสร้างพื้นฐานด้านพลังงานในภูมิภาคช่องแคบฮอร์มุซและทะเลดำ ซึ่งส่งผลให้ราคาน้ำมันดิบเบรนต์ปรับตัวสูงขึ้นร้อยละ 6.19",
       "early_warnings_th": [
         {
-          "title": "ภัยคุกคามต่อจุดยุทธศาสตร์การเดินเรือและพลังงาน",
+          "title": "ความตึงเครียดด้านการขนส่งทางเรือและพลังงานในช่องแคบฮอร์มุซ",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "เรือบรรทุกน้ำมันถูกโจมตีหลายลำในช่องแคบฮอร์มุซและใกล้ท่าเรือบัสราของอิรัก ส่งผลกระทบต่อความมั่นคงด้านพลังงาน",
+          "evidence_summary": "อิหร่านเผชิญการเผชิญหน้ากับสหรัฐฯ ในช่องแคบฮอร์มุซ ส่งผลให้มีเรือบรรทุกน้ำมันถูกโจมตีแปดลำในวันเดียว",
           "refs": [
             {
               "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
@@ -4893,65 +4808,53 @@
             {
               "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
               "source": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "เหตุการณ์ความรุนแรงในน่านน้ำทะเลดำ",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-4 สัปดาห์",
+          "evidence_summary": "โรมาเนียกล่าวหาว่ารัสเซียโจมตีเรือสินค้าสามลำในเขตน่านน้ำของประเทศสมาชิกนาโต",
+          "refs": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
               "source": "Reuters (Google News)"
             }
           ]
         },
         {
-          "title": "การโจมตีโครงสร้างพื้นฐานและสถานการณ์ความขัดแย้ง",
+          "title": "การโจมตีโครงสร้างพื้นฐานด้านพลังงานในยูเครนและซาอุดีอาระเบีย",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "ยูเครนเผชิญกับการโจมตีโครงสร้างพื้นฐานด้านพลังงานและการโจมตีที่สร้างความเสียหายแก่สะพานไครเมีย",
+          "evidence_summary": "การโจมตีโครงสร้างพื้นฐานด้านพลังงานในยูเครนและกลุ่มฮูตีที่พุ่งเป้าโจมตีสถานีไฟฟ้าในซาอุดีอาระเบีย",
           "refs": [
             {
               "url": "http://www.philippinetimes.com/news/279508920/ukraine-attacks-on-energy-infrastructure-threaten-essential-services",
               "source": "philippinetimes.com"
             },
             {
-              "url": "https://www.gdnonline.com:443/Details/1416277",
-              "source": "gdnonline.com"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ]
-        },
-        {
-          "title": "การเฝ้าระวังโรคระบาดและข้อมูลจากองค์การอนามัยโลก",
-          "signal_strength": "ปานกลาง",
-          "timeframe": "1-3 เดือน",
-          "evidence_summary": "องค์การอนามัยโลกรายงานข่าวการระบาดของโรคต่างๆ รวมถึงโรคฝีดาษลิง (Mpox) และไข้เหลือง",
-          "refs": [
-            {
-              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-              "source": "WHO DON"
-            },
-            {
-              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-              "source": "WHO DON"
-            },
-            {
-              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
-              "source": "WHO DON"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+              "source": "Al Jazeera"
             }
           ]
         }
       ],
       "local_notes_th": [
-        "รายงานข่าวการระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก",
-        "เกิดแผ่นดินไหวขนาด 7.1 ทางตะวันออกของฮอกไกโด ประเทศญี่ปุ่น"
+        "รายงานข่าวการระบาดของโรคติดเชื้อไวรัสนิปาห์ในประเทศอินเดีย",
+        "รายงานข่าวการระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก"
       ],
-      "executive_summary_en": "Global risk is currently driven by geopolitical conflicts and attacks on energy infrastructure, notably the targeting of oil tankers in the Strait of Hormuz, which has pushed Brent crude oil up by 6.19 percent.",
+      "executive_summary_en": "Global risk is currently driven by geopolitical conflicts, notably attacks on cargo ships and energy infrastructure in the Strait of Hormuz and the Black Sea regions, which has pushed Brent crude oil prices up by 6.19 percent.",
       "early_warnings_en": [
         {
-          "title": "Threats to Shipping Chokepoints and Energy",
+          "title": "Shipping and Energy Tensions in the Strait of Hormuz",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "Multiple oil tankers were hit in the Strait of Hormuz and near Iraq's Basra port, impacting energy security.",
+          "evidence_summary": "Iran pushes back against the US in Hormuz, resulting in eight oil tankers hit in a record single-day toll.",
           "refs": [
             {
               "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
@@ -4960,61 +4863,49 @@
             {
               "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
               "source": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "Security Incidents in Black Sea Waters",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-4 weeks",
+          "evidence_summary": "Romania accuses Russia of attacking three cargo ships in Nato country's waters.",
+          "refs": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
               "source": "Reuters (Google News)"
             }
           ]
         },
         {
-          "title": "Infrastructure Attacks and Conflict Situations",
+          "title": "Energy Infrastructure Attacks in Ukraine and Saudi Arabia",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "Ukraine faces attacks on its energy infrastructure and a strike that damaged the vital Crimean bridge.",
+          "evidence_summary": "Attacks on energy infrastructure threaten essential services in Ukraine while Houthis target Saudi power stations.",
           "refs": [
             {
               "url": "http://www.philippinetimes.com/news/279508920/ukraine-attacks-on-energy-infrastructure-threaten-essential-services",
               "source": "philippinetimes.com"
             },
             {
-              "url": "https://www.gdnonline.com:443/Details/1416277",
-              "source": "gdnonline.com"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ]
-        },
-        {
-          "title": "Disease Outbreak Monitoring and WHO Data",
-          "signal_strength": "ปานกลาง",
-          "timeframe": "1-3 months",
-          "evidence_summary": "The WHO reported disease outbreak news including Mpox and yellow fever cases.",
-          "refs": [
-            {
-              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-              "source": "WHO DON"
-            },
-            {
-              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-              "source": "WHO DON"
-            },
-            {
-              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
-              "source": "WHO DON"
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+              "source": "Al Jazeera"
             }
           ]
         }
       ],
       "local_notes_en": [
-        "Outbreak news regarding Ebola disease caused by the Bundibugyo virus in the Democratic Republic of the Congo.",
-        "A magnitude 7.1 earthquake occurred east of Hokkaido, Japan."
+        "Disease outbreak news regarding Nipah virus infection in India.",
+        "Disease outbreak news regarding Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo."
       ]
     },
-    "generated_at": "2026-12-19T05:25:04Z"
+    "generated_at": "2026-12-19T21:27:51Z"
   },
-  "updated_at": "2026-12-19T12:27:21Z",
+  "updated_at": "2026-12-19T21:27:51Z",
   "version": 1
 }
