@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T05:25:04Z",
+  "generated_at": "2026-12-19T12:27:21Z",
   "global_score": 46,
   "band": {
     "key": "high",
@@ -11,11 +11,11 @@
     "color": "orange"
   },
   "formula": {
-    "base": 46.48,
+    "base": 45.65,
     "boost": 0.0,
     "cross_confirmed": false,
-    "max1": 66.0,
-    "max2": 57.5,
+    "max1": 63.8,
+    "max2": 57.6,
     "max1_pillar": "geo"
   },
   "pillars": {
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 66.0,
+      "score": 63.8,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -185,7 +185,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
           "severity": 85.0,
-          "score": 45.6,
+          "score": 43.5,
           "countries": [
             "palestine",
             "israel"
@@ -221,7 +221,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
           "severity": 85.0,
-          "score": 45.6,
+          "score": 43.5,
           "countries": [
             "iran"
           ],
@@ -263,7 +263,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
           "severity": 85.0,
-          "score": 43.4,
+          "score": 41.4,
           "countries": [
             "iran",
             "israel"
@@ -299,7 +299,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
           "severity": 85.0,
-          "score": 41.3,
+          "score": 39.4,
           "countries": [
             "iraq"
           ],
@@ -334,7 +334,7 @@
           "category_en": "Attack on energy infrastructure",
           "title": "Ukraine : Attacks on Energy Infrastructure Threaten Essential Services",
           "severity": 75.0,
-          "score": 38.3,
+          "score": 36.5,
           "countries": [
             "ukraine"
           ],
@@ -367,7 +367,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 86,
+          "value": 89,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -377,7 +377,7 @@
           "key": "new_events",
           "label_th": "เหตุการณ์ใหม่รอบนี้",
           "label_en": "New events this run",
-          "value": 2,
+          "value": 0,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -387,18 +387,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 165,
+          "value": 83,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 7 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 7 event clusters"
+          "hint": "ยุบรวมเหลือ 6 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 6 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 31.4,
+      "score": 30.9,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -413,8 +413,8 @@
           "category_th": "อุทกภัย",
           "category_en": "Flood",
           "title": "Green flood alert in Israel",
-          "severity": 2.7,
-          "score": 2.7,
+          "severity": 2.6,
+          "score": 2.6,
           "countries": [
             "Israel"
           ],
@@ -439,43 +439,7 @@
           "is_local": false,
           "location": "Israel (ห่างคลองสุเอซ ~247 กม.)",
           "location_en": "Israel (~247 km from Suez Canal)",
-          "raw_score": 2.7
-        },
-        {
-          "id": "gdacs:FL1104325",
-          "pillar": "nat",
-          "category": "gdacs_fl",
-          "category_th": "อุทกภัย",
-          "category_en": "Flood",
-          "title": "Green flood alert in Ecuador, Indonesia",
-          "severity": 2.7,
-          "score": 2.7,
-          "countries": [
-            "Ecuador",
-            "Indonesia"
-          ],
-          "sources": [
-            "GDACS"
-          ],
-          "article_count": 1,
-          "links": [
-            "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325"
-          ],
-          "refs": [
-            {
-              "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
-              "source": "GDACS"
-            }
-          ],
-          "link_sources": [
-            "GDACS"
-          ],
-          "first_seen": "2026-12-18T11:35:45Z",
-          "last_seen": "2026-12-18T11:35:45Z",
-          "is_local": false,
-          "location": "Ecuador, Indonesia (ห่างช่องแคบมะละกา ~183 กม.)",
-          "location_en": "Ecuador, Indonesia (~183 km from Strait of Malacca)",
-          "raw_score": 2.7
+          "raw_score": 2.6
         }
       ],
       "metrics": [
@@ -503,7 +467,7 @@
           "key": "near_hubs",
           "label_th": "ใกล้จุดยุทธศาสตร์โลก",
           "label_en": "Near global strategic hubs",
-          "value": 2,
+          "value": 1,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -513,7 +477,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 207,
+          "value": 216,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -524,7 +488,7 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 57.5,
+      "score": 57.6,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -561,7 +525,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-15T14:06:38Z",
-          "last_seen": "2026-12-19T05:25:04Z",
+          "last_seen": "2026-12-19T12:27:21Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -573,7 +537,7 @@
           "category": "outbreak",
           "category_th": "การระบาดของโรค",
           "category_en": "Disease outbreak",
-          "title": "Disease Outbreak News: Mpox clade Ia, Germany",
+          "title": "Disease Outbreak News: Mpox clade Ia-Germany",
           "severity": 25.0,
           "score": 25.0,
           "countries": [
@@ -596,7 +560,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-19T05:25:04Z",
+          "last_seen": "2026-12-19T12:27:21Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -633,7 +597,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-19T05:25:04Z",
+          "last_seen": "2026-12-19T12:27:21Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -647,7 +611,7 @@
           "category_en": "Actual cyber incident",
           "title": "PM : Source of cyberattacks hard to track",
           "severity": 40.0,
-          "score": 24.0,
+          "score": 22.9,
           "countries": [],
           "sources": [
             "thestar.com.my"
@@ -680,7 +644,7 @@
           "category_en": "Actual cyber incident",
           "title": "Crypto Hackers Set a Record for the Amount of Cryptocurrency Stolen in a Year — Reuters - UA.NEWS",
           "severity": 40.0,
-          "score": 24.0,
+          "score": 22.9,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -745,8 +709,8 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 66.0,
-      "contribution": 23.1,
+      "score": 63.8,
+      "contribution": 22.3,
       "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
       "headline_en": "Shipping chokepoint threat: Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade"
     },
@@ -763,7 +727,7 @@
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 57.5,
+      "score": 57.6,
       "contribution": 8.6,
       "headline": "โรคติดต่อร้ายแรง: Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025",
       "headline_en": "High-consequence disease: Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025"
@@ -904,11 +868,48 @@
       "Outbreak news regarding Ebola disease caused by the Bundibugyo virus in the Democratic Republic of the Congo.",
       "A magnitude 7.1 earthquake occurred east of Hokkaido, Japan."
     ],
-    "source": "gemini",
+    "source": "gemini_cached",
     "model": "gemini-2.5-flash",
     "generated_at": "2026-12-19T05:25:04Z"
   },
   "local_events": [
+    {
+      "id": "bio_infra:high_consequence:e074138d45",
+      "pillar": "bio_infra",
+      "category": "high_consequence",
+      "category_th": "โรคติดต่อร้ายแรง",
+      "category_en": "High-consequence disease",
+      "title": "Disease Outbreak News: Nipah virus infection-India",
+      "severity": 45.0,
+      "score": 25.0,
+      "countries": [
+        "india"
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "WHO DON"
+      ],
+      "article_count": 1,
+      "links": [
+        "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634"
+      ],
+      "refs": [
+        {
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+          "source": "WHO DON"
+        }
+      ],
+      "link_sources": [
+        "WHO DON"
+      ],
+      "first_seen": "2026-12-07T08:29:36Z",
+      "last_seen": "2026-12-19T12:27:21Z",
+      "is_local": true,
+      "location": "อินเดีย",
+      "location_en": "India",
+      "raw_score": 45.0
+    },
     {
       "id": "bio_infra:high_consequence:6179c355b9",
       "pillar": "bio_infra",
@@ -940,44 +941,11 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-19T05:25:04Z",
+      "last_seen": "2026-12-19T12:27:21Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
       "raw_score": 45.0
-    },
-    {
-      "id": "usgs:us7000u727",
-      "pillar": "nat",
-      "category": "earthquake",
-      "category_th": "แผ่นดินไหว",
-      "category_en": "Earthquake",
-      "title": "M 7.1 - East of Hokkaido, Japan",
-      "severity": 31.3,
-      "score": 30,
-      "countries": [],
-      "sources": [
-        "USGS"
-      ],
-      "article_count": 1,
-      "links": [
-        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
-      ],
-      "refs": [
-        {
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-          "source": "USGS"
-        }
-      ],
-      "link_sources": [
-        "USGS"
-      ],
-      "first_seen": "2026-12-18T12:54:45Z",
-      "last_seen": "2026-12-18T12:54:45Z",
-      "is_local": true,
-      "location": "East of Hokkaido, Japan",
-      "location_en": "East of Hokkaido, Japan",
-      "raw_score": 31.3
     }
   ],
   "data_status": {
@@ -989,7 +957,7 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-19T05:25:06Z",
+        "fetched_at": "2026-12-19T12:27:23Z",
         "items": 5,
         "data_as_of": "2026-12-18",
         "error": null,
@@ -999,11 +967,11 @@
       {
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
-        "status": "ok",
-        "fetched_at": "2026-12-19T05:25:23Z",
-        "items": 74,
-        "data_as_of": "2026-12-19T01:00:00Z",
-        "error": null,
+        "status": "error",
+        "fetched_at": "2026-12-19T12:27:32Z",
+        "items": null,
+        "data_as_of": null,
+        "error": "HTTP 429",
         "note": null,
         "optional": true
       },
@@ -1011,9 +979,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-19T05:25:04Z",
+        "fetched_at": "2026-12-19T12:27:21Z",
         "items": 22,
-        "data_as_of": "2026-12-19T05:13:33Z",
+        "data_as_of": "2026-12-19T11:55:10Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1022,9 +990,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-19T05:25:04Z",
+        "fetched_at": "2026-12-19T12:27:21Z",
         "items": 25,
-        "data_as_of": "2026-12-19T04:57:37Z",
+        "data_as_of": "2026-12-19T12:10:09Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1033,9 +1001,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-19T05:25:04Z",
-        "items": 44,
-        "data_as_of": "2026-12-19T04:48:27Z",
+        "fetched_at": "2026-12-19T12:27:22Z",
+        "items": 36,
+        "data_as_of": "2026-12-19T08:19:14Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1044,7 +1012,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-19T05:25:04Z",
+        "fetched_at": "2026-12-19T12:27:21Z",
         "items": 1,
         "data_as_of": "2026-12-18T12:54:45Z",
         "error": null,
@@ -1055,9 +1023,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-19T05:25:07Z",
-        "items": 242,
-        "data_as_of": "2026-12-19T05:05:30Z",
+        "fetched_at": "2026-12-19T12:27:23Z",
+        "items": 251,
+        "data_as_of": "2026-12-19T12:22:00Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1066,9 +1034,9 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-19T05:25:04Z",
+        "fetched_at": "2026-12-19T12:27:21Z",
         "items": 20,
-        "data_as_of": "2026-12-18T19:00:00Z",
+        "data_as_of": "2026-12-19T19:00:00Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1077,7 +1045,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-19T05:25:04Z",
+        "fetched_at": "2026-12-19T12:27:21Z",
         "items": 30,
         "data_as_of": "2026-12-18T12:00:00Z",
         "error": null,
