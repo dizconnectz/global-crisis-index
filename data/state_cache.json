@@ -1,36 +1,47 @@
 {
   "active_events": {
     "geo": {
-      "geo:conflict:afa09db868": {
-        "id": "geo:conflict:afa09db868",
+      "geo:conflict:73ae71ea05": {
+        "id": "geo:conflict:73ae71ea05",
         "pillar": "geo",
         "category": "conflict",
         "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
         "category_en": "Armed conflict",
         "title": "Vance calls out hecklers as he's booed at conservative conference",
         "severity": 30.0,
-        "score": 18.0,
+        "score": 24.0,
         "countries": [
-          "united states"
+          "iran"
         ],
         "sources": [
-          "BBC World"
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "nypost.com",
+          "truthout.org",
+          "wfmz.com"
         ],
-        "article_count": 1,
+        "article_count": 2,
         "links": [
-          "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+          "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss"
         ],
         "refs": [
           {
             "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+            "source": "Al Jazeera"
           }
         ],
         "link_sources": [
-          "BBC World"
+          "BBC World",
+          "Al Jazeera"
         ],
-        "first_seen": "2026-12-20T12:33:40Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "first_seen": "2026-11-02T07:08:00Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -67,6 +78,272 @@
           "BBC World"
         ],
         "first_seen": "2026-12-19T21:27:51Z",
+        "last_seen": "2026-12-20T21:44:19Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:46eb8b3d43": {
+        "id": "geo:conflict:46eb8b3d43",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "palestine"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-20T21:44:19Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:73ae71ea05": {
+        "id": "geo:sanctions:73ae71ea05",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-20T21:44:19Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:6179c355b9": {
+        "id": "geo:conflict:6179c355b9",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "dr congo"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-20T21:44:19Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:a59ee23b9a": {
+        "id": "geo:conflict:a59ee23b9a",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+        "severity": 30.0,
+        "score": 24.0,
+        "countries": [
+          "russia",
+          "ukraine"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "abcnews.com",
+          "aol.co.uk",
+          "channelnewsasia.com",
+          "edp24.co.uk",
+          "freerepublic.com"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+          "https://news.google.com/rss/articles/CBMiigFBVV95cUxNck1DZnBKbW5JTnFfcE1VN09DVnBhVU54RzE3SEw5V0lNY1AxUzJfeXlLbTd2eGd2eEkzbTAtcEFSUTdOUXp4SFlJZzd5eUY1ZjB0blNiel9LclBTc2tHTHBKSjloXzdHQzVybHFGSlJmSVFhMHZCb3hCTE5EQ2RpLTRBNk1adFlLRHc?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNck1DZnBKbW5JTnFfcE1VN09DVnBhVU54RzE3SEw5V0lNY1AxUzJfeXlLbTd2eGd2eEkzbTAtcEFSUTdOUXp4SFlJZzd5eUY1ZjB0blNiel9LclBTc2tHTHBKSjloXzdHQzVybHFGSlJmSVFhMHZCb3hCTE5EQ2RpLTRBNk1adFlLRHc?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-12-20T21:44:19Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:b794b0d588": {
+        "id": "geo:conflict:b794b0d588",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+        "severity": 30.0,
+        "score": 22.8,
+        "countries": [
+          "south korea"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "Reuters (Google News)",
+          "halesowennews.co.uk",
+          "keighleynews.co.uk",
+          "ksat.com",
+          "mymotherlode.com",
+          "newsandstar.co.uk",
+          "nvdaily.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-19T05:25:04Z",
+        "last_seen": "2026-12-20T21:44:19Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:invasion:c4e7ac099d": {
+        "id": "geo:invasion:c4e7ac099d",
+        "pillar": "geo",
+        "category": "invasion",
+        "category_th": "การรุกรานหรือประกาศสงคราม",
+        "category_en": "Invasion or declaration of war",
+        "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+        "severity": 80.0,
+        "score": 48.0,
+        "countries": [
+          "cuba"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-20T05:15:18Z",
+        "last_seen": "2026-12-20T21:44:19Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:afa09db868": {
+        "id": "geo:conflict:afa09db868",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Vance calls out hecklers as he's booed at conservative conference",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "united states"
+        ],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-20T12:33:40Z",
         "last_seen": "2026-12-20T12:33:40Z",
         "is_local": false,
         "location": null,
@@ -170,46 +447,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-20T05:15:18Z",
-        "last_seen": "2026-12-20T12:33:40Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:73ae71ea05": {
-        "id": "geo:conflict:73ae71ea05",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "iran"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "nypost.com",
-          "truthout.org",
-          "wfmz.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-02T07:08:00Z",
         "last_seen": "2026-12-20T12:33:40Z",
         "is_local": false,
         "location": null,
@@ -322,41 +559,6 @@
         "link_sources": [
           "Al Jazeera",
           "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-20T05:15:18Z",
-        "last_seen": "2026-12-20T05:15:18Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:invasion:c4e7ac099d": {
-        "id": "geo:invasion:c4e7ac099d",
-        "pillar": "geo",
-        "category": "invasion",
-        "category_th": "การรุกรานหรือประกาศสงคราม",
-        "category_en": "Invasion or declaration of war",
-        "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
-        "severity": 80.0,
-        "score": 48.0,
-        "countries": [
-          "cuba"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
         ],
         "first_seen": "2026-12-20T05:15:18Z",
         "last_seen": "2026-12-20T05:15:18Z",
@@ -659,48 +861,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:b794b0d588": {
-        "id": "geo:conflict:b794b0d588",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-        "severity": 30.0,
-        "score": 28.6,
-        "countries": [
-          "south korea"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "Reuters (Google News)",
-          "halesowennews.co.uk",
-          "keighleynews.co.uk",
-          "ksat.com",
-          "mymotherlode.com",
-          "newsandstar.co.uk",
-          "nvdaily.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-19T12:27:21Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:conflict:b6a18e0a51": {
         "id": "geo:conflict:b6a18e0a51",
         "pillar": "geo",
@@ -738,41 +898,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:46eb8b3d43": {
-        "id": "geo:conflict:46eb8b3d43",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "palestine"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-19T12:27:21Z",
-        "last_seen": "2026-12-19T12:27:21Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:sanctions:62204bb407": {
         "id": "geo:sanctions:62204bb407",
         "pillar": "geo",
@@ -804,55 +929,6 @@
         ],
         "first_seen": "2026-12-19T12:27:21Z",
         "last_seen": "2026-12-19T12:27:21Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:a59ee23b9a": {
-        "id": "geo:conflict:a59ee23b9a",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "World News : Ukraine strike damages vital Crimean bridge ahead of holiday ceasefires",
-        "severity": 30.0,
-        "score": 24.0,
-        "countries": [
-          "ukraine",
-          "russia"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "abcnews.com",
-          "aol.co.uk",
-          "channelnewsasia.com",
-          "edp24.co.uk",
-          "freerepublic.com"
-        ],
-        "article_count": 3,
-        "links": [
-          "https://www.gdnonline.com:443/Details/1416277",
-          "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://www.gdnonline.com:443/Details/1416277",
-            "source": "gdnonline.com"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "gdnonline.com",
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-19T05:25:04Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3338,6 +3414,41 @@
       }
     },
     "bio_infra": {
+      "bio_infra:high_consequence:3ab9380fa2": {
+        "id": "bio_infra:high_consequence:3ab9380fa2",
+        "pillar": "bio_infra",
+        "category": "high_consequence",
+        "category_th": "โรคติดต่อร้ายแรง",
+        "category_en": "High-consequence disease",
+        "title": "Disease Outbreak News: Middle East respiratory syndrome (MERS) - China",
+        "severity": 45.0,
+        "score": 25.0,
+        "countries": [
+          "china"
+        ],
+        "sources": [
+          "WHO DON"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+        ],
+        "refs": [
+          {
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+            "source": "WHO DON"
+          }
+        ],
+        "link_sources": [
+          "WHO DON"
+        ],
+        "first_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-20T21:44:19Z",
+        "is_local": true,
+        "location": "จีน",
+        "location_en": "China",
+        "raw_score": 45.0
+      },
       "bio_infra:high_consequence:e074138d45": {
         "id": "bio_infra:high_consequence:e074138d45",
         "pillar": "bio_infra",
@@ -3369,7 +3480,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": true,
         "location": "อินเดีย",
         "location_en": "India",
@@ -3404,7 +3515,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3441,7 +3552,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3478,7 +3589,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -3513,7 +3624,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-15T14:06:38Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3546,7 +3657,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3579,7 +3690,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3612,7 +3723,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3645,7 +3756,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3678,7 +3789,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3711,7 +3822,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3744,7 +3855,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3777,7 +3888,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3810,7 +3921,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3843,7 +3954,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3876,7 +3987,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3909,7 +4020,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3942,7 +4053,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3975,7 +4086,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4008,7 +4119,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4041,7 +4152,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4074,7 +4185,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4107,7 +4218,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4140,7 +4251,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4173,7 +4284,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4206,7 +4317,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4239,7 +4350,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4272,7 +4383,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4305,7 +4416,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4338,7 +4449,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4371,7 +4482,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T12:33:40Z",
+        "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4853,58 +4964,25 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "bio_infra:cyber_incident:499c3612d2": {
-        "id": "bio_infra:cyber_incident:499c3612d2",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "Cyberattacks hit global companies from factory floors to IPO - The Business Standard",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDV1aG1WZnBOeWFxSHFTOGVkUEE5TUtmTzRpLW9HNXpNZkdFYndKRHNYczRpY0U0WWJoamZWaW4zRjJFOW40RFVNU2J3aTQ3YXJIVDA5TTktcmkxR0xjaFdUaW1XQTY2RTlKb0VNUTR6LVJHQm0ybmk0Ry1PYXY5N2RpNDNKbG5feDAtTUpnZnhEVE8w?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDV1aG1WZnBOeWFxSHFTOGVkUEE5TUtmTzRpLW9HNXpNZkdFYndKRHNYczRpY0U0WWJoamZWaW4zRjJFOW40RFVNU2J3aTQ3YXJIVDA5TTktcmkxR0xjaFdUaW1XQTY2RTlKb0VNUTR6LVJHQm0ybmk0Ry1PYXY5N2RpNDNKbG5feDAtTUpnZnhEVE8w?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-10T23:00:44Z",
-        "last_seen": "2026-12-10T23:00:44Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     }
   },
   "last_valid": {
     "econ": {
       "score": 28.0,
-      "as_of": "2026-12-20T12:33:40Z"
+      "as_of": "2026-12-20T21:44:19Z"
     },
     "geo": {
-      "score": 71.3,
-      "as_of": "2026-12-20T12:33:40Z"
+      "score": 71.4,
+      "as_of": "2026-12-20T21:44:19Z"
     },
     "nat": {
-      "score": 30.8,
-      "as_of": "2026-12-20T12:33:40Z"
+      "score": 30.7,
+      "as_of": "2026-12-20T21:44:19Z"
     },
     "bio_infra": {
       "score": 57.6,
-      "as_of": "2026-12-20T12:33:40Z"
+      "as_of": "2026-12-20T21:44:19Z"
     }
   },
   "econ_indicators": {
@@ -4913,7 +4991,7 @@
       "change_pct": -25.2,
       "drawdown_pct": -51.55,
       "last_date": "2026-12-18",
-      "as_of": "2026-12-20T12:33:40Z",
+      "as_of": "2026-12-20T21:44:19Z",
       "provider": "yfinance"
     },
     "brent": {
@@ -4921,7 +4999,7 @@
       "change_pct": 3.57,
       "drawdown_pct": -25.81,
       "last_date": "2026-12-18",
-      "as_of": "2026-12-20T12:33:40Z",
+      "as_of": "2026-12-20T21:44:19Z",
       "provider": "yfinance"
     },
     "gold": {
@@ -4929,7 +5007,7 @@
       "change_pct": -1.76,
       "drawdown_pct": -30.85,
       "last_date": "2026-12-18",
-      "as_of": "2026-12-20T12:33:40Z",
+      "as_of": "2026-12-20T21:44:19Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -4937,7 +5015,7 @@
       "change_pct": 3.33,
       "drawdown_pct": -6.62,
       "last_date": "2026-12-18",
-      "as_of": "2026-12-20T12:33:40Z",
+      "as_of": "2026-12-20T21:44:19Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -4945,7 +5023,7 @@
       "change_pct": 11.21,
       "drawdown_pct": -31.88,
       "last_date": "2026-12-18",
-      "as_of": "2026-12-20T12:33:40Z",
+      "as_of": "2026-12-20T21:44:19Z",
       "provider": "yfinance"
     }
   },
@@ -5093,6 +5171,6 @@
     },
     "generated_at": "2026-12-20T05:15:18Z"
   },
-  "updated_at": "2026-12-20T12:33:40Z",
+  "updated_at": "2026-12-20T21:44:19Z",
   "version": 1
 }
