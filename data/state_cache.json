@@ -1,6 +1,152 @@
 {
   "active_events": {
     "geo": {
+      "geo:missile_strike:8dfd5ff85f": {
+        "id": "geo:missile_strike:8dfd5ff85f",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+        "severity": 55.0,
+        "score": 33.0,
+        "countries": [
+          "saudi arabia",
+          "yemen"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "asiaone.com",
+          "bignewsnetwork.com",
+          "clickorlando.com",
+          "freemalaysiatoday.com",
+          "gulfnews.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-02T10:22:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:88176bf008": {
+        "id": "geo:sanctions:88176bf008",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "US Senate passes chip export controls amid Nvidia scandal",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-21T05:51:24Z",
+        "last_seen": "2026-12-21T05:51:24Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:73ae71ea05": {
+        "id": "geo:sanctions:73ae71ea05",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:46eb8b3d43": {
+        "id": "geo:conflict:46eb8b3d43",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "palestine"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-21T05:51:24Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
       "geo:conflict:73ae71ea05": {
         "id": "geo:conflict:73ae71ea05",
         "pillar": "geo",
@@ -78,76 +224,6 @@
           "BBC World"
         ],
         "first_seen": "2026-12-19T21:27:51Z",
-        "last_seen": "2026-12-20T21:44:19Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:46eb8b3d43": {
-        "id": "geo:conflict:46eb8b3d43",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "palestine"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-19T12:27:21Z",
-        "last_seen": "2026-12-20T21:44:19Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:73ae71ea05": {
-        "id": "geo:sanctions:73ae71ea05",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "iran"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-20T21:44:19Z",
         "last_seen": "2026-12-20T21:44:19Z",
         "is_local": false,
         "location": null,
@@ -707,49 +783,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-19T21:27:51Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:missile_strike:8dfd5ff85f": {
-        "id": "geo:missile_strike:8dfd5ff85f",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [
-          "saudi arabia",
-          "yemen"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "asiaone.com",
-          "bignewsnetwork.com",
-          "clickorlando.com",
-          "freemalaysiatoday.com",
-          "gulfnews.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T10:22:19Z",
         "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
@@ -3050,39 +3083,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:coup_unrest:c583ef60d4": {
-        "id": "geo:coup_unrest:c583ef60d4",
-        "pillar": "geo",
-        "category": "coup_unrest",
-        "category_th": "รัฐประหาร/ความไม่สงบทางการเมือง",
-        "category_en": "Coup / political unrest",
-        "title": "Maryland declares State of Emergency over cyberattacks",
-        "severity": 35.0,
-        "score": 21.0,
-        "countries": [],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-12T09:43:34Z",
-        "last_seen": "2026-12-12T09:43:34Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:sanctions:79469f8c52": {
         "id": "geo:sanctions:79469f8c52",
         "pillar": "geo",
@@ -3374,43 +3374,6 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "geo:missile_strike:6cfadecef8": {
-        "id": "geo:missile_strike:6cfadecef8",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "North Korea fires multiple short-range ballistic missiles",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [
-          "north korea",
-          "south korea",
-          "japan"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-09T11:38:48Z",
-        "last_seen": "2026-12-09T11:38:48Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     },
     "bio_infra": {
@@ -3443,7 +3406,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-20T21:44:19Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": true,
         "location": "จีน",
         "location_en": "China",
@@ -3480,7 +3443,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": true,
         "location": "อินเดีย",
         "location_en": "India",
@@ -3515,7 +3478,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3552,7 +3515,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3589,7 +3552,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -3624,7 +3587,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-15T14:06:38Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3657,7 +3620,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3690,7 +3653,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3723,7 +3686,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3756,7 +3719,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3789,7 +3752,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3822,7 +3785,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3855,7 +3818,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3888,7 +3851,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3921,7 +3884,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3954,7 +3917,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3987,7 +3950,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4020,7 +3983,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4053,7 +4016,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4086,7 +4049,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4119,7 +4082,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4152,7 +4115,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4185,7 +4148,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4218,7 +4181,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4251,7 +4214,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4284,7 +4247,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4317,7 +4280,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4350,7 +4313,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4383,7 +4346,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4416,7 +4379,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4449,7 +4412,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4482,7 +4445,42 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-21T05:51:24Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:cyber_incident:37fa1bf0b4": {
+        "id": "bio_infra:cyber_incident:37fa1bf0b4",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "Cyberattack targets Libya’s government websites, disrupts services",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "libya"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-21T05:51:24Z",
+        "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4969,20 +4967,20 @@
   },
   "last_valid": {
     "econ": {
-      "score": 28.0,
-      "as_of": "2026-12-20T21:44:19Z"
+      "score": 28.1,
+      "as_of": "2026-12-21T05:51:24Z"
     },
     "geo": {
-      "score": 71.4,
-      "as_of": "2026-12-20T21:44:19Z"
+      "score": 68.7,
+      "as_of": "2026-12-21T05:51:24Z"
     },
     "nat": {
       "score": 30.7,
-      "as_of": "2026-12-20T21:44:19Z"
+      "as_of": "2026-12-21T05:51:24Z"
     },
     "bio_infra": {
       "score": 57.6,
-      "as_of": "2026-12-20T21:44:19Z"
+      "as_of": "2026-12-21T05:51:24Z"
     }
   },
   "econ_indicators": {
@@ -4991,23 +4989,23 @@
       "change_pct": -25.2,
       "drawdown_pct": -51.55,
       "last_date": "2026-12-18",
-      "as_of": "2026-12-20T21:44:19Z",
+      "as_of": "2026-12-21T05:51:24Z",
       "provider": "yfinance"
     },
     "brent": {
-      "last": 87.80000305175781,
-      "change_pct": 3.57,
-      "drawdown_pct": -25.81,
-      "last_date": "2026-12-18",
-      "as_of": "2026-12-20T21:44:19Z",
+      "last": 88.05999755859375,
+      "change_pct": 3.87,
+      "drawdown_pct": -25.59,
+      "last_date": "2026-12-21",
+      "as_of": "2026-12-21T05:51:24Z",
       "provider": "yfinance"
     },
     "gold": {
-      "last": 3677.89990234375,
-      "change_pct": -1.76,
-      "drawdown_pct": -30.85,
-      "last_date": "2026-12-18",
-      "as_of": "2026-12-20T21:44:19Z",
+      "last": 3672.0,
+      "change_pct": -0.48,
+      "drawdown_pct": -30.96,
+      "last_date": "2026-12-21",
+      "as_of": "2026-12-21T05:51:24Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -5015,7 +5013,7 @@
       "change_pct": 3.33,
       "drawdown_pct": -6.62,
       "last_date": "2026-12-18",
-      "as_of": "2026-12-20T21:44:19Z",
+      "as_of": "2026-12-21T05:51:24Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -5023,7 +5021,7 @@
       "change_pct": 11.21,
       "drawdown_pct": -31.88,
       "last_date": "2026-12-18",
-      "as_of": "2026-12-20T21:44:19Z",
+      "as_of": "2026-12-21T05:51:24Z",
       "provider": "yfinance"
     }
   },
@@ -5171,6 +5169,6 @@
     },
     "generated_at": "2026-12-20T05:15:18Z"
   },
-  "updated_at": "2026-12-20T21:44:19Z",
+  "updated_at": "2026-12-21T05:51:24Z",
   "version": 1
 }

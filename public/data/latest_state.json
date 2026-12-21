@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T21:44:19Z",
-  "global_score": 49,
+  "generated_at": "2026-12-21T05:51:24Z",
+  "global_score": 47,
   "band": {
     "key": "high",
     "min": 46,
@@ -11,10 +11,10 @@
     "color": "orange"
   },
   "formula": {
-    "base": 48.04,
-    "boost": 0.63,
-    "cross_confirmed": true,
-    "max1": 71.4,
+    "base": 47.12,
+    "boost": 0.0,
+    "cross_confirmed": false,
+    "max1": 68.7,
     "max2": 57.6,
     "max1_pillar": "geo"
   },
@@ -22,12 +22,12 @@
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 28.0,
+      "score": 28.1,
       "weight": 0.35,
       "effective_weight": 0.35,
-      "status": "market_closed",
-      "status_th": "ตลาดปิดสุดสัปดาห์",
-      "status_en": "Market closed (weekend)",
+      "status": "ok",
+      "status_th": "ปกติ",
+      "status_en": "Normal",
       "note": null,
       "top_events": [],
       "metrics": [
@@ -45,21 +45,21 @@
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 87.8,
+          "value": 88.06,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
-          "hint": "+3.6% (5 วันทำการ)",
-          "hint_en": "+3.6% (5 trading days)"
+          "hint": "+3.9% (5 วันทำการ)",
+          "hint_en": "+3.9% (5 trading days)"
         },
         {
           "key": "gold",
           "label_th": "ทองคำ (Safe Haven)",
           "label_en": "Gold (safe haven)",
-          "value": 3677.9,
+          "value": 3672.0,
           "unit": "USD/ออนซ์",
           "unit_en": "USD/oz",
-          "hint": "-1.8% (5 วันทำการ)",
-          "hint_en": "-1.8% (5 trading days)"
+          "hint": "-0.5% (5 วันทำการ)",
+          "hint_en": "-0.5% (5 trading days)"
         },
         {
           "key": "spx",
@@ -95,7 +95,7 @@
           "change_pct": -25.2,
           "drawdown_pct": -51.55,
           "score": 19.6,
-          "status": "market_closed",
+          "status": "ok",
           "last_date": "2026-12-18",
           "provider": "yfinance"
         },
@@ -107,12 +107,12 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 87.8,
-          "change_pct": 3.57,
-          "drawdown_pct": -25.81,
-          "score": 27.4,
-          "status": "market_closed",
-          "last_date": "2026-12-18",
+          "value": 88.06,
+          "change_pct": 3.87,
+          "drawdown_pct": -25.59,
+          "score": 27.7,
+          "status": "ok",
+          "last_date": "2026-12-21",
           "provider": "yfinance"
         },
         {
@@ -123,12 +123,12 @@
           "unit_en": "USD/oz",
           "ticker": "GC=F",
           "weight": 0.1,
-          "value": 3677.9,
-          "change_pct": -1.76,
-          "drawdown_pct": -30.85,
+          "value": 3672.0,
+          "change_pct": -0.48,
+          "drawdown_pct": -30.96,
           "score": 5.0,
-          "status": "market_closed",
-          "last_date": "2026-12-18",
+          "status": "ok",
+          "last_date": "2026-12-21",
           "provider": "yfinance"
         },
         {
@@ -143,7 +143,7 @@
           "change_pct": 3.33,
           "drawdown_pct": -6.62,
           "score": 18.6,
-          "status": "market_closed",
+          "status": "ok",
           "last_date": "2026-12-18",
           "provider": "yfinance"
         },
@@ -159,7 +159,7 @@
           "change_pct": 11.21,
           "drawdown_pct": -31.88,
           "score": 73.8,
-          "status": "market_closed",
+          "status": "ok",
           "last_date": "2026-12-18",
           "provider": "yfinance"
         }
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 71.4,
+      "score": 68.7,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -185,7 +185,7 @@
           "category_en": "Great-power clash",
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
           "severity": 90.0,
-          "score": 54.0,
+          "score": 51.1,
           "countries": [
             "russia",
             "nato",
@@ -222,7 +222,7 @@
           "category_en": "Invasion or declaration of war",
           "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
           "severity": 80.0,
-          "score": 48.0,
+          "score": 45.4,
           "countries": [
             "cuba"
           ],
@@ -257,7 +257,7 @@
           "category_en": "Invasion or declaration of war",
           "title": "13 year old Iranian girl invades pitch to hug favourite player",
           "severity": 80.0,
-          "score": 42.9,
+          "score": 40.6,
           "countries": [
             "iran"
           ],
@@ -285,6 +285,49 @@
           "raw_score": null
         },
         {
+          "id": "geo:missile_strike:8dfd5ff85f",
+          "pillar": "geo",
+          "category": "missile_strike",
+          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+          "category_en": "Air / missile strikes",
+          "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+          "severity": 55.0,
+          "score": 33.0,
+          "countries": [
+            "saudi arabia",
+            "yemen"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "BBC World",
+            "Reuters (Google News)",
+            "asiaone.com",
+            "bignewsnetwork.com",
+            "clickorlando.com",
+            "freemalaysiatoday.com",
+            "gulfnews.com"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ],
+          "link_sources": [
+            "Al Jazeera"
+          ],
+          "first_seen": "2026-11-02T10:22:19Z",
+          "last_seen": "2026-12-21T05:51:24Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
           "id": "geo:chokepoint:0c5abc2fdb",
           "pillar": "geo",
           "category": "chokepoint",
@@ -292,7 +335,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
           "severity": 85.0,
-          "score": 34.7,
+          "score": 32.9,
           "countries": [
             "palestine",
             "israel"
@@ -319,48 +362,6 @@
           "location": null,
           "location_en": null,
           "raw_score": null
-        },
-        {
-          "id": "geo:chokepoint:73ae71ea05",
-          "pillar": "geo",
-          "category": "chokepoint",
-          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-          "category_en": "Shipping chokepoint threat",
-          "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-          "severity": 85.0,
-          "score": 34.7,
-          "countries": [
-            "iran"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "Reuters (Google News)",
-            "article.wn.com",
-            "bignewsnetwork.com",
-            "enca.com",
-            "euronews.com",
-            "hngn.com",
-            "jpost.com"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss"
-          ],
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
-              "source": "Al Jazeera"
-            }
-          ],
-          "link_sources": [
-            "Al Jazeera"
-          ],
-          "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-18T12:57:58Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
         }
       ],
       "metrics": [
@@ -368,7 +369,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 94,
+          "value": 93,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -388,11 +389,11 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 61,
+          "value": 69,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 8 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 8 event clusters"
+          "hint": "ยุบรวมเหลือ 4 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 4 event clusters"
         }
       ]
     },
@@ -414,8 +415,8 @@
           "category_th": "อุทกภัย",
           "category_en": "Flood",
           "title": "Green flood alert in Israel",
-          "severity": 2.1,
-          "score": 2.1,
+          "severity": 2.0,
+          "score": 2.0,
           "countries": [
             "Israel"
           ],
@@ -440,7 +441,7 @@
           "is_local": false,
           "location": "Israel (ห่างคลองสุเอซ ~247 กม.)",
           "location_en": "Israel (~247 km from Suez Canal)",
-          "raw_score": 2.1
+          "raw_score": 2.0
         }
       ],
       "metrics": [
@@ -478,7 +479,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 226,
+          "value": 197,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -526,7 +527,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-15T14:06:38Z",
-          "last_seen": "2026-12-20T21:44:19Z",
+          "last_seen": "2026-12-21T05:51:24Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -561,7 +562,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-20T21:44:19Z",
+          "last_seen": "2026-12-21T05:51:24Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -598,7 +599,42 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-20T21:44:19Z",
+          "last_seen": "2026-12-21T05:51:24Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "bio_infra:cyber_incident:37fa1bf0b4",
+          "pillar": "bio_infra",
+          "category": "cyber_incident",
+          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+          "category_en": "Actual cyber incident",
+          "title": "Cyberattack targets Libya’s government websites, disrupts services",
+          "severity": 40.0,
+          "score": 24.0,
+          "countries": [
+            "libya"
+          ],
+          "sources": [
+            "Al Jazeera"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ],
+          "link_sources": [
+            "Al Jazeera"
+          ],
+          "first_seen": "2026-12-21T05:51:24Z",
+          "last_seen": "2026-12-21T05:51:24Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -612,7 +648,7 @@
           "category_en": "Actual cyber incident",
           "title": "Cyberattack hits Australia’s Home Affairs Department",
           "severity": 40.0,
-          "score": 22.6,
+          "score": 21.3,
           "countries": [
             "australia"
           ],
@@ -639,39 +675,6 @@
           "location": null,
           "location_en": null,
           "raw_score": null
-        },
-        {
-          "id": "bio_infra:cyber_incident:c9185d2bab",
-          "pillar": "bio_infra",
-          "category": "cyber_incident",
-          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-          "category_en": "Actual cyber incident",
-          "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-          "severity": 40.0,
-          "score": 20.4,
-          "countries": [],
-          "sources": [
-            "Al Jazeera"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
-          ],
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-              "source": "Al Jazeera"
-            }
-          ],
-          "link_sources": [
-            "Al Jazeera"
-          ],
-          "first_seen": "2026-12-19T21:27:51Z",
-          "last_seen": "2026-12-19T21:27:51Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
         }
       ],
       "metrics": [
@@ -689,7 +692,7 @@
           "key": "cyber",
           "label_th": "เหตุการณ์ไซเบอร์/ระบบล่ม",
           "label_en": "Cyber incidents / outages",
-          "value": 13,
+          "value": 14,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -713,8 +716,8 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 71.4,
-      "contribution": 25.6,
+      "score": 68.7,
+      "contribution": 24.0,
       "headline": "การปะทะของมหาอำนาจ: Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "headline_en": "Great-power clash: Romania accuses Russia of attacking three cargo ships in Nato country's waters"
     },
@@ -722,7 +725,7 @@
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 28.0,
+      "score": 28.1,
       "contribution": 9.8,
       "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 148.74 USD",
       "headline_en": "SOXX semiconductor ETF 148.74 USD"
@@ -892,7 +895,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-20T21:44:19Z",
-      "last_seen": "2026-12-20T21:44:19Z",
+      "last_seen": "2026-12-21T05:51:24Z",
       "is_local": true,
       "location": "จีน",
       "location_en": "China",
@@ -929,7 +932,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-07T08:29:36Z",
-      "last_seen": "2026-12-20T21:44:19Z",
+      "last_seen": "2026-12-21T05:51:24Z",
       "is_local": true,
       "location": "อินเดีย",
       "location_en": "India",
@@ -966,7 +969,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-20T21:44:19Z",
+      "last_seen": "2026-12-21T05:51:24Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -979,7 +982,7 @@
       "category_th": "แผ่นดินไหว",
       "category_en": "Earthquake",
       "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
-      "severity": 38.3,
+      "severity": 36.3,
       "score": 30,
       "countries": [
         "Turkey"
@@ -1005,21 +1008,21 @@
       "is_local": true,
       "location": "Turkey",
       "location_en": "Turkey",
-      "raw_score": 38.3
+      "raw_score": 36.3
     }
   ],
   "data_status": {
-    "key": "market_closed",
-    "label_th": "ตลาดปิดสุดสัปดาห์",
-    "label_en": "Market closed (weekend)",
+    "key": "ok",
+    "label_th": "ปกติ",
+    "label_en": "Normal",
     "sources": [
       {
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-20T21:44:21Z",
+        "fetched_at": "2026-12-21T05:51:26Z",
         "items": 5,
-        "data_as_of": "2026-12-18",
+        "data_as_of": "2026-12-21",
         "error": null,
         "note": null,
         "optional": false
@@ -1028,7 +1031,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-20T21:44:29Z",
+        "fetched_at": "2026-12-21T05:51:36Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -1039,9 +1042,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-20T21:44:19Z",
+        "fetched_at": "2026-12-21T05:51:24Z",
         "items": 22,
-        "data_as_of": "2026-12-20T17:57:08Z",
+        "data_as_of": "2026-12-21T04:56:57Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1050,9 +1053,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-20T21:44:19Z",
+        "fetched_at": "2026-12-21T05:51:25Z",
         "items": 25,
-        "data_as_of": "2026-12-20T21:16:55Z",
+        "data_as_of": "2026-12-21T05:20:53Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1061,9 +1064,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-20T21:44:20Z",
-        "items": 14,
-        "data_as_of": "2026-12-20T20:45:30Z",
+        "fetched_at": "2026-12-21T05:51:25Z",
+        "items": 22,
+        "data_as_of": "2026-12-21T05:31:54Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1072,7 +1075,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-20T21:44:19Z",
+        "fetched_at": "2026-12-21T05:51:24Z",
         "items": 1,
         "data_as_of": "2026-12-18T12:54:45Z",
         "error": null,
@@ -1083,9 +1086,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-20T21:44:22Z",
-        "items": 267,
-        "data_as_of": "2026-12-20T21:16:04Z",
+        "fetched_at": "2026-12-21T05:51:28Z",
+        "items": 231,
+        "data_as_of": "2026-12-21T01:25:36Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1094,7 +1097,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-20T21:44:20Z",
+        "fetched_at": "2026-12-21T05:51:25Z",
         "items": 20,
         "data_as_of": "2026-12-20T16:27:18Z",
         "error": null,
@@ -1105,7 +1108,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-20T21:44:20Z",
+        "fetched_at": "2026-12-21T05:51:25Z",
         "items": 30,
         "data_as_of": "2026-12-18T12:00:00Z",
         "error": null,
