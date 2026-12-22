@@ -1,6 +1,82 @@
 {
   "active_events": {
     "geo": {
+      "geo:missile_strike:2ccc9c3da2": {
+        "id": "geo:missile_strike:2ccc9c3da2",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Iran blames US for deadly drone strike in Iraq",
+        "severity": 55.0,
+        "score": 44.0,
+        "countries": [
+          "iran",
+          "iraq"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:91316ece41": {
+        "id": "geo:conflict:91316ece41",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "US passes bill to ban prediction market bets on death and war",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-22T14:17:23Z",
+        "last_seen": "2026-12-22T14:17:23Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
       "geo:conflict:9e5ce5ed5f": {
         "id": "geo:conflict:9e5ce5ed5f",
         "pillar": "geo",
@@ -28,7 +104,117 @@
           "BBC World"
         ],
         "first_seen": "2026-12-22T00:46:04Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:73ae71ea05": {
+        "id": "geo:sanctions:73ae71ea05",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2026-12-22T14:17:23Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:0c5abc2fdb": {
+        "id": "geo:missile_strike:0c5abc2fdb",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Israeli drone strike kills three in central Gaza",
+        "severity": 55.0,
+        "score": 33.0,
+        "countries": [
+          "israel",
+          "palestine"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-13T04:37:55Z",
+        "last_seen": "2026-12-22T14:17:23Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:8dfd5ff85f": {
+        "id": "geo:conflict:8dfd5ff85f",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "yemen",
+          "saudi arabia"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-09T11:38:48Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -71,44 +257,6 @@
           "Reuters (Google News)"
         ],
         "first_seen": "2026-12-20T21:44:19Z",
-        "last_seen": "2026-12-22T00:46:04Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:missile_strike:2ccc9c3da2": {
-        "id": "geo:missile_strike:2ccc9c3da2",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Sirens sound as Kuwait comes under Iranian attack",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [
-          "iran",
-          "iraq",
-          "lebanon",
-          "united states"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 4,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-22T00:46:04Z",
         "last_seen": "2026-12-22T00:46:04Z",
         "is_local": false,
         "location": null,
@@ -515,41 +663,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-21T05:51:24Z",
-        "last_seen": "2026-12-21T05:51:24Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:73ae71ea05": {
-        "id": "geo:sanctions:73ae71ea05",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "iran"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-20T21:44:19Z",
         "last_seen": "2026-12-21T05:51:24Z",
         "is_local": false,
         "location": null,
@@ -1032,44 +1145,6 @@
         ],
         "first_seen": "2026-12-20T05:15:18Z",
         "last_seen": "2026-12-20T05:15:18Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:8dfd5ff85f": {
-        "id": "geo:conflict:8dfd5ff85f",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "yemen",
-          "saudi arabia"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-09T11:38:48Z",
-        "last_seen": "2026-12-19T21:27:51Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2790,39 +2865,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:cc02565f3a": {
-        "id": "geo:conflict:cc02565f3a",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "SAS soldier John Warburton killed in 1964 Radfan ambush",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [],
-        "sources": [
-          "eveshamjournal.co.uk"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.eveshamjournal.co.uk/news/26813997.sas-soldier-john-warburton-killed-1964-radfan-ambush/"
-        ],
-        "refs": [
-          {
-            "url": "https://www.eveshamjournal.co.uk/news/26813997.sas-soldier-john-warburton-killed-1964-radfan-ambush/",
-            "source": "eveshamjournal.co.uk"
-          }
-        ],
-        "link_sources": [
-          "eveshamjournal.co.uk"
-        ],
-        "first_seen": "2026-12-14T14:26:17Z",
-        "last_seen": "2026-12-14T14:26:17Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:missile_strike:ffd4002ff9": {
         "id": "geo:missile_strike:ffd4002ff9",
         "pillar": "geo",
@@ -2972,76 +3014,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:04aaf49312": {
-        "id": "geo:conflict:04aaf49312",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "EXCLUSIVE: Myanmar's military-backed government prepares new peace plan to engage rebels - Reuters",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "myanmar"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY0k2aTRyeWtUdWl5M251cGJlTkMteC1uVzMzdl9kUTQ5WklEN3gzYS1CMHI1TjNHejdmWm1ob0x6TjhURXhsaWkyWUZaaDdCTEhXYzM3ZUFRNEltSkp1TjhRZlRPRE14MWdRWllxOC1GTG1jdjhuQ081d2pkQ0I4bVNQcHBlb3VfenNESUlQbXREbUdUYTZsejYzR3VuTWtzSHA0bTAxWGdzMGlwZWlsWVhQZGEwck5TbkJjWFIwajRPaWRzckhR?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY0k2aTRyeWtUdWl5M251cGJlTkMteC1uVzMzdl9kUTQ5WklEN3gzYS1CMHI1TjNHejdmWm1ob0x6TjhURXhsaWkyWUZaaDdCTEhXYzM3ZUFRNEltSkp1TjhRZlRPRE14MWdRWllxOC1GTG1jdjhuQ081d2pkQ0I4bVNQcHBlb3VfenNESUlQbXREbUdUYTZsejYzR3VuTWtzSHA0bTAxWGdzMGlwZWlsWVhQZGEwck5TbkJjWFIwajRPaWRzckhR?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-14T14:26:17Z",
-        "last_seen": "2026-12-14T14:26:17Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:1000521c0f": {
-        "id": "geo:conflict:1000521c0f",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Syrian security force member killed in operation against Islamic State in Aleppo, SANA news agency reports - Reuters",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "syria"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbnVVZjVuVUlxNktrQ21iejRPWVZGbkphbjZYb2xhNmdBSjVYcFk0RzBUdlZic1NmSTBGYmNFcU5PNm54VU5MYlVuam1xM2EwWXc3MG9RRWV2cHBIajIyZHc5VDVNZmFkX0JyLURlaEpFZExTNWV6QzdDOG5mQUswbzU5Z2E2S3k5RHhldzc2Rmg2Q2hVQ1hOVVV3RWM0UTZiaHdhbGYwd01MTC1OM2VVRFY2bHVDRktObzY0akdhSGhoUnM3OWYw?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbnVVZjVuVUlxNktrQ21iejRPWVZGbkphbjZYb2xhNmdBSjVYcFk0RzBUdlZic1NmSTBGYmNFcU5PNm54VU5MYlVuam1xM2EwWXc3MG9RRWV2cHBIajIyZHc5VDVNZmFkX0JyLURlaEpFZExTNWV6QzdDOG5mQUswbzU5Z2E2S3k5RHhldzc2Rmg2Q2hVQ1hOVVV3RWM0UTZiaHdhbGYwd01MTC1OM2VVRFY2bHVDRktObzY0akdhSGhoUnM3OWYw?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-14T14:26:17Z",
-        "last_seen": "2026-12-14T14:26:17Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:missile_strike:ec285935b4": {
         "id": "geo:missile_strike:ec285935b4",
         "pillar": "geo",
@@ -3153,42 +3125,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:missile_strike:0c5abc2fdb": {
-        "id": "geo:missile_strike:0c5abc2fdb",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [
-          "palestine",
-          "israel"
-        ],
-        "sources": [
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-13T04:37:55Z",
-        "last_seen": "2026-12-13T21:53:08Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:energy_infra:8dfd5ff85f": {
         "id": "geo:energy_infra:8dfd5ff85f",
         "pillar": "geo",
@@ -3220,42 +3156,6 @@
         ],
         "first_seen": "2026-12-13T04:37:55Z",
         "last_seen": "2026-12-13T04:37:55Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:79469f8c52": {
-        "id": "geo:sanctions:79469f8c52",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "EU expected to lift sanctions on Venezuela's Rodriguez, sources say - Fresno Bee",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "european union",
-          "venezuela"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OekxicVlZN1NTUHdNa19qS3pXaTZrZ1VickRmempKbVBwNXRDTHJmWV9zU1c5MG9hTTUxSnpWaEtCQkdfVmJIa3podW1OQjBadjRPS1NtakpQLWJuLVNZa3RMQUlpRVJPSjZSRjdSNUt2Ml93MWt2RzVMRQ?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OekxicVlZN1NTUHdNa19qS3pXaTZrZ1VickRmempKbVBwNXRDTHJmWV9zU1c5MG9hTTUxSnpWaEtCQkdfVmJIa3podW1OQjBadjRPS1NtakpQLWJuLVNZa3RMQUlpRVJPSjZSRjdSNUt2Ml93MWt2RzVMRQ?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-11T15:20:26Z",
-        "last_seen": "2026-12-12T09:43:34Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3407,7 +3307,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-20T21:44:19Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": true,
         "location": "จีน",
         "location_en": "China",
@@ -3444,7 +3344,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": true,
         "location": "อินเดีย",
         "location_en": "India",
@@ -3479,7 +3379,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3516,7 +3416,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3553,7 +3453,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -3588,7 +3488,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-15T14:06:38Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3621,7 +3521,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3654,7 +3554,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3687,7 +3587,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3720,7 +3620,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3753,7 +3653,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3786,7 +3686,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3819,7 +3719,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3852,7 +3752,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3885,7 +3785,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3918,7 +3818,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3951,7 +3851,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3984,7 +3884,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4017,7 +3917,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4050,7 +3950,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4083,7 +3983,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4116,7 +4016,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4149,7 +4049,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4182,7 +4082,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4215,7 +4115,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4248,7 +4148,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4281,7 +4181,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4314,7 +4214,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4347,7 +4247,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4380,7 +4280,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4413,7 +4313,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4446,7 +4346,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4482,7 +4382,43 @@
           "BBC World"
         ],
         "first_seen": "2026-12-21T15:41:52Z",
-        "last_seen": "2026-12-22T00:46:04Z",
+        "last_seen": "2026-12-22T14:17:23Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:cyber_incident:75b298a477": {
+        "id": "bio_infra:cyber_incident:75b298a477",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "australia"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVuQm5zRTh2QUZRelJnZU8tUmp4b3d2bHRkZkxOd0pQUDc5YTNhWkctU1U4Z2g1YVF1U1Z6T21FN0xqX2xiejBvUVdZMjFwUnIyQTR1QjlLSTRpTzR1RXdFMGFiYm1rZThQUUpLVkljVl9KRjZDOHJMekFyelI2SWF3VTFtSDZyb2FHcWdScDFUZXRCVlRsWm8zNVRqckZlTDByR01HN0dkeG5BY3RZbzUxZl9WMGdXbjczRmxhY0ZCUQ?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVuQm5zRTh2QUZRelJnZU8tUmp4b3d2bHRkZkxOd0pQUDc5YTNhWkctU1U4Z2g1YVF1U1Z6T21FN0xqX2xiejBvUVdZMjFwUnIyQTR1QjlLSTRpTzR1RXdFMGFiYm1rZThQUUpLVkljVl9KRjZDOHJMekFyelI2SWF3VTFtSDZyb2FHcWdScDFUZXRCVlRsWm8zNVRqckZlTDByR01HN0dkeG5BY3RZbzUxZl9WMGdXbjczRmxhY0ZCUQ?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-09T11:38:48Z",
+        "last_seen": "2026-12-22T14:17:23Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4551,42 +4487,6 @@
         ],
         "first_seen": "2026-12-21T05:51:24Z",
         "last_seen": "2026-12-21T05:51:24Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:cyber_incident:75b298a477": {
-        "id": "bio_infra:cyber_incident:75b298a477",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "Cyberattack hits Australia’s Home Affairs Department",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "australia"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "Reuters (Google News)"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-09T11:38:48Z",
-        "last_seen": "2026-12-20T12:33:40Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4900,149 +4800,50 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "bio_infra:cyber_incident:c583ef60d4": {
-        "id": "bio_infra:cyber_incident:c583ef60d4",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "Maryland declares State of Emergency over cyberattacks",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-12T09:43:34Z",
-        "last_seen": "2026-12-12T09:43:34Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:cyber_incident:2aace5b5ed": {
-        "id": "bio_infra:cyber_incident:2aace5b5ed",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "Ryanair confirms data breach affecting 500,000 customers",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-12T09:43:34Z",
-        "last_seen": "2026-12-12T09:43:34Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:cyber_incident:4490ed8b75": {
-        "id": "bio_infra:cyber_incident:4490ed8b75",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "Czech ministry pulls services after serious cyberattack, but retains control of systems - Reuters",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-12T09:43:34Z",
-        "last_seen": "2026-12-12T09:43:34Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     }
   },
   "last_valid": {
     "econ": {
-      "score": 27.5,
-      "as_of": "2026-12-22T00:46:04Z"
+      "score": 33.3,
+      "as_of": "2026-12-22T14:17:23Z"
     },
     "geo": {
-      "score": 72.3,
-      "as_of": "2026-12-22T00:46:04Z"
+      "score": 68.2,
+      "as_of": "2026-12-22T14:17:23Z"
     },
     "nat": {
-      "score": 30.6,
-      "as_of": "2026-12-22T00:46:04Z"
+      "score": 30.0,
+      "as_of": "2026-12-22T14:17:23Z"
     },
     "bio_infra": {
       "score": 58.1,
-      "as_of": "2026-12-22T00:46:04Z"
+      "as_of": "2026-12-22T14:17:23Z"
     }
   },
   "econ_indicators": {
     "vix": {
-      "last": 17.0,
-      "change_pct": -30.92,
-      "drawdown_pct": -52.63,
-      "last_date": "2026-12-21",
-      "as_of": "2026-12-22T00:46:04Z",
+      "last": 17.739999771118164,
+      "change_pct": -30.16,
+      "drawdown_pct": -50.57,
+      "last_date": "2026-12-22",
+      "as_of": "2026-12-22T14:17:23Z",
       "provider": "yfinance"
     },
     "brent": {
-      "last": 88.70999908447266,
-      "change_pct": 4.64,
-      "drawdown_pct": -25.04,
-      "last_date": "2026-12-21",
-      "as_of": "2026-12-22T00:46:04Z",
+      "last": 91.36000061035156,
+      "change_pct": 9.85,
+      "drawdown_pct": -22.81,
+      "last_date": "2026-12-22",
+      "as_of": "2026-12-22T14:17:23Z",
       "provider": "yfinance"
     },
     "gold": {
-      "last": 3635.60009765625,
-      "change_pct": -1.46,
-      "drawdown_pct": -31.64,
-      "last_date": "2026-12-21",
-      "as_of": "2026-12-22T00:46:04Z",
+      "last": 3602.60009765625,
+      "change_pct": -3.62,
+      "drawdown_pct": -32.26,
+      "last_date": "2026-12-22",
+      "as_of": "2026-12-22T14:17:23Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -5050,7 +4851,7 @@
       "change_pct": 5.22,
       "drawdown_pct": -6.01,
       "last_date": "2026-12-21",
-      "as_of": "2026-12-22T00:46:04Z",
+      "as_of": "2026-12-22T14:17:23Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -5058,121 +4859,159 @@
       "change_pct": 14.04,
       "drawdown_pct": -32.43,
       "last_date": "2026-12-21",
-      "as_of": "2026-12-22T00:46:04Z",
+      "as_of": "2026-12-22T14:17:23Z",
       "provider": "yfinance"
     }
   },
   "ai": {
-    "source": "template",
-    "model": null,
-    "events_hash": "bcf04210919882ca",
+    "source": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 4,
+    "events_hash": "a6a46d7780290a63",
     "event_ids": [
       "bio_infra:high_consequence:38384a8522",
-      "gdacs:EQ1583419",
       "geo:chokepoint:73ae71ea05",
       "geo:chokepoint:75830bc53f",
       "geo:great_power:d48f9ad5c9",
       "geo:invasion:73ae71ea05",
       "geo:invasion:9094fd9299",
       "geo:invasion:c4e7ac099d",
-      "geo:missile_strike:2576c23d0e",
+      "geo:missile_strike:0c5abc2fdb",
       "geo:missile_strike:2ccc9c3da2"
     ],
-    "econ_score": 27.5,
+    "econ_score": 33.3,
     "summary": {
-      "executive_summary_th": "แรงกดดันหลักมาจากความขัดแย้งและภูมิรัฐศาสตร์ โดยเฉพาะการปะทะของมหาอำนาจเกี่ยวกับนาโต–รัสเซีย รองลงมาคือเศรษฐกิจ การเงิน และพลังงาน จากความเคลื่อนไหวของดัชนีเซมิคอนดักเตอร์ SOXX และน้ำมันดิบ Brent วิกฤตเริ่มลุกลามข้ามหมวด จึงมีตัวเร่งเชิงระบบเพิ่มเข้ามา",
+      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยเหตุการณ์ความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีด้วยโดรนในเส้นทางเดินเรือขนส่งน้ำมันสำคัญ เช่น ช่องแคบฮอร์มุซและทะเลดำ ควบคู่ไปกับการเพิ่มขึ้นของราคาน้ำมันดิบเบรนต์",
       "early_warnings_th": [
         {
-          "title": "การปะทะของมหาอำนาจ: นาโต–รัสเซีย",
+          "title": "ภัยคุกคามต่อการเดินเรือและพลังงานในช่องแคบฮอร์มุซ",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 สัปดาห์",
+          "evidence_summary": "มีรายงานเรือบรรน้ำมันถูกโจมตีหลายลำในช่องแคบฮอร์มุซ ขณะที่อิหร่านยังคงมีความท้าทายและเกิดวิกฤตพลังงานภายในประเทศ",
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+              "source": "Al Jazeera"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+              "source": "Al Jazeera"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "สถานการณ์ความตึงเครียดทางทหารรอบทะเลดำ",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-4 สัปดาห์",
+          "evidence_summary": "ชาติติดอาวุธ NATO ได้ส่งระบบต่อต้านโดรนไปยังโรมาเนียท่ามกลางการโจมตีด้วยโดรนของรัสเซียใส่เรือในทะเลดำ",
           "refs": [
             {
               "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ2tKSVNDLTNEZWpqYlk5LU5VX05YYTFJMUNBdi0zSnpzblNZRG8zaGFHTzU3b0dsOXlDVFhIUjh2UDg5VGlPNWM5bGU2Z0JyWF9jZjdpMUZrSmplS085RldZSE1mNDlld2xJaDB0bUt6cGRMME5yNnRqcW53RzdtVks2Um5wNDlRSTMwU1c1QnE0YnlNdDNNTDRWeXlYWWotdTFsMjdPa3NUM1VXTGt3SEpsdEZza1ZMMTBhNGJhZUQ0ajBjR045TXM3anY?oc=5",
               "source": "Reuters (Google News)"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+              "source": "Reuters (Google News)"
             }
-          ],
-          "evidence_summary": "พบรายงาน 1 ชิ้นจาก 2 แหล่งข่าว เช่น “NATO Allies Deploy Anti-Drone Systems to Romania Amid Russian Drone Strikes on Black Sea Ships - UNITED24 Media”"
+          ]
         },
         {
-          "title": "การปิด/คุกคามช่องแคบเดินเรือ: ฝรั่งเศส–ปาเลสไตน์/กาซา–อิสราเอล",
+          "title": "การแพร่ระบาดของโรคและการเฝ้าระวังด้านสาธารณสุขระดับโลก",
           "signal_strength": "ปานกลาง",
-          "timeframe": "1-4 สัปดาห์",
+          "timeframe": "1-3 เดือน",
+          "evidence_summary": "องค์การอนามัยโลก (WHO) และหน่วยงานที่เกี่ยวข้องรายงานการติดตามและระบาดวิทยาของโรคสำคัญ เช่น ฝีดาษวานร (Mpox) และไข้เหลือง",
           "refs": [
             {
-              "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-              "source": "Al Jazeera"
-            }
-          ],
-          "evidence_summary": "พบรายงาน 1 ชิ้นจาก 1 แหล่งข่าว เช่น “French FM enters Gaza, calls on Israel to lift blockade”"
-        },
-        {
-          "title": "การรุกรานหรือประกาศสงคราม: หลายพื้นที่",
-          "signal_strength": "ปานกลาง",
-          "timeframe": "1-4 สัปดาห์",
-          "refs": [
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+              "source": "WHO DON"
+            },
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+              "source": "WHO DON"
+            },
+            {
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+              "source": "WHO DON"
             }
-          ],
-          "evidence_summary": "พบรายงาน 1 ชิ้นจาก 1 แหล่งข่าว เช่น “Football match in Benin halted after swarm of bees invades pitch”"
+          ]
         }
       ],
       "local_notes_th": [
-        "โรคติดต่อร้ายแรง — จีน: Disease Outbreak News: Middle East respiratory syndrome (MERS) - China (น้ำหนักในดัชนีโลกถูกจำกัดไว้ที่ 25 คะแนนในหมวด)",
-        "โรคติดต่อร้ายแรง — อินเดีย: Disease Outbreak News: Nipah virus infection-India (น้ำหนักในดัชนีโลกถูกจำกัดไว้ที่ 25 คะแนนในหมวด)",
-        "โรคติดต่อร้ายแรง — คองโก: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (น้ำหนักในดัชนีโลกถูกจำกัดไว้ที่ 25 คะแนนในหมวด)",
-        "แผ่นดินไหว — Turkey: Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII). (น้ำหนักในดัชนีโลกถูกจำกัดไว้ที่ 30 คะแนนในหมวด)"
+        "รายงานข่าวระบุการเฝ้าระวังโรคทางเดินหายใจตะวันออกกลาง (MERS) ในประเทศจีน",
+        "มีรายงานข่าวเกี่ยวกับโรคติดเชื้อไวรัสนิปาห์ในประเทศอินเดีย",
+        "มีการติดตามสถานการณ์โรคติดเชื้อไวรัสอีโบลา สายพันธุ์บุนดิบูเกียว ในสาธารณรัฐประชาธิปไตยคองโก"
       ],
-      "executive_summary_en": "Pressure comes mainly from conflict & geopolitics, especially great-power clash involving NATO–Russia, followed by economy, finance & energy, driven by SOXX semiconductor ETF and Brent crude oil. The crisis is spreading across pillars, so the systemic booster is active.",
+      "executive_summary_en": "Global risk is currently driven by geopolitical conflicts and drone attacks on critical shipping routes and oil tankers in areas such as the Strait of Hormuz and the Black Sea, alongside rising Brent crude oil prices.",
       "early_warnings_en": [
         {
-          "title": "Great-power clash: NATO–Russia",
+          "title": "Shipping and Energy Threats in the Strait of Hormuz",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 weeks",
+          "evidence_summary": "Multiple oil tankers have been attacked in Hormuz while Iran remains defiant amidst domestic energy woes.",
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+              "source": "Al Jazeera"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+              "source": "Al Jazeera"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "Military Tensions Around the Black Sea",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-4 weeks",
+          "evidence_summary": "NATO allies have deployed anti-drone systems to Romania amid Russian drone strikes on ships in the Black Sea.",
           "refs": [
             {
               "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ2tKSVNDLTNEZWpqYlk5LU5VX05YYTFJMUNBdi0zSnpzblNZRG8zaGFHTzU3b0dsOXlDVFhIUjh2UDg5VGlPNWM5bGU2Z0JyWF9jZjdpMUZrSmplS085RldZSE1mNDlld2xJaDB0bUt6cGRMME5yNnRqcW53RzdtVks2Um5wNDlRSTMwU1c1QnE0YnlNdDNNTDRWeXlYWWotdTFsMjdPa3NUM1VXTGt3SEpsdEZza1ZMMTBhNGJhZUQ0ajBjR045TXM3anY?oc=5",
               "source": "Reuters (Google News)"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+              "source": "Reuters (Google News)"
             }
-          ],
-          "evidence_summary": "1 report(s) from 2 outlet(s), e.g. “NATO Allies Deploy Anti-Drone Systems to Romania Amid Russian Drone Strikes on Black Sea Ships - UNITED24 Media”"
+          ]
         },
         {
-          "title": "Shipping chokepoint threat: France–Palestine/Gaza–Israel",
+          "title": "Disease Outbreaks and Global Public Health Surveillance",
           "signal_strength": "ปานกลาง",
-          "timeframe": "1-4 weeks",
+          "timeframe": "1-3 months",
+          "evidence_summary": "The WHO and relevant authorities report global public health intelligence activities and disease outbreaks such as Mpox and yellow fever.",
           "refs": [
             {
-              "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-              "source": "Al Jazeera"
-            }
-          ],
-          "evidence_summary": "1 report(s) from 1 outlet(s), e.g. “French FM enters Gaza, calls on Israel to lift blockade”"
-        },
-        {
-          "title": "Invasion or declaration of war: multiple areas",
-          "signal_strength": "ปานกลาง",
-          "timeframe": "1-4 weeks",
-          "refs": [
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+              "source": "WHO DON"
+            },
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+              "source": "WHO DON"
+            },
+            {
+              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+              "source": "WHO DON"
             }
-          ],
-          "evidence_summary": "1 report(s) from 1 outlet(s), e.g. “Football match in Benin halted after swarm of bees invades pitch”"
+          ]
         }
       ],
       "local_notes_en": [
-        "High-consequence disease — China: Disease Outbreak News: Middle East respiratory syndrome (MERS) - China (weight in the global index capped at 25 points in its pillar)",
-        "High-consequence disease — India: Disease Outbreak News: Nipah virus infection-India (weight in the global index capped at 25 points in its pillar)",
-        "High-consequence disease — DR Congo: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (weight in the global index capped at 25 points in its pillar)",
-        "Earthquake — Turkey: Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII). (weight in the global index capped at 30 points in its pillar)"
+        "News reports indicate surveillance of Middle East respiratory syndrome (MERS) in China.",
+        "There are reports concerning Nipah virus infection in India.",
+        "The situation of Ebola disease caused by the Bundibugyo virus is being monitored in the Democratic Republic of the Congo."
       ]
     },
-    "generated_at": "2026-12-22T00:46:04Z"
+    "generated_at": "2026-12-22T14:17:23Z"
   },
-  "updated_at": "2026-12-22T00:46:04Z",
+  "updated_at": "2026-12-22T14:17:23Z",
   "version": 1
 }
