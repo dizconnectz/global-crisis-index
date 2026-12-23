@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T23:15:58Z",
-  "global_score": 48,
+  "generated_at": "2026-12-23T06:12:53Z",
+  "global_score": 46,
   "band": {
     "key": "high",
     "min": 46,
@@ -11,18 +11,18 @@
     "color": "orange"
   },
   "formula": {
-    "base": 48.28,
+    "base": 45.51,
     "boost": 0.0,
     "cross_confirmed": false,
-    "max1": 66.1,
-    "max2": 58.1,
+    "max1": 64.9,
+    "max2": 56.4,
     "max1_pillar": "geo"
   },
   "pillars": {
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 34.1,
+      "score": 28.1,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -35,51 +35,51 @@
           "key": "vix",
           "label_th": "ดัชนีความผันผวน VIX",
           "label_en": "VIX volatility index",
-          "value": 17.35,
+          "value": 17.0,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "-31.7% (5 วันทำการ)",
-          "hint_en": "-31.7% (5 trading days)"
+          "hint": "-30.9% (5 วันทำการ)",
+          "hint_en": "-30.9% (5 trading days)"
         },
         {
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 91.37,
+          "value": 90.55,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
-          "hint": "+9.9% (5 วันทำการ)",
-          "hint_en": "+9.9% (5 trading days)"
+          "hint": "+5.1% (5 วันทำการ)",
+          "hint_en": "+5.1% (5 trading days)"
         },
         {
           "key": "gold",
           "label_th": "ทองคำ (Safe Haven)",
           "label_en": "Gold (safe haven)",
-          "value": 3617.5,
+          "value": 3606.9,
           "unit": "USD/ออนซ์",
           "unit_en": "USD/oz",
-          "hint": "-3.2% (5 วันทำการ)",
-          "hint_en": "-3.2% (5 trading days)"
+          "hint": "-0.9% (5 วันทำการ)",
+          "hint_en": "-0.9% (5 trading days)"
         },
         {
           "key": "spx",
           "label_th": "ดัชนี S&P 500",
           "label_en": "S&P 500 index",
-          "value": 7318.07,
+          "value": 7349.16,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "+6.2% (5 วันทำการ)",
-          "hint_en": "+6.2% (5 trading days)"
+          "hint": "+5.2% (5 วันทำการ)",
+          "hint_en": "+5.2% (5 trading days)"
         },
         {
           "key": "soxx",
           "label_th": "ดัชนีเซมิคอนดักเตอร์ SOXX",
           "label_en": "SOXX semiconductor ETF",
-          "value": 140.61,
+          "value": 147.52,
           "unit": "USD",
           "unit_en": "USD",
-          "hint": "+9.5% (5 วันทำการ)",
-          "hint_en": "+9.5% (5 trading days)"
+          "hint": "+14.0% (5 วันทำการ)",
+          "hint_en": "+14.0% (5 trading days)"
         }
       ],
       "indicators": [
@@ -91,12 +91,12 @@
           "unit_en": "pts",
           "ticker": "^VIX",
           "weight": 0.3,
-          "value": 17.35,
-          "change_pct": -31.69,
-          "drawdown_pct": -51.66,
-          "score": 19.4,
+          "value": 17.0,
+          "change_pct": -30.92,
+          "drawdown_pct": -52.63,
+          "score": 18.0,
           "status": "ok",
-          "last_date": "2026-12-22",
+          "last_date": "2026-12-21",
           "provider": "yfinance"
         },
         {
@@ -107,12 +107,12 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 91.37,
-          "change_pct": 9.86,
-          "drawdown_pct": -22.8,
-          "score": 48.0,
+          "value": 90.55,
+          "change_pct": 5.07,
+          "drawdown_pct": -23.49,
+          "score": 30.7,
           "status": "ok",
-          "last_date": "2026-12-22",
+          "last_date": "2026-12-23",
           "provider": "yfinance"
         },
         {
@@ -123,12 +123,12 @@
           "unit_en": "USD/oz",
           "ticker": "GC=F",
           "weight": 0.1,
-          "value": 3617.5,
-          "change_pct": -3.23,
-          "drawdown_pct": -31.98,
+          "value": 3606.9,
+          "change_pct": -0.88,
+          "drawdown_pct": -32.18,
           "score": 5.0,
           "status": "ok",
-          "last_date": "2026-12-22",
+          "last_date": "2026-12-23",
           "provider": "yfinance"
         },
         {
@@ -139,12 +139,12 @@
           "unit_en": "pts",
           "ticker": "^GSPC",
           "weight": 0.2,
-          "value": 7318.07,
-          "change_pct": 6.16,
-          "drawdown_pct": -6.41,
-          "score": 17.8,
+          "value": 7349.16,
+          "change_pct": 5.22,
+          "drawdown_pct": -6.01,
+          "score": 16.3,
           "status": "ok",
-          "last_date": "2026-12-22",
+          "last_date": "2026-12-21",
           "provider": "yfinance"
         },
         {
@@ -155,12 +155,12 @@
           "unit_en": "USD",
           "ticker": "SOXX",
           "weight": 0.15,
-          "value": 140.61,
-          "change_pct": 9.51,
-          "drawdown_pct": -35.6,
-          "score": 81.2,
+          "value": 147.52,
+          "change_pct": 14.04,
+          "drawdown_pct": -32.43,
+          "score": 74.9,
           "status": "ok",
-          "last_date": "2026-12-22",
+          "last_date": "2026-12-21",
           "provider": "yfinance"
         }
       ],
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 66.1,
+      "score": 64.9,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -185,7 +185,7 @@
           "category_en": "Great-power clash",
           "title": "NATO Allies Deploy Anti-Drone Systems to Romania Amid Russian Drone Strikes on Black Sea Ships - UNITED24 Media",
           "severity": 90.0,
-          "score": 46.4,
+          "score": 44.2,
           "countries": [
             "nato",
             "russia"
@@ -209,6 +209,55 @@
           ],
           "first_seen": "2026-12-19T21:27:51Z",
           "last_seen": "2026-12-22T00:46:04Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "geo:missile_strike:a59ee23b9a",
+          "pillar": "geo",
+          "category": "missile_strike",
+          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+          "category_en": "Air / missile strikes",
+          "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+          "severity": 55.0,
+          "score": 44.0,
+          "countries": [
+            "russia",
+            "ukraine"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "BBC World",
+            "Reuters (Google News)",
+            "dailyadvance.com",
+            "durangoherald.com",
+            "moneycontrol.com",
+            "news.az",
+            "timesofindia.indiatimes.com"
+          ],
+          "article_count": 3,
+          "links": [
+            "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+            "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ],
+          "link_sources": [
+            "BBC World",
+            "Al Jazeera"
+          ],
+          "first_seen": "2026-11-02T06:11:14Z",
+          "last_seen": "2026-12-23T06:12:53Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -257,7 +306,7 @@
             "Al Jazeera"
           ],
           "first_seen": "2026-11-02T10:22:19Z",
-          "last_seen": "2026-12-22T23:15:58Z",
+          "last_seen": "2026-12-23T06:12:53Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -271,7 +320,7 @@
           "category_en": "Air / missile strikes",
           "title": "Iran blames US for deadly drone strike in Iraq",
           "severity": 55.0,
-          "score": 41.4,
+          "score": 39.5,
           "countries": [
             "iran",
             "iraq"
@@ -294,7 +343,7 @@
             "BBC World"
           ],
           "first_seen": "2026-12-22T00:46:04Z",
-          "last_seen": "2026-12-22T23:15:58Z",
+          "last_seen": "2026-12-23T06:12:53Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -308,7 +357,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "French FM enters Gaza, calls on Israel to lift blockade",
           "severity": 85.0,
-          "score": 41.2,
+          "score": 39.3,
           "countries": [
             "france",
             "palestine",
@@ -336,48 +385,6 @@
           "location": null,
           "location_en": null,
           "raw_score": null
-        },
-        {
-          "id": "geo:chokepoint:73ae71ea05",
-          "pillar": "geo",
-          "category": "chokepoint",
-          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-          "category_en": "Shipping chokepoint threat",
-          "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-          "severity": 85.0,
-          "score": 41.2,
-          "countries": [
-            "iran"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "Reuters (Google News)",
-            "article.wn.com",
-            "bignewsnetwork.com",
-            "enca.com",
-            "euronews.com",
-            "hngn.com",
-            "jpost.com"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
-          ],
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-              "source": "Al Jazeera"
-            }
-          ],
-          "link_sources": [
-            "Al Jazeera"
-          ],
-          "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-21T15:41:52Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
         }
       ],
       "metrics": [
@@ -385,7 +392,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 91,
+          "value": 92,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -405,11 +412,11 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 88,
+          "value": 93,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 8 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 8 event clusters"
+          "hint": "ยุบรวมเหลือ 7 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 7 event clusters"
         }
       ]
     },
@@ -459,7 +466,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 169,
+          "value": 137,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -470,13 +477,13 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 58.1,
+      "score": 56.4,
       "weight": 0.15,
       "effective_weight": 0.15,
-      "status": "ok",
-      "status_th": "ปกติ",
-      "status_en": "Normal",
-      "note": null,
+      "status": "partial",
+      "status_th": "ข้อมูลบางส่วนล่าช้า",
+      "status_en": "Some data delayed",
+      "note": "บางแหล่งข้อมูลไม่ตอบสนอง",
       "top_events": [
         {
           "id": "bio_infra:high_consequence:38384a8522",
@@ -486,7 +493,7 @@
           "category_en": "High-consequence disease",
           "title": "Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025",
           "severity": 45.0,
-          "score": 45.0,
+          "score": 42.9,
           "countries": [
             "sudan"
           ],
@@ -543,7 +550,7 @@
             "BBC World"
           ],
           "first_seen": "2026-12-21T15:41:52Z",
-          "last_seen": "2026-12-22T23:15:58Z",
+          "last_seen": "2026-12-23T06:12:53Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -557,7 +564,7 @@
           "category_en": "Disease outbreak",
           "title": "Disease Outbreak News: Mpox clade Ia-Germany",
           "severity": 25.0,
-          "score": 25.0,
+          "score": 23.9,
           "countries": [
             "germany"
           ],
@@ -592,7 +599,7 @@
           "category_en": "Disease outbreak",
           "title": "Disease Outbreak News: Yellow fever - WHO African Region",
           "severity": 25.0,
-          "score": 25.0,
+          "score": 23.9,
           "countries": [
             "sahel",
             "south sudan",
@@ -629,7 +636,7 @@
           "category_en": "Actual cyber incident",
           "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks - Reuters",
           "severity": 40.0,
-          "score": 22.6,
+          "score": 21.5,
           "countries": [
             "australia"
           ],
@@ -697,8 +704,8 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 66.1,
-      "contribution": 23.1,
+      "score": 64.9,
+      "contribution": 22.7,
       "headline": "การปะทะของมหาอำนาจ: NATO Allies Deploy Anti-Drone Systems to Romania Amid Russian Drone Strikes on Black Sea Ships - UNITED24 Media",
       "headline_en": "Great-power clash: NATO Allies Deploy Anti-Drone Systems to Romania Amid Russian Drone Strikes on Black Sea Ships - UNITED24 Media"
     },
@@ -706,34 +713,50 @@
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 34.1,
-      "contribution": 11.9,
-      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 140.61 USD",
-      "headline_en": "SOXX semiconductor ETF 140.61 USD"
+      "score": 28.1,
+      "contribution": 9.8,
+      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 147.52 USD",
+      "headline_en": "SOXX semiconductor ETF 147.52 USD"
     },
     {
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 58.1,
-      "contribution": 8.7,
+      "score": 56.4,
+      "contribution": 8.5,
       "headline": "โรคติดต่อร้ายแรง: Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025",
       "headline_en": "High-consequence disease: Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025"
     }
   ],
   "summary": {
-    "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานด้านการขนส่งทางเรือ รวมถึงการโจมตีเรือในช่องแคบฮอร์มุสและทะเลดำ ท่ามกลางตลาดการเงินที่ราคาน้ำมันดิบเบรนต์ปรับตัวสูงขึ้น",
+    "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีด้วยโดรนและขีปนาวุธที่เพิ่มขึ้นทั่วโลก รวมถึงเหตุการณ์โจมตีเรือและเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซ ในขณะที่ตลาดการเงินแสดงความผันผวนโดยราคาน้ำมันดิบเบรนต์ปรับตัวสูงขึ้น",
     "early_warnings_th": [
       {
-        "title": "ความตึงเครียดและการโจมตีในเส้นทางเดินเรือและช่องแคบสำคัญ",
+        "title": "ความตึงเครียดด้านภูมิรัฐศาสตร์และการโจมตีทางอากาศที่เพิ่มสูงขึ้น",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "มีรายงานการโจมตีเรือน้ำมันหลายลำในช่องแคบฮอร์มุส และนาโตส่งระบบต่อต้านโดรนไปยังโรมาเนียท่ามกลางการโจมตีเรือในทะเลดำ",
+        "evidence_summary": "นาโตส่งระบบต่อต้านโดรนไปยังโรมาเนียท่ามกลางการโจมตีด้วยโดรนของรัสเซียใส่เรือในทะเลดำ ขณะที่การโจมตีทางอากาศของรัสเซียในยูเครนทำให้มีผู้เสียชีวิตอย่างน้อยเจ็ดราย",
         "refs": [
           {
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ2tKSVNDLTNEZWpqYlk5LU5VX05YYTFJMUNBdi0zSnpzblNZRG8zaGFHTzU3b0dsOXlDVFhIUjh2UDg5VGlPNWM5bGU2Z0JyWF9jZjdpMUZrSmplS085RldZSE1mNDlld2xJaDB0bUt6cGRMME5yNnRqcW53RzdtVks2Um5wNDlRSTMwU1c1QnE0YnlNdDNNTDRWeXlYWWotdTFsMjdPa3NUM1VXTGt3SEpsdEZza1ZMMTBhNGJhZUQ0ajBjR045TXM3anY?oc=5",
             "source": "Reuters (Google News)"
           },
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ]
+      },
+      {
+        "title": "ภัยคุกคามต่อจุดยุทธศาสตร์การขนส่งและการโจมตีเรือในช่องแคบฮอร์มุซ",
+        "signal_strength": "เฝ้าระวัง",
+        "timeframe": "1-4 สัปดาห์",
+        "evidence_summary": "มีเรือและเรือบรรทุกน้ำมันถูกโจมตีเพิ่มเติมในช่องแคบฮอร์มุซ ส่งผลให้เกิดความเสียหายและจำนวนเรือที่ถูกโจมตีเพิ่มขึ้นอย่างต่อเนื่อง",
+        "refs": [
           {
             "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
             "source": "Al Jazeera"
@@ -745,43 +768,58 @@
         ]
       },
       {
-        "title": "ความขัดแย้งทางทหารและการโจมตีด้วยมิสไซล์หรือโดรนในภูมิภาคต่างๆ",
+        "title": "การระบาดของโรคและการติดตามด้านสาธารณสุขระดับโลก",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "เหตุการณ์การโจมตีด้วยโดรนและมิสไซล์ทำให้มีผู้เสียชีวิตในเยเมน อิรัก และฉนวนกาซา ประกอบกับการเผชิญหน้าของมหาอำนาจ",
+        "evidence_summary": "องค์การอนามัยโลกได้เผยแพร่ข่าวการระบาดของโรคและการดำเนินกิจกรรมข่าวกรองด้านสาธารณสุขระดับโลก รวมถึงการระบาดของโรคฝีดาษวานร (Mpox) และไข้เหลือง",
         "refs": [
           {
-            "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+            "source": "WHO DON"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-            "source": "Al Jazeera"
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+            "source": "WHO DON"
           },
           {
-            "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+            "source": "WHO DON"
           }
         ]
       }
     ],
     "local_notes_th": [
-      "มีการเผยแพร่ข่าวการระบาดของโรค MERS ในประเทศจีน",
-      "มีรายงานการติดเชื้อไวรัส Nipah ในประเทศอินเดีย",
-      "พบรายงานโรคอีโบลาที่เกิดจากเชื้อไวรัส Bundibugyo ในสาธารณรัฐประชาธิปไตยคองโก"
+      "การระบาดของโรคทางเดินหายใจตะวันออกกลาง (MERS) ในประเทศจีน",
+      "การติดเชื้อไวรัสนิปาห์ (Nipah virus) ในประเทศอินเดีย"
     ],
-    "executive_summary_en": "Current global risk is driven by geopolitical conflicts and attacks on shipping infrastructure, including vessel strikes in the Hormuz strait and Black Sea, amid financial markets seeing rising Brent crude oil prices.",
+    "executive_summary_en": "Global risk is currently driven by escalating geopolitical conflicts and drone and missile strikes worldwide, including attacks on ships and oil tankers in the Hormuz strait, while financial markets reflect volatility with rising Brent crude oil prices.",
     "early_warnings_en": [
       {
-        "title": "Tensions and Attacks on Shipping Lanes and Key Chokepoints",
+        "title": "Escalating Geopolitical Tensions and Airstrikes",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-4 weeks",
-        "evidence_summary": "Reports noted multiple oil tankers hit in Hormuz and NATO deploying anti-drone systems to Romania amid drone strikes on Black Sea ships.",
+        "evidence_summary": "NATO allies deployed anti-drone systems to Romania amid Russian drone strikes on Black Sea ships, while Russian air strikes killed at least seven in Ukraine.",
         "refs": [
           {
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ2tKSVNDLTNEZWpqYlk5LU5VX05YYTFJMUNBdi0zSnpzblNZRG8zaGFHTzU3b0dsOXlDVFhIUjh2UDg5VGlPNWM5bGU2Z0JyWF9jZjdpMUZrSmplS085RldZSE1mNDlld2xJaDB0bUt6cGRMME5yNnRqcW53RzdtVks2Um5wNDlRSTMwU1c1QnE0YnlNdDNNTDRWeXlYWWotdTFsMjdPa3NUM1VXTGt3SEpsdEZza1ZMMTBhNGJhZUQ0ajBjR045TXM3anY?oc=5",
             "source": "Reuters (Google News)"
           },
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ]
+      },
+      {
+        "title": "Shipping Chokepoint Threats and Attacks in Hormuz",
+        "signal_strength": "เฝ้าระวัง",
+        "timeframe": "1-4 weeks",
+        "evidence_summary": "Additional ships and oil tankers were attacked in Hormuz as tensions persisted in the shipping chokepoint.",
+        "refs": [
           {
             "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
             "source": "Al Jazeera"
@@ -793,34 +831,33 @@
         ]
       },
       {
-        "title": "Military Conflicts and Missile or Drone Strikes Across Regions",
+        "title": "Disease Outbreaks and Global Public Health Monitoring",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-3 months",
-        "evidence_summary": "Drone and missile strike incidents caused casualties in Yemen, Iraq, and Gaza, alongside ongoing great-power frictions.",
+        "evidence_summary": "The WHO released disease outbreak news regarding global public health intelligence activities, including Mpox and yellow fever cases.",
         "refs": [
           {
-            "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+            "source": "WHO DON"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-            "source": "Al Jazeera"
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+            "source": "WHO DON"
           },
           {
-            "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+            "source": "WHO DON"
           }
         ]
       }
     ],
     "local_notes_en": [
-      "Disease outbreak news reported Middle East respiratory syndrome (MERS) in China.",
-      "Nipah virus infection was reported in India.",
-      "Ebola disease caused by Bundibugyo virus was reported in the Democratic Republic of the Congo."
+      "Middle East respiratory syndrome (MERS) outbreak in China.",
+      "Nipah virus infection in India."
     ],
     "source": "gemini",
     "model": "gemini-2.5-flash",
-    "generated_at": "2026-12-22T23:15:58Z"
+    "generated_at": "2026-12-23T06:12:53Z"
   },
   "local_events": [
     {
@@ -831,7 +868,7 @@
       "category_en": "High-consequence disease",
       "title": "Disease Outbreak News: Middle East respiratory syndrome (MERS) - China",
       "severity": 45.0,
-      "score": 25.0,
+      "score": 23.9,
       "countries": [
         "china"
       ],
@@ -856,7 +893,7 @@
       "is_local": true,
       "location": "จีน",
       "location_en": "China",
-      "raw_score": 45.0
+      "raw_score": 42.9
     },
     {
       "id": "bio_infra:high_consequence:e074138d45",
@@ -866,7 +903,7 @@
       "category_en": "High-consequence disease",
       "title": "Disease Outbreak News: Nipah virus infection-India",
       "severity": 45.0,
-      "score": 25.0,
+      "score": 23.9,
       "countries": [
         "india"
       ],
@@ -893,58 +930,21 @@
       "is_local": true,
       "location": "อินเดีย",
       "location_en": "India",
-      "raw_score": 45.0
-    },
-    {
-      "id": "bio_infra:high_consequence:6179c355b9",
-      "pillar": "bio_infra",
-      "category": "high_consequence",
-      "category_th": "โรคติดต่อร้ายแรง",
-      "category_en": "High-consequence disease",
-      "title": "Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
-      "severity": 45.0,
-      "score": 25.0,
-      "countries": [
-        "dr congo"
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "WHO DON"
-      ],
-      "article_count": 1,
-      "links": [
-        "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
-      ],
-      "refs": [
-        {
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
-          "source": "WHO DON"
-        }
-      ],
-      "link_sources": [
-        "WHO DON"
-      ],
-      "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-22T23:15:58Z",
-      "is_local": true,
-      "location": "คองโก",
-      "location_en": "DR Congo",
-      "raw_score": 45.0
+      "raw_score": 42.9
     }
   ],
   "data_status": {
-    "key": "ok",
-    "label_th": "ปกติ",
-    "label_en": "Normal",
+    "key": "degraded",
+    "label_th": "ข้อมูลบางส่วนล่าช้า",
+    "label_en": "Some data delayed",
     "sources": [
       {
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-22T23:16:00Z",
+        "fetched_at": "2026-12-23T06:12:55Z",
         "items": 5,
-        "data_as_of": "2026-12-22",
+        "data_as_of": "2026-12-23",
         "error": null,
         "note": null,
         "optional": false
@@ -953,7 +953,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-22T23:16:12Z",
+        "fetched_at": "2026-12-23T06:13:07Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -964,9 +964,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-22T23:15:58Z",
-        "items": 30,
-        "data_as_of": "2026-12-22T22:17:03Z",
+        "fetched_at": "2026-12-23T06:12:53Z",
+        "items": 35,
+        "data_as_of": "2026-12-23T03:54:52Z",
         "error": null,
         "note": null,
         "optional": false
@@ -975,9 +975,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-22T23:15:59Z",
+        "fetched_at": "2026-12-23T06:12:53Z",
         "items": 25,
-        "data_as_of": "2026-12-22T22:36:31Z",
+        "data_as_of": "2026-12-23T05:32:08Z",
         "error": null,
         "note": null,
         "optional": false
@@ -986,9 +986,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-22T23:16:01Z",
+        "fetched_at": "2026-12-23T06:12:53Z",
         "items": 33,
-        "data_as_of": "2026-12-22T18:40:48Z",
+        "data_as_of": "2026-12-23T05:21:37Z",
         "error": null,
         "note": null,
         "optional": false
@@ -997,7 +997,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-22T23:15:58Z",
+        "fetched_at": "2026-12-23T06:12:53Z",
         "items": 1,
         "data_as_of": "2026-12-18T12:54:45Z",
         "error": null,
@@ -1008,9 +1008,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-22T23:16:01Z",
-        "items": 209,
-        "data_as_of": "2026-12-22T20:19:48Z",
+        "fetched_at": "2026-12-23T06:12:55Z",
+        "items": 166,
+        "data_as_of": "2026-12-23T00:27:13Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1018,11 +1018,11 @@
       {
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
-        "status": "ok",
-        "fetched_at": "2026-12-22T23:15:59Z",
-        "items": 20,
-        "data_as_of": "2026-12-20T16:27:18Z",
-        "error": null,
+        "status": "error",
+        "fetched_at": "2026-12-23T06:12:53Z",
+        "items": null,
+        "data_as_of": null,
+        "error": "not well-formed (invalid token): line 3, column 347",
         "note": null,
         "optional": false
       },
@@ -1030,7 +1030,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-22T23:15:59Z",
+        "fetched_at": "2026-12-23T06:12:53Z",
         "items": 30,
         "data_as_of": "2026-12-22T12:00:00Z",
         "error": null,
