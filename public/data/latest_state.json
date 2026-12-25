@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T06:21:53Z",
-  "global_score": 44,
+  "generated_at": "2026-12-25T18:47:55Z",
+  "global_score": 43,
   "band": {
     "key": "watch",
     "min": 21,
@@ -11,10 +11,10 @@
     "color": "yellow"
   },
   "formula": {
-    "base": 44.35,
-    "boost": 0.09,
-    "cross_confirmed": true,
-    "max1": 70.3,
+    "base": 42.62,
+    "boost": 0.0,
+    "cross_confirmed": false,
+    "max1": 69.0,
     "max2": 57.6,
     "max1_pillar": "geo"
   },
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 70.3,
+      "score": 69.0,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -183,7 +183,7 @@
           "category": "chokepoint",
           "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
           "category_en": "Shipping chokepoint threat",
-          "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+          "title": "How is Iran exporting oil despite the US naval blockade?",
           "severity": 85.0,
           "score": 51.0,
           "countries": [
@@ -201,11 +201,11 @@
           ],
           "article_count": 1,
           "links": [
-            "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
+            "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
           ],
           "refs": [
             {
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
               "source": "Al Jazeera"
             }
           ],
@@ -213,7 +213,7 @@
             "Al Jazeera"
           ],
           "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-25T06:21:53Z",
+          "last_seen": "2026-12-25T18:47:55Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -227,7 +227,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Is Lakshadweep Facing A Blockade ? Administration Responds To Priyanka Gandhi Claims In Lok Sabha",
           "severity": 85.0,
-          "score": 47.2,
+          "score": 43.4,
           "countries": [],
           "sources": [
             "oneindia.com"
@@ -260,7 +260,7 @@
           "category_en": "Air / missile strikes",
           "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
           "severity": 55.0,
-          "score": 46.7,
+          "score": 43.0,
           "countries": [
             "ukraine",
             "russia",
@@ -316,7 +316,7 @@
           "category_en": "Invasion or declaration of war",
           "title": "Peel police arrest man in Brampton home invasion , shooting – Winnipeg Free Press",
           "severity": 80.0,
-          "score": 44.4,
+          "score": 40.8,
           "countries": [],
           "sources": [
             "winnipegfreepress.com"
@@ -349,7 +349,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "UNICEF warns of worsening humanitarian crisis for Gaza children amid Israeli blockade",
           "severity": 85.0,
-          "score": 41.3,
+          "score": 38.0,
           "countries": [
             "palestine",
             "israel"
@@ -384,7 +384,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 100,
+          "value": 97,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -404,18 +404,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 81,
+          "value": 69,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 6 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 6 event clusters"
+          "hint": "ยุบรวมเหลือ 10 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 10 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 14.3,
+      "score": 5.8,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -428,7 +428,7 @@
           "key": "quakes",
           "label_th": "แผ่นดินไหว M6.0+ (7 วัน)",
           "label_en": "M6.0+ earthquakes (7 days)",
-          "value": 1,
+          "value": 0,
           "unit": "ครั้ง",
           "unit_en": "quakes",
           "hint": null,
@@ -458,7 +458,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 103,
+          "value": 95,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -506,7 +506,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-15T14:06:38Z",
-          "last_seen": "2026-12-25T06:21:53Z",
+          "last_seen": "2026-12-25T18:47:55Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -541,7 +541,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-25T06:21:53Z",
+          "last_seen": "2026-12-25T18:47:55Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -578,7 +578,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-25T06:21:53Z",
+          "last_seen": "2026-12-25T18:47:55Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -592,7 +592,7 @@
           "category_en": "Actual cyber incident",
           "title": "In call with Macron, Iranian president rejects cyberattack accusations",
           "severity": 40.0,
-          "score": 24.0,
+          "score": 22.1,
           "countries": [
             "iran",
             "france"
@@ -628,7 +628,7 @@
           "category_en": "Actual cyber incident",
           "title": "Cyberattack exposes personal data of 1.1 million in Singapore NHG Health breach - The Standard (HK)",
           "severity": 40.0,
-          "score": 23.8,
+          "score": 21.8,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -693,10 +693,10 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 70.3,
-      "contribution": 24.7,
-      "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-      "headline_en": "Shipping chokepoint threat: Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz"
+      "score": 69.0,
+      "contribution": 24.1,
+      "headline": "การปิด/คุกคามช่องแคบเดินเรือ: How is Iran exporting oil despite the US naval blockade?",
+      "headline_en": "Shipping chokepoint threat: How is Iran exporting oil despite the US naval blockade?"
     },
     {
       "pillar": "econ",
@@ -718,29 +718,29 @@
     }
   ],
   "summary": {
-    "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานด้านการเดินเรือและพลังงานในตะวันออกกลางและยุโรป ขณะที่ตลาดการเงินสะท้อนความผันผวนจากสถานการณ์ดังกล่าว",
+    "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานด้านพลังงานและเส้นทางเดินเรือในตะวันออกกลางและยุโรป ท่ามกลางความตึงเครียดทางการค้าระหว่างสหรัฐฯ และจีนเรื่องกฎระเบียบชิป",
     "early_warnings_th": [
       {
-        "title": "ความตึงเครียดด้านการเดินเรือและพลังงานในตะวันออกกลาง",
-        "signal_strength": "ปานกลาง",
+        "title": "การโจมตีเรือและสิ่งอำนวยความสะดวกด้านพลังงานในตะวันออกกลาง",
+        "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "มีรายงานการโจมตีเรือบรรทุกน้ำมันหลายลำนอกชายฝั่งอิรักและสหรัฐอาหรับเอมิเรตส์ รวมถึงการโจมตีเรือในช่องแคบฮอร์มุซ",
+        "evidence_summary": "มีรายงานการโจมตีเรือบรรทุกน้ำมันหลายลำนอกอิรักและสหรัฐอาหรับเอมิเรตส์ รวมถึงซาอุดีอาระเบียที่สามารถสกัดขีปนาวุธและโดรนได้",
         "refs": [
           {
             "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
             "source": "Reuters (Google News)"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+            "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
             "source": "Al Jazeera"
           }
         ]
       },
       {
-        "title": "สถานการณ์ความขัดแย้งและการปะทะทางอากาศในยุโรป",
+        "title": "ความตึงเครียดด้านความมั่นคงในยุโรปและสงครามรัสเซีย-ยูเครน",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "มีการบังคับใช้หยุดยิงคริสต์มาสระหว่างยูเครนและรัสเซียท่ามกลางการโจมตีทางอากาศก่อนหน้า และฟินแลนด์ยิงวัตถุปักหลักลอยฟ้าตกหลังข้ามชายแดน",
+        "evidence_summary": "ฟินแลนด์ยิงวัตถุป้องกันภัยทางอากาศที่ล้ำน่านฟ้าตก ขณะที่สงครามยูเครนยังคงดำเนินต่อไปแม้จะมีข้อตกลงหยุดยิงชั่วคราว",
         "refs": [
           {
             "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
@@ -757,50 +757,50 @@
         ]
       },
       {
-        "title": "การระบาดของโรคติดต่อสำคัญ",
-        "signal_strength": "ปานกลาง",
+        "title": "ความตึงเครียดทางการค้าและมาตรการควบคุมเทคโนโลยี",
+        "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "องค์การอนามัยโลกรายงานข่าวการระบาดของโรคและกิจกรรมข่าวกรองสาธารณสุขทั่วโลก รวมถึงพบการระบาดของโรคฝีดาษวานร (Mpox clade Ia) ในเยอรมนี",
+        "evidence_summary": "จีนได้ออกมาเตือนถึงความวุ่นวายทางเศรษฐกิจทั่วโลกจากกฎหมายชิปของสหรัฐฯ",
         "refs": [
           {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-            "source": "WHO DON"
+            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
           },
           {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-            "source": "WHO DON"
+            "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+            "source": "Al Jazeera"
           }
         ]
       }
     ],
     "local_notes_th": [
-      "การเฝ้าระวังโรคติดเชื้อไวรัส MERS ในประเทศจีน",
-      "การเฝ้าระวังการติดเชื้อไวรัสนิปาห์ในประเทศอินเดีย",
-      "การเฝ้าระวังโรคอีโบลาที่เกิดจากเชื้อไวรัส Bundibugyo ในสาธารณรัฐประชาธิปไตยคองโก"
+      "รายงานข่าวการระบาดของโรค MERS ในประเทศจีน",
+      "รายงานการติดเชื้อไวรัสนิปาห์ในประเทศอินเดีย",
+      "รายงานโรคอีโบลาที่เกิดจากไวรัส Bundibugyo ในสาธารณรัฐประชาธิปไตยคองโก"
     ],
-    "executive_summary_en": "Global risk is currently driven by geopolitical conflicts and attacks on shipping and energy infrastructure in the Middle East and Europe, while financial markets reflect volatility from these events.",
+    "executive_summary_en": "Global risk is currently driven by geopolitical conflicts and attacks on energy infrastructure and shipping chokepoints in the Middle East and Europe, amid US-China trade tensions over chip regulations.",
     "early_warnings_en": [
       {
-        "title": "Shipping and Energy Tensions in the Middle East",
-        "signal_strength": "ปานกลาง",
+        "title": "Attacks on tankers and energy sites in the Middle East",
+        "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-4 weeks",
-        "evidence_summary": "Several tankers were hit off Iraq and UAE, and two more ships were attacked in Hormuz.",
+        "evidence_summary": "Several tankers were hit off Iraq and UAE, and Saudi forces downed missiles and drones as Houthis claimed hits on energy sites.",
         "refs": [
           {
             "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
             "source": "Reuters (Google News)"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+            "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
             "source": "Al Jazeera"
           }
         ]
       },
       {
-        "title": "Conflict and Airstrike Dynamics in Europe",
+        "title": "European security tensions and the Russia-Ukraine war",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-3 months",
-        "evidence_summary": "A two-day Christmas ceasefire between Ukraine and Russia is in force after heavy bombardment, and Finland shot down an unmanned object crossing its eastern border.",
+        "evidence_summary": "Finland shot down an armed Russian cruise missile crossing its eastern border, while fighting and truces continued in Ukraine.",
         "refs": [
           {
             "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
@@ -817,30 +817,30 @@
         ]
       },
       {
-        "title": "High-Consequence Disease Outbreaks",
-        "signal_strength": "ปานกลาง",
+        "title": "Trade tensions and technology controls",
+        "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 months",
-        "evidence_summary": "WHO published disease outbreak news and global public health intelligence activities, including Mpox clade Ia in Germany.",
+        "evidence_summary": "China warned of global economic chaos over the US chip law.",
         "refs": [
           {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-            "source": "WHO DON"
+            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
           },
           {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-            "source": "WHO DON"
+            "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+            "source": "Al Jazeera"
           }
         ]
       }
     ],
     "local_notes_en": [
-      "Surveillance of Middle East respiratory syndrome (MERS) in China",
-      "Surveillance of Nipah virus infection in India",
-      "Surveillance of Ebola disease caused by Bundibugyo virus in DR Congo"
+      "Disease Outbreak News regarding MERS in China",
+      "Disease Outbreak News regarding Nipah virus infection in India",
+      "Disease Outbreak News regarding Ebola disease caused by Bundibugyo virus in DR Congo"
     ],
-    "source": "gemini_cached",
+    "source": "gemini",
     "model": "gemini-2.5-flash",
-    "generated_at": "2026-12-24T18:54:15Z"
+    "generated_at": "2026-12-25T18:47:55Z"
   },
   "local_events": [
     {
@@ -872,7 +872,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-20T21:44:19Z",
-      "last_seen": "2026-12-25T06:21:53Z",
+      "last_seen": "2026-12-25T18:47:55Z",
       "is_local": true,
       "location": "จีน",
       "location_en": "China",
@@ -909,7 +909,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-07T08:29:36Z",
-      "last_seen": "2026-12-25T06:21:53Z",
+      "last_seen": "2026-12-25T18:47:55Z",
       "is_local": true,
       "location": "อินเดีย",
       "location_en": "India",
@@ -946,7 +946,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-25T06:21:53Z",
+      "last_seen": "2026-12-25T18:47:55Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -962,7 +962,7 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-25T06:21:55Z",
+        "fetched_at": "2026-12-25T18:47:57Z",
         "items": 5,
         "data_as_of": "2026-12-24",
         "error": null,
@@ -973,7 +973,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-25T06:22:05Z",
+        "fetched_at": "2026-12-25T18:48:08Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -984,9 +984,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T06:21:53Z",
-        "items": 26,
-        "data_as_of": "2026-12-25T05:56:40Z",
+        "fetched_at": "2026-12-25T18:47:55Z",
+        "items": 28,
+        "data_as_of": "2026-12-25T17:30:13Z",
         "error": null,
         "note": null,
         "optional": false
@@ -995,9 +995,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T06:21:53Z",
+        "fetched_at": "2026-12-25T18:47:55Z",
         "items": 25,
-        "data_as_of": "2026-12-25T05:55:39Z",
+        "data_as_of": "2026-12-25T18:23:08Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1006,9 +1006,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T06:21:54Z",
-        "items": 30,
-        "data_as_of": "2026-12-25T04:54:35Z",
+        "fetched_at": "2026-12-25T18:47:56Z",
+        "items": 16,
+        "data_as_of": "2026-12-25T13:41:43Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1017,9 +1017,9 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-25T06:21:53Z",
-        "items": 1,
-        "data_as_of": "2026-12-18T12:54:45Z",
+        "fetched_at": "2026-12-25T18:47:55Z",
+        "items": 0,
+        "data_as_of": null,
         "error": null,
         "note": null,
         "optional": false
@@ -1028,9 +1028,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-25T06:21:55Z",
-        "items": 133,
-        "data_as_of": "2026-12-25T04:06:59Z",
+        "fetched_at": "2026-12-25T18:47:57Z",
+        "items": 136,
+        "data_as_of": "2026-12-25T16:06:27Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1039,7 +1039,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-25T06:21:53Z",
+        "fetched_at": "2026-12-25T18:47:55Z",
         "items": 20,
         "data_as_of": "2026-12-20T16:27:18Z",
         "error": null,
@@ -1050,7 +1050,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-25T06:21:53Z",
+        "fetched_at": "2026-12-25T18:47:55Z",
         "items": 30,
         "data_as_of": "2026-12-23T12:00:00Z",
         "error": null,
