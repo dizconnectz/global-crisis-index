@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T04:48:40Z",
+  "generated_at": "2026-12-25T04:52:02Z",
   "global_score": 44,
   "band": {
     "key": "watch",
@@ -213,7 +213,7 @@
             "Al Jazeera"
           ],
           "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-25T04:48:40Z",
+          "last_seen": "2026-12-25T04:52:02Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -404,11 +404,11 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 82,
+          "value": 89,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 5 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 5 event clusters"
+          "hint": "ยุบรวมเหลือ 6 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 6 event clusters"
         }
       ]
     },
@@ -506,7 +506,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-15T14:06:38Z",
-          "last_seen": "2026-12-25T04:48:40Z",
+          "last_seen": "2026-12-25T04:52:02Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -541,7 +541,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-25T04:48:40Z",
+          "last_seen": "2026-12-25T04:52:02Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -578,7 +578,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-25T04:48:40Z",
+          "last_seen": "2026-12-25T04:52:02Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -614,43 +614,40 @@
             "Al Jazeera"
           ],
           "first_seen": "2026-12-25T04:48:40Z",
-          "last_seen": "2026-12-25T04:48:40Z",
+          "last_seen": "2026-12-25T04:52:02Z",
           "is_local": false,
           "location": null,
           "location_en": null,
           "raw_score": null
         },
         {
-          "id": "bio_infra:high_consequence:3662c2795f",
+          "id": "bio_infra:cyber_incident:eebdebf1b8",
           "pillar": "bio_infra",
-          "category": "high_consequence",
-          "category_th": "โรคติดต่อร้ายแรง",
-          "category_en": "High-consequence disease",
-          "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-          "severity": 45.0,
-          "score": 19.7,
-          "countries": [
-            "india",
-            "pakistan"
-          ],
+          "category": "cyber_incident",
+          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+          "category_en": "Actual cyber incident",
+          "title": "Cyberattack exposes personal data of 1.1 million in Singapore NHG Health breach - The Standard (HK)",
+          "severity": 40.0,
+          "score": 24.0,
+          "countries": [],
           "sources": [
-            "BBC World"
+            "Reuters (Google News)"
           ],
           "article_count": 1,
           "links": [
-            "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss"
+            "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODRsUkdYYW9WUlpURzlYSUtvTXJBYmVzUWd4ZkFkRnd2ZHdQb1pSRUI2NUstY1ZQQWVyUEY2UmJ3TEhfbkNVNG9sbnE3XzZlT3RYa3FJZTdUaml5N3pzdkZ6cVBwQ0tzN0NjQy1ZRHp4XzVDczJpdGxWc0tnUUx3cUdZT3E3UDZ4WTJHTlVFRTRxaS1WMlVsMWdHcWNhLWY5VVc4MW90Q0FHenBlbG5vanA1OTZKWGVlSUktbWFrcEljZHhtUUZKNzRR?oc=5"
           ],
           "refs": [
             {
-              "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODRsUkdYYW9WUlpURzlYSUtvTXJBYmVzUWd4ZkFkRnd2ZHdQb1pSRUI2NUstY1ZQQWVyUEY2UmJ3TEhfbkNVNG9sbnE3XzZlT3RYa3FJZTdUaml5N3pzdkZ6cVBwQ0tzN0NjQy1ZRHp4XzVDczJpdGxWc0tnUUx3cUdZT3E3UDZ4WTJHTlVFRTRxaS1WMlVsMWdHcWNhLWY5VVc4MW90Q0FHenBlbG5vanA1OTZKWGVlSUktbWFrcEljZHhtUUZKNzRR?oc=5",
+              "source": "Reuters (Google News)"
             }
           ],
           "link_sources": [
-            "BBC World"
+            "Reuters (Google News)"
           ],
-          "first_seen": "2026-12-21T15:41:52Z",
-          "last_seen": "2026-12-23T06:12:53Z",
+          "first_seen": "2026-12-25T04:52:02Z",
+          "last_seen": "2026-12-25T04:52:02Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -672,7 +669,7 @@
           "key": "cyber",
           "label_th": "เหตุการณ์ไซเบอร์/ระบบล่ม",
           "label_en": "Cyber incidents / outages",
-          "value": 12,
+          "value": 13,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -875,7 +872,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-20T21:44:19Z",
-      "last_seen": "2026-12-25T04:48:40Z",
+      "last_seen": "2026-12-25T04:52:02Z",
       "is_local": true,
       "location": "จีน",
       "location_en": "China",
@@ -912,7 +909,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-07T08:29:36Z",
-      "last_seen": "2026-12-25T04:48:40Z",
+      "last_seen": "2026-12-25T04:52:02Z",
       "is_local": true,
       "location": "อินเดีย",
       "location_en": "India",
@@ -949,7 +946,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-25T04:48:40Z",
+      "last_seen": "2026-12-25T04:52:02Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -965,7 +962,7 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:48:43Z",
+        "fetched_at": "2026-12-25T04:52:04Z",
         "items": 5,
         "data_as_of": "2026-12-24",
         "error": null,
@@ -976,7 +973,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-25T04:48:53Z",
+        "fetched_at": "2026-12-25T04:52:14Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -987,7 +984,7 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:48:41Z",
+        "fetched_at": "2026-12-25T04:52:02Z",
         "items": 26,
         "data_as_of": "2026-12-25T03:16:22Z",
         "error": null,
@@ -998,7 +995,7 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:48:41Z",
+        "fetched_at": "2026-12-25T04:52:02Z",
         "items": 25,
         "data_as_of": "2026-12-25T04:23:51Z",
         "error": null,
@@ -1009,8 +1006,8 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:48:41Z",
-        "items": 31,
+        "fetched_at": "2026-12-25T04:52:03Z",
+        "items": 38,
         "data_as_of": "2026-12-25T04:23:59Z",
         "error": null,
         "note": null,
@@ -1020,7 +1017,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:48:41Z",
+        "fetched_at": "2026-12-25T04:52:02Z",
         "items": 1,
         "data_as_of": "2026-12-18T12:54:45Z",
         "error": null,
@@ -1031,7 +1028,7 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:48:43Z",
+        "fetched_at": "2026-12-25T04:52:03Z",
         "items": 133,
         "data_as_of": "2026-12-25T04:06:59Z",
         "error": null,
@@ -1042,7 +1039,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:48:41Z",
+        "fetched_at": "2026-12-25T04:52:03Z",
         "items": 20,
         "data_as_of": "2026-12-20T16:27:18Z",
         "error": null,
@@ -1053,7 +1050,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:48:41Z",
+        "fetched_at": "2026-12-25T04:52:02Z",
         "items": 30,
         "data_as_of": "2026-12-23T12:00:00Z",
         "error": null,

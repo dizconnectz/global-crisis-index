@@ -51,7 +51,7 @@
           "Reuters (Google News)"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -87,7 +87,7 @@
           "BBC World"
         ],
         "first_seen": "2026-12-22T00:46:04Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -122,7 +122,7 @@
           "BBC World"
         ],
         "first_seen": "2026-12-24T18:54:15Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -155,7 +155,7 @@
           "BBC World"
         ],
         "first_seen": "2026-12-25T04:48:40Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -197,7 +197,43 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:7a3d474ec2": {
+        "id": "geo:conflict:7a3d474ec2",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Five killed in Iraq militia incident, cause disputed - Reuters",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "iraq"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDdCdGVPUkI3ejV6QTI2NWVxU0s0cXBnZEx0QklJdjU0ZzE5NmxvY29MNFdSRGpiZHIzLXJrYnlVRl9Mb3BRNkxfeUdHMEc0R2tRY0lxQ2dOUlJwZWRLSEdkODV2WFFFa3lrS3dmcFI0bGQ1YUdLVFVVMzJTZDA4ZVBneGh5ZzdiU25DeThMalBydWVnTWhtTEpuWm5Rd1VvS0hOeQ?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDdCdGVPUkI3ejV6QTI2NWVxU0s0cXBnZEx0QklJdjU0ZzE5NmxvY29MNFdSRGpiZHIzLXJrYnlVRl9Mb3BRNkxfeUdHMEc0R2tRY0lxQ2dOUlJwZWRLSEdkODV2WFFFa3lrS3dmcFI0bGQ1YUdLVFVVMzJTZDA4ZVBneGh5ZzdiU25DeThMalBydWVnTWhtTEpuWm5Rd1VvS0hOeQ?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-16T08:41:07Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -1601,41 +1637,6 @@
         ],
         "first_seen": "2026-12-09T11:38:48Z",
         "last_seen": "2026-12-22T14:17:23Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:7a3d474ec2": {
-        "id": "geo:conflict:7a3d474ec2",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Four people killed in drone attack on Iraq highway",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "iraq"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-22T00:46:04Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3747,7 +3748,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-20T21:44:19Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": true,
         "location": "จีน",
         "location_en": "China",
@@ -3784,7 +3785,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": true,
         "location": "อินเดีย",
         "location_en": "India",
@@ -3819,7 +3820,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3856,7 +3857,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3893,7 +3894,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -3928,7 +3929,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-15T14:06:38Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3961,7 +3962,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3994,7 +3995,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4027,7 +4028,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4060,7 +4061,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4093,7 +4094,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4126,7 +4127,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4159,7 +4160,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4192,7 +4193,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4225,7 +4226,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4258,7 +4259,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4291,7 +4292,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4324,7 +4325,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4357,7 +4358,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4390,7 +4391,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4423,7 +4424,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4456,7 +4457,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4489,7 +4490,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4522,7 +4523,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4555,7 +4556,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4588,7 +4589,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4621,7 +4622,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4654,7 +4655,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4687,7 +4688,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4720,7 +4721,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4756,7 +4757,40 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-25T04:48:40Z",
-        "last_seen": "2026-12-25T04:48:40Z",
+        "last_seen": "2026-12-25T04:52:02Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:cyber_incident:eebdebf1b8": {
+        "id": "bio_infra:cyber_incident:eebdebf1b8",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "Cyberattack exposes personal data of 1.1 million in Singapore NHG Health breach - The Standard (HK)",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODRsUkdYYW9WUlpURzlYSUtvTXJBYmVzUWd4ZkFkRnd2ZHdQb1pSRUI2NUstY1ZQQWVyUEY2UmJ3TEhfbkNVNG9sbnE3XzZlT3RYa3FJZTdUaml5N3pzdkZ6cVBwQ0tzN0NjQy1ZRHp4XzVDczJpdGxWc0tnUUx3cUdZT3E3UDZ4WTJHTlVFRTRxaS1WMlVsMWdHcWNhLWY5VVc4MW90Q0FHenBlbG5vanA1OTZKWGVlSUktbWFrcEljZHhtUUZKNzRR?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODRsUkdYYW9WUlpURzlYSUtvTXJBYmVzUWd4ZkFkRnd2ZHdQb1pSRUI2NUstY1ZQQWVyUEY2UmJ3TEhfbkNVNG9sbnE3XzZlT3RYa3FJZTdUaml5N3pzdkZ6cVBwQ0tzN0NjQy1ZRHp4XzVDczJpdGxWc0tnUUx3cUdZT3E3UDZ4WTJHTlVFRTRxaS1WMlVsMWdHcWNhLWY5VVc4MW90Q0FHenBlbG5vanA1OTZKWGVlSUktbWFrcEljZHhtUUZKNzRR?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-25T04:52:02Z",
+        "last_seen": "2026-12-25T04:52:02Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -5282,19 +5316,19 @@
   "last_valid": {
     "econ": {
       "score": 24.8,
-      "as_of": "2026-12-25T04:48:40Z"
+      "as_of": "2026-12-25T04:52:02Z"
     },
     "geo": {
       "score": 70.5,
-      "as_of": "2026-12-25T04:48:40Z"
+      "as_of": "2026-12-25T04:52:02Z"
     },
     "nat": {
       "score": 14.5,
-      "as_of": "2026-12-25T04:48:40Z"
+      "as_of": "2026-12-25T04:52:02Z"
     },
     "bio_infra": {
       "score": 57.6,
-      "as_of": "2026-12-25T04:48:40Z"
+      "as_of": "2026-12-25T04:52:02Z"
     }
   },
   "econ_indicators": {
@@ -5303,7 +5337,7 @@
       "change_pct": -27.28,
       "drawdown_pct": -58.71,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-25T04:48:40Z",
+      "as_of": "2026-12-25T04:52:02Z",
       "provider": "yfinance"
     },
     "brent": {
@@ -5311,7 +5345,7 @@
       "change_pct": -1.61,
       "drawdown_pct": -25.46,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-25T04:48:40Z",
+      "as_of": "2026-12-25T04:52:02Z",
       "provider": "yfinance"
     },
     "gold": {
@@ -5319,7 +5353,7 @@
       "change_pct": -2.35,
       "drawdown_pct": -31.43,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-25T04:48:40Z",
+      "as_of": "2026-12-25T04:52:02Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -5327,7 +5361,7 @@
       "change_pct": 3.26,
       "drawdown_pct": -4.96,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-25T04:48:40Z",
+      "as_of": "2026-12-25T04:52:02Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -5335,7 +5369,7 @@
       "change_pct": -4.72,
       "drawdown_pct": -35.07,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-25T04:48:40Z",
+      "as_of": "2026-12-25T04:52:02Z",
       "provider": "yfinance"
     }
   },
@@ -5487,6 +5521,6 @@
     },
     "generated_at": "2026-12-24T18:54:15Z"
   },
-  "updated_at": "2026-12-25T04:48:40Z",
+  "updated_at": "2026-12-25T04:52:02Z",
   "version": 1
 }
