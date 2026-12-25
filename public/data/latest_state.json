@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T04:52:02Z",
+  "generated_at": "2026-12-25T04:56:46Z",
   "global_score": 44,
   "band": {
     "key": "watch",
@@ -11,7 +11,7 @@
     "color": "yellow"
   },
   "formula": {
-    "base": 44.17,
+    "base": 44.16,
     "boost": 0.18,
     "cross_confirmed": true,
     "max1": 70.5,
@@ -213,7 +213,7 @@
             "Al Jazeera"
           ],
           "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-25T04:52:02Z",
+          "last_seen": "2026-12-25T04:56:46Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -227,7 +227,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Is Lakshadweep Facing A Blockade ? Administration Responds To Priyanka Gandhi Claims In Lok Sabha",
           "severity": 85.0,
-          "score": 47.7,
+          "score": 47.6,
           "countries": [],
           "sources": [
             "oneindia.com"
@@ -316,7 +316,7 @@
           "category_en": "Invasion or declaration of war",
           "title": "Peel police arrest man in Brampton home invasion , shooting – Winnipeg Free Press",
           "severity": 80.0,
-          "score": 44.9,
+          "score": 44.8,
           "countries": [],
           "sources": [
             "winnipegfreepress.com"
@@ -404,18 +404,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 89,
+          "value": 84,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 6 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 6 event clusters"
+          "hint": "ยุบรวมเหลือ 5 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 5 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 14.5,
+      "score": 14.4,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -506,7 +506,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-15T14:06:38Z",
-          "last_seen": "2026-12-25T04:52:02Z",
+          "last_seen": "2026-12-25T04:56:46Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -541,7 +541,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-25T04:52:02Z",
+          "last_seen": "2026-12-25T04:56:46Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -578,7 +578,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-25T04:52:02Z",
+          "last_seen": "2026-12-25T04:56:46Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -614,7 +614,7 @@
             "Al Jazeera"
           ],
           "first_seen": "2026-12-25T04:48:40Z",
-          "last_seen": "2026-12-25T04:52:02Z",
+          "last_seen": "2026-12-25T04:56:46Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -872,7 +872,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-20T21:44:19Z",
-      "last_seen": "2026-12-25T04:52:02Z",
+      "last_seen": "2026-12-25T04:56:46Z",
       "is_local": true,
       "location": "จีน",
       "location_en": "China",
@@ -909,7 +909,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-07T08:29:36Z",
-      "last_seen": "2026-12-25T04:52:02Z",
+      "last_seen": "2026-12-25T04:56:46Z",
       "is_local": true,
       "location": "อินเดีย",
       "location_en": "India",
@@ -946,7 +946,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-25T04:52:02Z",
+      "last_seen": "2026-12-25T04:56:46Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -962,7 +962,7 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:52:04Z",
+        "fetched_at": "2026-12-25T04:56:47Z",
         "items": 5,
         "data_as_of": "2026-12-24",
         "error": null,
@@ -973,7 +973,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-25T04:52:14Z",
+        "fetched_at": "2026-12-25T04:56:57Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -984,7 +984,7 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:52:02Z",
+        "fetched_at": "2026-12-25T04:56:46Z",
         "items": 26,
         "data_as_of": "2026-12-25T03:16:22Z",
         "error": null,
@@ -995,7 +995,7 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:52:02Z",
+        "fetched_at": "2026-12-25T04:56:46Z",
         "items": 25,
         "data_as_of": "2026-12-25T04:23:51Z",
         "error": null,
@@ -1006,8 +1006,8 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:52:03Z",
-        "items": 38,
+        "fetched_at": "2026-12-25T04:56:46Z",
+        "items": 33,
         "data_as_of": "2026-12-25T04:23:59Z",
         "error": null,
         "note": null,
@@ -1017,7 +1017,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:52:02Z",
+        "fetched_at": "2026-12-25T04:56:46Z",
         "items": 1,
         "data_as_of": "2026-12-18T12:54:45Z",
         "error": null,
@@ -1028,7 +1028,7 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:52:03Z",
+        "fetched_at": "2026-12-25T04:56:48Z",
         "items": 133,
         "data_as_of": "2026-12-25T04:06:59Z",
         "error": null,
@@ -1039,7 +1039,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:52:03Z",
+        "fetched_at": "2026-12-25T04:56:46Z",
         "items": 20,
         "data_as_of": "2026-12-20T16:27:18Z",
         "error": null,
@@ -1050,7 +1050,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:52:02Z",
+        "fetched_at": "2026-12-25T04:56:46Z",
         "items": 30,
         "data_as_of": "2026-12-23T12:00:00Z",
         "error": null,
