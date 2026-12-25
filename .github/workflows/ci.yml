@@ -1,0 +1,47 @@
+name: CI
+
+# Tests every pull request (including Dependabot's) before it is merged.
+# Read-only: it never commits, deploys or touches secrets.
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install Python deps
+        run: pip install -r requirements.txt
+      - name: Check the libraries the pipeline imports still load
+        run: python -c "import requests, yfinance, defusedxml; from google import genai; from google.genai import types; types.HttpOptions(timeout=1, retry_options=types.HttpRetryOptions(attempts=2)); types.GenerateContentConfig(response_mime_type='application/json', temperature=0.2)"
+      - name: Unit tests
+        run: python -m pytest -q tests
+
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install
+        run: npm ci
+      - name: Type check
+        run: npm run lint
+      - name: Build static site
+        run: npm run build
