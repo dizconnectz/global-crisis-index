@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T04:56:46Z",
+  "generated_at": "2026-12-25T06:21:53Z",
   "global_score": 44,
   "band": {
     "key": "watch",
@@ -11,10 +11,10 @@
     "color": "yellow"
   },
   "formula": {
-    "base": 44.16,
-    "boost": 0.18,
+    "base": 44.35,
+    "boost": 0.09,
     "cross_confirmed": true,
-    "max1": 70.5,
+    "max1": 70.3,
     "max2": 57.6,
     "max1_pillar": "geo"
   },
@@ -22,7 +22,7 @@
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 24.8,
+      "score": 25.6,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -45,11 +45,11 @@
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 88.22,
+          "value": 90.8,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
-          "hint": "-1.6% (5 วันทำการ)",
-          "hint_en": "-1.6% (5 trading days)"
+          "hint": "+1.3% (5 วันทำการ)",
+          "hint_en": "+1.3% (5 trading days)"
         },
         {
           "key": "gold",
@@ -107,10 +107,10 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 88.22,
-          "change_pct": -1.61,
-          "drawdown_pct": -25.46,
-          "score": 27.9,
+          "value": 90.8,
+          "change_pct": 1.27,
+          "drawdown_pct": -23.28,
+          "score": 31.0,
           "status": "ok",
           "last_date": "2026-12-24",
           "provider": "yfinance"
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 70.5,
+      "score": 70.3,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -213,7 +213,7 @@
             "Al Jazeera"
           ],
           "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-25T04:56:46Z",
+          "last_seen": "2026-12-25T06:21:53Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -227,7 +227,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Is Lakshadweep Facing A Blockade ? Administration Responds To Priyanka Gandhi Claims In Lok Sabha",
           "severity": 85.0,
-          "score": 47.6,
+          "score": 47.2,
           "countries": [],
           "sources": [
             "oneindia.com"
@@ -260,7 +260,7 @@
           "category_en": "Air / missile strikes",
           "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
           "severity": 55.0,
-          "score": 47.2,
+          "score": 46.7,
           "countries": [
             "ukraine",
             "russia",
@@ -316,7 +316,7 @@
           "category_en": "Invasion or declaration of war",
           "title": "Peel police arrest man in Brampton home invasion , shooting – Winnipeg Free Press",
           "severity": 80.0,
-          "score": 44.8,
+          "score": 44.4,
           "countries": [],
           "sources": [
             "winnipegfreepress.com"
@@ -349,7 +349,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "UNICEF warns of worsening humanitarian crisis for Gaza children amid Israeli blockade",
           "severity": 85.0,
-          "score": 41.7,
+          "score": 41.3,
           "countries": [
             "palestine",
             "israel"
@@ -384,7 +384,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 102,
+          "value": 100,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -404,18 +404,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 84,
+          "value": 81,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 5 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 5 event clusters"
+          "hint": "ยุบรวมเหลือ 6 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 6 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 14.4,
+      "score": 14.3,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -506,7 +506,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-15T14:06:38Z",
-          "last_seen": "2026-12-25T04:56:46Z",
+          "last_seen": "2026-12-25T06:21:53Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -541,7 +541,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-25T04:56:46Z",
+          "last_seen": "2026-12-25T06:21:53Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -578,7 +578,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-25T04:56:46Z",
+          "last_seen": "2026-12-25T06:21:53Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -614,7 +614,7 @@
             "Al Jazeera"
           ],
           "first_seen": "2026-12-25T04:48:40Z",
-          "last_seen": "2026-12-25T04:56:46Z",
+          "last_seen": "2026-12-25T06:21:53Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -628,7 +628,7 @@
           "category_en": "Actual cyber incident",
           "title": "Cyberattack exposes personal data of 1.1 million in Singapore NHG Health breach - The Standard (HK)",
           "severity": 40.0,
-          "score": 24.0,
+          "score": 23.8,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -693,8 +693,8 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 70.5,
-      "contribution": 24.9,
+      "score": 70.3,
+      "contribution": 24.7,
       "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
       "headline_en": "Shipping chokepoint threat: Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz"
     },
@@ -702,8 +702,8 @@
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 24.8,
-      "contribution": 8.7,
+      "score": 25.6,
+      "contribution": 9.0,
       "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 141.76 USD",
       "headline_en": "SOXX semiconductor ETF 141.76 USD"
     },
@@ -872,7 +872,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-20T21:44:19Z",
-      "last_seen": "2026-12-25T04:56:46Z",
+      "last_seen": "2026-12-25T06:21:53Z",
       "is_local": true,
       "location": "จีน",
       "location_en": "China",
@@ -909,7 +909,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-07T08:29:36Z",
-      "last_seen": "2026-12-25T04:56:46Z",
+      "last_seen": "2026-12-25T06:21:53Z",
       "is_local": true,
       "location": "อินเดีย",
       "location_en": "India",
@@ -946,7 +946,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-25T04:56:46Z",
+      "last_seen": "2026-12-25T06:21:53Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -962,7 +962,7 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:56:47Z",
+        "fetched_at": "2026-12-25T06:21:55Z",
         "items": 5,
         "data_as_of": "2026-12-24",
         "error": null,
@@ -973,7 +973,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-25T04:56:57Z",
+        "fetched_at": "2026-12-25T06:22:05Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -984,9 +984,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:56:46Z",
+        "fetched_at": "2026-12-25T06:21:53Z",
         "items": 26,
-        "data_as_of": "2026-12-25T03:16:22Z",
+        "data_as_of": "2026-12-25T05:56:40Z",
         "error": null,
         "note": null,
         "optional": false
@@ -995,9 +995,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:56:46Z",
+        "fetched_at": "2026-12-25T06:21:53Z",
         "items": 25,
-        "data_as_of": "2026-12-25T04:23:51Z",
+        "data_as_of": "2026-12-25T05:55:39Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1006,9 +1006,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:56:46Z",
-        "items": 33,
-        "data_as_of": "2026-12-25T04:23:59Z",
+        "fetched_at": "2026-12-25T06:21:54Z",
+        "items": 30,
+        "data_as_of": "2026-12-25T04:54:35Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1017,7 +1017,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:56:46Z",
+        "fetched_at": "2026-12-25T06:21:53Z",
         "items": 1,
         "data_as_of": "2026-12-18T12:54:45Z",
         "error": null,
@@ -1028,7 +1028,7 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:56:48Z",
+        "fetched_at": "2026-12-25T06:21:55Z",
         "items": 133,
         "data_as_of": "2026-12-25T04:06:59Z",
         "error": null,
@@ -1039,7 +1039,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:56:46Z",
+        "fetched_at": "2026-12-25T06:21:53Z",
         "items": 20,
         "data_as_of": "2026-12-20T16:27:18Z",
         "error": null,
@@ -1050,7 +1050,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-25T04:56:46Z",
+        "fetched_at": "2026-12-25T06:21:53Z",
         "items": 30,
         "data_as_of": "2026-12-23T12:00:00Z",
         "error": null,

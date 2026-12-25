@@ -12,8 +12,7 @@
         "score": 30.0,
         "countries": [
           "ukraine",
-          "russia",
-          "european union"
+          "russia"
         ],
         "sources": [
           "Al Jazeera",
@@ -28,7 +27,7 @@
         "article_count": 5,
         "links": [
           "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
           "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkhheW93cDJ5MEZyRVA2TVRRRndNV2w0emd2UldJdTR2RnZCeXFvZjJ4NHFnMUYwNUd6aHRselhib2VNQjRvX1ZfRFRKeUdmR2w4T3NQZldWVFpjMGNMMUI2dDl6LUM4elRXQUJITy0xNFlNd2VuYW5VNVdiUXB4TUdSY3JCSXh0bnBBZ0NvTzVGeWFIWVFfcUtFeDNfM2hFNFV3bE41MFdkeGYtTDA5Zy1qbw?oc=5"
         ],
         "refs": [
@@ -37,7 +36,7 @@
             "source": "BBC World"
           },
           {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
             "source": "Al Jazeera"
           },
           {
@@ -51,7 +50,7 @@
           "Reuters (Google News)"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -87,7 +86,7 @@
           "BBC World"
         ],
         "first_seen": "2026-12-22T00:46:04Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -122,7 +121,7 @@
           "BBC World"
         ],
         "first_seen": "2026-12-24T18:54:15Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -155,7 +154,43 @@
           "BBC World"
         ],
         "first_seen": "2026-12-25T04:48:40Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:38384a8522": {
+        "id": "geo:conflict:38384a8522",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "sudan"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "news.webindia123.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-18T05:34:13Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -197,7 +232,7 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -1459,42 +1494,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-22T00:46:04Z",
-        "last_seen": "2026-12-22T23:15:58Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:38384a8522": {
-        "id": "geo:conflict:38384a8522",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Can the war in Sudan widen into a regional conflict?",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "sudan"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "news.webindia123.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-18T05:34:13Z",
         "last_seen": "2026-12-22T23:15:58Z",
         "is_local": false,
         "location": null,
@@ -3309,75 +3308,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:sanctions:7711cdbc75": {
-        "id": "geo:sanctions:7711cdbc75",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-15T14:06:38Z",
-        "last_seen": "2026-12-15T14:06:38Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:3fe13fe3a3": {
-        "id": "geo:sanctions:3fe13fe3a3",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "EU sanctions on Russian athletes deepen crisis in international sport - Reuters",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "european union",
-          "russia"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTZHenRnZGl0Yjg2SjNDd0pWc3lKMG5FbmFpVFV4dlYxaGtQb08wdzlpMXYxcXZ4ZVM2cHFGekp0RjYyVU8wS0xwd3lZekFmeTNTNGhZV1JnVy1NV2cwTFdfRy1zWEVMazliNGFyNmZjS2xfRHBlYS1relItdG96Q3h5TXNPQWxuWWZua19fSDk3cDRkRjBoYXk4RmFiR3BwRVgycE9Fb0tqY00?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTZHenRnZGl0Yjg2SjNDd0pWc3lKMG5FbmFpVFV4dlYxaGtQb08wdzlpMXYxcXZ4ZVM2cHFGekp0RjYyVU8wS0xwd3lZekFmeTNTNGhZV1JnVy1NV2cwTFdfRy1zWEVMazliNGFyNmZjS2xfRHBlYS1relItdG96Q3h5TXNPQWxuWWZua19fSDk3cDRkRjBoYXk4RmFiR3BwRVgycE9Fb0tqY00?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-05T07:59:03Z",
-        "last_seen": "2026-12-15T14:06:38Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:chokepoint:f6a05a6662": {
         "id": "geo:chokepoint:f6a05a6662",
         "pillar": "geo",
@@ -3748,7 +3678,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-20T21:44:19Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": true,
         "location": "จีน",
         "location_en": "China",
@@ -3785,7 +3715,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": true,
         "location": "อินเดีย",
         "location_en": "India",
@@ -3820,7 +3750,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3857,7 +3787,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3894,7 +3824,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -3929,7 +3859,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-15T14:06:38Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3962,7 +3892,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3995,7 +3925,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4028,7 +3958,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4061,7 +3991,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4094,7 +4024,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4127,7 +4057,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4160,7 +4090,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4193,7 +4123,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4226,7 +4156,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4259,7 +4189,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4292,7 +4222,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4325,7 +4255,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4358,7 +4288,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4391,7 +4321,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4424,7 +4354,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4457,7 +4387,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4490,7 +4420,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4523,7 +4453,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4556,7 +4486,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4589,7 +4519,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4622,7 +4552,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4655,7 +4585,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4688,7 +4618,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4721,7 +4651,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4757,7 +4687,7 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-25T04:48:40Z",
-        "last_seen": "2026-12-25T04:56:46Z",
+        "last_seen": "2026-12-25T06:21:53Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -5315,20 +5245,20 @@
   },
   "last_valid": {
     "econ": {
-      "score": 24.8,
-      "as_of": "2026-12-25T04:56:46Z"
+      "score": 25.6,
+      "as_of": "2026-12-25T06:21:53Z"
     },
     "geo": {
-      "score": 70.5,
-      "as_of": "2026-12-25T04:56:46Z"
+      "score": 70.3,
+      "as_of": "2026-12-25T06:21:53Z"
     },
     "nat": {
-      "score": 14.4,
-      "as_of": "2026-12-25T04:56:46Z"
+      "score": 14.3,
+      "as_of": "2026-12-25T06:21:53Z"
     },
     "bio_infra": {
       "score": 57.6,
-      "as_of": "2026-12-25T04:56:46Z"
+      "as_of": "2026-12-25T06:21:53Z"
     }
   },
   "econ_indicators": {
@@ -5337,15 +5267,15 @@
       "change_pct": -27.28,
       "drawdown_pct": -58.71,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-25T04:56:46Z",
+      "as_of": "2026-12-25T06:21:53Z",
       "provider": "yfinance"
     },
     "brent": {
-      "last": 88.22000122070312,
-      "change_pct": -1.61,
-      "drawdown_pct": -25.46,
+      "last": 90.80000305175781,
+      "change_pct": 1.27,
+      "drawdown_pct": -23.28,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-25T04:56:46Z",
+      "as_of": "2026-12-25T06:21:53Z",
       "provider": "yfinance"
     },
     "gold": {
@@ -5353,7 +5283,7 @@
       "change_pct": -2.35,
       "drawdown_pct": -31.43,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-25T04:56:46Z",
+      "as_of": "2026-12-25T06:21:53Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -5361,7 +5291,7 @@
       "change_pct": 3.26,
       "drawdown_pct": -4.96,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-25T04:56:46Z",
+      "as_of": "2026-12-25T06:21:53Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -5369,7 +5299,7 @@
       "change_pct": -4.72,
       "drawdown_pct": -35.07,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-25T04:56:46Z",
+      "as_of": "2026-12-25T06:21:53Z",
       "provider": "yfinance"
     }
   },
@@ -5521,6 +5451,6 @@
     },
     "generated_at": "2026-12-24T18:54:15Z"
   },
-  "updated_at": "2026-12-25T04:56:46Z",
+  "updated_at": "2026-12-25T06:21:53Z",
   "version": 1
 }
