@@ -1,6 +1,194 @@
 {
   "active_events": {
     "geo": {
+      "geo:missile_strike:a59ee23b9a": {
+        "id": "geo:missile_strike:a59ee23b9a",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Russian missiles pummel Ukraine as Christmas truce ends",
+        "severity": 55.0,
+        "score": 55.0,
+        "countries": [
+          "russia",
+          "ukraine"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "dailyadvance.com",
+          "durangoherald.com",
+          "independent.co.uk",
+          "kcci.com",
+          "moneycontrol.com"
+        ],
+        "article_count": 3,
+        "links": [
+          "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+          "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+          "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+            "source": "kcci.com"
+          },
+          {
+            "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+            "source": "wisn.com"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "kcci.com",
+          "wisn.com",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-12-26T13:23:25Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:a59ee23b9a": {
+        "id": "geo:conflict:a59ee23b9a",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Putin signs decree to recruit 286 , 000 troops in 2027 - People Daily Online",
+        "severity": 30.0,
+        "score": 30.0,
+        "countries": [
+          "russia",
+          "ukraine"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "abcnews.com",
+          "aol.co.uk",
+          "channelnewsasia.com",
+          "edp24.co.uk",
+          "en.people.cn"
+        ],
+        "article_count": 3,
+        "links": [
+          "http://en.people.cn/n3/2026/1226/c90000-20533344.html",
+          "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "http://en.people.cn/n3/2026/1226/c90000-20533344.html",
+            "source": "en.people.cn"
+          },
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "en.people.cn",
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-12-26T13:23:25Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:invasion:c4e7ac099d": {
+        "id": "geo:invasion:c4e7ac099d",
+        "pillar": "geo",
+        "category": "invasion",
+        "category_th": "การรุกรานหรือประกาศสงคราม",
+        "category_en": "Invasion or declaration of war",
+        "title": "Is a Cuba Invasion Imminent ? New Warship Sighting Hints Something Big Is Going Down . ",
+        "severity": 80.0,
+        "score": 48.0,
+        "countries": [
+          "cuba"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "redstate.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://redstate.com/kyle-becker/2026/12/25/is-a-cuba-invasion-imminent-new-warship-sighting-hints-something-big-is-going-down-n2210891"
+        ],
+        "refs": [
+          {
+            "url": "https://redstate.com/kyle-becker/2026/12/25/is-a-cuba-invasion-imminent-new-warship-sighting-hints-something-big-is-going-down-n2210891",
+            "source": "redstate.com"
+          }
+        ],
+        "link_sources": [
+          "redstate.com"
+        ],
+        "first_seen": "2026-12-20T05:15:18Z",
+        "last_seen": "2026-12-26T13:23:25Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:90d014520e": {
+        "id": "geo:conflict:90d014520e",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+        "severity": 30.0,
+        "score": 24.0,
+        "countries": [
+          "brazil"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
       "geo:sanctions:3ab9380fa2": {
         "id": "geo:sanctions:3ab9380fa2",
         "pillar": "geo",
@@ -9,7 +197,7 @@
         "category_en": "Sanctions / trade war",
         "title": "China warns of global economic chaos over US chip law",
         "severity": 40.0,
-        "score": 29.6,
+        "score": 28.2,
         "countries": [
           "china"
         ],
@@ -32,42 +220,7 @@
           "BBC World"
         ],
         "first_seen": "2026-12-11T15:20:26Z",
-        "last_seen": "2026-12-26T06:08:56Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:90d014520e": {
-        "id": "geo:conflict:90d014520e",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "brazil"
-        ],
-        "sources": [
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-26T06:08:56Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -103,7 +256,7 @@
           "BBC World"
         ],
         "first_seen": "2026-12-22T00:46:04Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -136,7 +289,7 @@
           "BBC World"
         ],
         "first_seen": "2026-12-26T06:08:56Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -169,7 +322,7 @@
           "BBC World"
         ],
         "first_seen": "2026-12-25T04:48:40Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -205,56 +358,7 @@
           "BBC World"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-26T06:08:56Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:missile_strike:a59ee23b9a": {
-        "id": "geo:missile_strike:a59ee23b9a",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-        "severity": 55.0,
-        "score": 44.0,
-        "countries": [
-          "ukraine",
-          "russia"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "dailyadvance.com",
-          "durangoherald.com",
-          "independent.co.uk",
-          "moneycontrol.com",
-          "news.az"
-        ],
-        "article_count": 3,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-          "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-            "source": "Al Jazeera"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera",
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -266,7 +370,7 @@
         "category": "conflict",
         "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
         "category_en": "Armed conflict",
-        "title": "Families in DR Congo grieve over Christmas after deadly floods",
+        "title": "Ebola death toll surpasses 7,000 in DR Congo",
         "severity": 30.0,
         "score": 18.0,
         "countries": [
@@ -279,11 +383,11 @@
         ],
         "article_count": 1,
         "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss"
+          "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
         ],
         "refs": [
           {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+            "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
             "source": "Al Jazeera"
           }
         ],
@@ -291,7 +395,290 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-20T21:44:19Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:e074138d45": {
+        "id": "geo:conflict:e074138d45",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "India’s women Gen Z protesters fighting for change",
+        "severity": 30.0,
+        "score": 24.0,
+        "countries": [
+          "india"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
+          "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-26T13:23:25Z",
+        "last_seen": "2026-12-26T13:23:25Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:715ad508ce": {
+        "id": "geo:conflict:715ad508ce",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "What’s happening along the Sudan-Ethiopia border?",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "sudan",
+          "ethiopia"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-26T13:23:25Z",
+        "last_seen": "2026-12-26T13:23:25Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:mobilization:c4e7ac099d": {
+        "id": "geo:mobilization:c4e7ac099d",
+        "pillar": "geo",
+        "category": "mobilization",
+        "category_th": "การเคลื่อนกำลังพล",
+        "category_en": "Military mobilisation",
+        "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+        "severity": 45.0,
+        "score": 27.0,
+        "countries": [
+          "cuba"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-26T13:23:25Z",
+        "last_seen": "2026-12-26T13:23:25Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:c8537a9047": {
+        "id": "geo:conflict:c8537a9047",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Chad says 56 soldiers killed in Boko Haram attack",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "sahel"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-26T13:23:25Z",
+        "last_seen": "2026-12-26T13:23:25Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:invasion:715ad508ce": {
+        "id": "geo:invasion:715ad508ce",
+        "pillar": "geo",
+        "category": "invasion",
+        "category_th": "การรุกรานหรือประกาศสงคราม",
+        "category_en": "Invasion or declaration of war",
+        "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+        "severity": 80.0,
+        "score": 48.0,
+        "countries": [
+          "sudan",
+          "ethiopia"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-26T13:23:25Z",
+        "last_seen": "2026-12-26T13:23:25Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:6353e61885": {
+        "id": "geo:conflict:6353e61885",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "War and inflation define uncertain future prospects for Iranians",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-26T13:23:25Z",
+        "last_seen": "2026-12-26T13:23:25Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:de19576fc0": {
+        "id": "geo:conflict:de19576fc0",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "17 people killed in landslides and floods in Ecuador",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-26T13:23:25Z",
+        "last_seen": "2026-12-26T13:23:25Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:bf95a65f28": {
+        "id": "geo:conflict:bf95a65f28",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -333,39 +720,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:bf95a65f28": {
-        "id": "geo:conflict:bf95a65f28",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-26T06:08:56Z",
-        "last_seen": "2026-12-26T06:08:56Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:conflict:0c4fb5956d": {
         "id": "geo:conflict:0c4fb5956d",
         "pillar": "geo",
@@ -396,61 +750,6 @@
         ],
         "first_seen": "2026-12-18T22:08:50Z",
         "last_seen": "2026-12-26T06:08:56Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:a59ee23b9a": {
-        "id": "geo:conflict:a59ee23b9a",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-        "severity": 30.0,
-        "score": 30.0,
-        "countries": [
-          "russia",
-          "ukraine"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "abcnews.com",
-          "aol.co.uk",
-          "channelnewsasia.com",
-          "edp24.co.uk",
-          "freerepublic.com"
-        ],
-        "article_count": 5,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-          "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdS1xZm43bE5VMHpsRzRkSmFvc21faHBOdjFCdDJPUzFUUXlwY2RsTU5Va0hWcm4wTE1lY3Vqck9xMXFZUmlRZGw4d2RYZlFkeEtpWUN2TnAxNTNmT1U0bm0yNGRVeDdGY01WNDkwMlpVOW5pX3VRLWl5XzBNd1lIbFN5d3RpazU1aFBlYV9kc201UVp3VVA0WENSUDlrN3d3cWpuRFlTVzNBYllJRlFXRjUzWkJvd3RYMFFleGFrTGNzRlhB?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-            "source": "Al Jazeera"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdS1xZm43bE5VMHpsRzRkSmFvc21faHBOdjFCdDJPUzFUUXlwY2RsTU5Va0hWcm4wTE1lY3Vqck9xMXFZUmlRZGw4d2RYZlFkeEtpWUN2TnAxNTNmT1U0bm0yNGRVeDdGY01WNDkwMlpVOW5pX3VRLWl5XzBNd1lIbFN5d3RpazU1aFBlYV9kc201UVp3VVA0WENSUDlrN3d3cWpuRFlTVzNBYllJRlFXRjUzWkJvd3RYMFFleGFrTGNzRlhB?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "BBC World",
-          "Al Jazeera",
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-25T18:47:55Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2094,41 +2393,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:invasion:c4e7ac099d": {
-        "id": "geo:invasion:c4e7ac099d",
-        "pillar": "geo",
-        "category": "invasion",
-        "category_th": "การรุกรานหรือประกาศสงคราม",
-        "category_en": "Invasion or declaration of war",
-        "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-        "severity": 80.0,
-        "score": 48.0,
-        "countries": [
-          "cuba"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-20T05:15:18Z",
-        "last_seen": "2026-12-20T21:44:19Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:conflict:afa09db868": {
         "id": "geo:conflict:afa09db868",
         "pillar": "geo",
@@ -3147,41 +3411,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:sanctions:8f4f9f2dcb": {
-        "id": "geo:sanctions:8f4f9f2dcb",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "International coalition appeals to church leaders to act on Palestine",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "israel"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-16T21:11:59Z",
-        "last_seen": "2026-12-16T21:11:59Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:chokepoint:f6a05a6662": {
         "id": "geo:chokepoint:f6a05a6662",
         "pillar": "geo",
@@ -3282,7 +3511,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-20T21:44:19Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": true,
         "location": "จีน",
         "location_en": "China",
@@ -3319,7 +3548,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": true,
         "location": "อินเดีย",
         "location_en": "India",
@@ -3354,7 +3583,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3391,7 +3620,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3428,7 +3657,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -3463,7 +3692,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-15T14:06:38Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3496,7 +3725,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3529,7 +3758,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3562,7 +3791,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3595,7 +3824,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3628,7 +3857,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3661,7 +3890,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3694,7 +3923,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3727,7 +3956,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3760,7 +3989,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3793,7 +4022,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3826,7 +4055,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3859,7 +4088,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3892,7 +4121,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3925,7 +4154,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3958,7 +4187,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3991,7 +4220,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4024,7 +4253,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4057,7 +4286,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4090,7 +4319,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4123,7 +4352,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4156,7 +4385,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4189,7 +4418,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4222,7 +4451,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4255,7 +4484,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4290,7 +4519,7 @@
           "Reuters (Google News)"
         ],
         "first_seen": "2026-12-26T06:08:56Z",
-        "last_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-26T13:23:25Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4776,19 +5005,19 @@
   "last_valid": {
     "econ": {
       "score": 25.6,
-      "as_of": "2026-12-26T06:08:56Z"
+      "as_of": "2026-12-26T13:23:25Z"
     },
     "geo": {
-      "score": 66.2,
-      "as_of": "2026-12-26T06:08:56Z"
+      "score": 72.9,
+      "as_of": "2026-12-26T13:23:25Z"
     },
     "nat": {
-      "score": 5.6,
-      "as_of": "2026-12-26T06:08:56Z"
+      "score": 30.0,
+      "as_of": "2026-12-26T13:23:25Z"
     },
     "bio_infra": {
       "score": 57.6,
-      "as_of": "2026-12-26T06:08:56Z"
+      "as_of": "2026-12-26T13:23:25Z"
     }
   },
   "econ_indicators": {
@@ -4797,7 +5026,7 @@
       "change_pct": -27.28,
       "drawdown_pct": -58.71,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-26T06:08:56Z",
+      "as_of": "2026-12-26T13:23:25Z",
       "provider": "yfinance"
     },
     "brent": {
@@ -4805,7 +5034,7 @@
       "change_pct": 1.27,
       "drawdown_pct": -23.28,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-26T06:08:56Z",
+      "as_of": "2026-12-26T13:23:25Z",
       "provider": "yfinance"
     },
     "gold": {
@@ -4813,7 +5042,7 @@
       "change_pct": -2.35,
       "drawdown_pct": -31.43,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-26T06:08:56Z",
+      "as_of": "2026-12-26T13:23:25Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -4821,7 +5050,7 @@
       "change_pct": 3.26,
       "drawdown_pct": -4.96,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-26T06:08:56Z",
+      "as_of": "2026-12-26T13:23:25Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -4829,7 +5058,7 @@
       "change_pct": -4.72,
       "drawdown_pct": -35.07,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-26T06:08:56Z",
+      "as_of": "2026-12-26T13:23:25Z",
       "provider": "yfinance"
     }
   },
@@ -4837,30 +5066,51 @@
     "source": "gemini",
     "model": "gemini-2.5-flash",
     "prompt_version": 4,
-    "events_hash": "651bc82d80518b2d",
+    "events_hash": "bb6cf0272e1dbeb2",
     "event_ids": [
       "bio_infra:high_consequence:38384a8522",
+      "gdacs:EQ1584449",
       "geo:chokepoint:0c5abc2fdb",
       "geo:chokepoint:73ae71ea05",
       "geo:chokepoint:db8fa2dd1b",
       "geo:chokepoint:eda0d7e198",
       "geo:conflict:a59ee23b9a",
       "geo:invasion:63a890141c",
+      "geo:invasion:715ad508ce",
+      "geo:invasion:c4e7ac099d",
       "geo:missile_strike:0aff96ead1",
       "geo:missile_strike:a59ee23b9a",
-      "geo:missile_strike:c705264ec3",
-      "geo:missile_strike:ccadf86430",
-      "geo:sanctions:3ab9380fa2"
+      "geo:missile_strike:ccadf86430"
     ],
     "econ_score": 25.6,
     "summary": {
-      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานด้านพลังงานและเส้นทางเดินเรือในตะวันออกกลางและยุโรป ท่ามกลางความตึงเครียดทางการค้าระหว่างสหรัฐฯ และจีนเรื่องกฎระเบียบชิป",
+      "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์ที่ทวีความรุนแรงขึ้น ทั้งการโจมตีทางอากาศในยูเครนและสถานการณ์ตึงเครียดในตะวันออกกลาง ส่งผลกระทบต่อตลาดน้ำดิบ Brent และความกังวลด้านอุปทานพลังงาน",
       "early_warnings_th": [
         {
-          "title": "การโจมตีเรือและสิ่งอำนวยความสะดวกด้านพลังงานในตะวันออกกลาง",
+          "title": "ความขัดแย้งทางทหารและการโจมตีทางอากาศที่เพิ่มขึ้น",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-3 เดือน",
+          "evidence_summary": "ขีปนาวุธรัสเซียถล่มยูเครนหลังจากช่วงพักรบวันคริสต์มาสสิ้นสุดลง",
+          "refs": [
+            {
+              "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+              "source": "kcci.com"
+            },
+            {
+              "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+              "source": "wisn.com"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ]
+        },
+        {
+          "title": "การเผชิญหน้าทางภูมิรัฐศาสตร์และการขนส่งน้ำมัน",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "มีรายงานการโจมตีเรือบรรทุกน้ำมันหลายลำนอกอิรักและสหรัฐอาหรับเอมิเรตส์ รวมถึงซาอุดีอาระเบียที่สามารถสกัดขีปนาวุธและโดรนได้",
+          "evidence_summary": "เรือบรรทุกน้ำมันหลายลำถูกโจมตีนอกชายฝั่งอิรักและสหรัฐอาหรับเอมิเรตส์ท่ามกลางความตึงเครียดในอ่าวเปอร์เซีย",
           "refs": [
             {
               "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
@@ -4873,54 +5123,59 @@
           ]
         },
         {
-          "title": "ความตึงเครียดด้านความมั่นคงในยุโรปและสงครามรัสเซีย-ยูเครน",
-          "signal_strength": "ปานกลาง",
-          "timeframe": "1-3 เดือน",
-          "evidence_summary": "ฟินแลนด์ยิงวัตถุป้องกันภัยทางอากาศที่ล้ำน่านฟ้าตก ขณะที่สงครามยูเครนยังคงดำเนินต่อไปแม้จะมีข้อตกลงหยุดยิงชั่วคราว",
-          "refs": [
-            {
-              "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
-            },
-            {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-              "source": "Al Jazeera"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzB4U0JzdDB4Qkh2cEYxTVg1aE4yUVpyck9BNGtkakswRXgyeEctYW9aam5SbnpscHZDVjdNY3ZOU0VHbE5sN0wyZVpRb2MzdGNZbGJRcGY1ZElsRkF1aVlOYkxjcko2WGlzNGh2Rk5rWkFrVzk4TURQbFE2MHZRVVZ4N3NNY3QwZmw2Y0tweWRiU3ZBaHN4UWphTWRLV0tOMW1EZw?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ]
-        },
-        {
-          "title": "ความตึงเครียดทางการค้าและมาตรการควบคุมเทคโนโลยี",
+          "title": "ความตึงเครียดด้านการทหารและการสรรหาทหาร",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 เดือน",
-          "evidence_summary": "จีนได้ออกมาเตือนถึงความวุ่นวายทางเศรษฐกิจทั่วโลกจากกฎหมายชิปของสหรัฐฯ",
+          "evidence_summary": "ปูตินลงนามในกฤษฎีกาเพื่อเกณฑ์ทหาร 286,000 นายในปี 2027",
           "refs": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+              "url": "http://en.people.cn/n3/2026/1226/c90000-20533344.html",
+              "source": "en.people.cn"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
             },
             {
-              "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+              "source": "Reuters (Google News)"
             }
           ]
         }
       ],
       "local_notes_th": [
-        "รายงานข่าวการระบาดของโรค MERS ในประเทศจีน",
+        "รายงานข่าวการระบาดของโรคความเสี่ยงสูง รวมถึงโรคทางเดินหายใจตะวันออกกลาง (MERS) ในจีน",
         "รายงานการติดเชื้อไวรัสนิปาห์ในประเทศอินเดีย",
-        "รายงานโรคอีโบลาที่เกิดจากไวรัส Bundibugyo ในสาธารณรัฐประชาธิปไตยคองโก"
+        "รายงานโรคติดเชื้อไวรัสอีโบลา สายพันธุ์ Bundibugyo ในสาธารณรัฐประชาธิปไตยคองโก",
+        "เหตุแผ่นดินไหวระดับปานกลาง (ความรุนแรง 5.1 แมกนิจูด) ในประเทศจีน"
       ],
-      "executive_summary_en": "Global risk is currently driven by geopolitical conflicts and attacks on energy infrastructure and shipping chokepoints in the Middle East and Europe, amid US-China trade tensions over chip regulations.",
+      "executive_summary_en": "Current global risk is driven by escalating geopolitical conflicts, including missile strikes in Ukraine and tensions in the Middle East, impacting Brent crude oil markets and energy supply concerns.",
       "early_warnings_en": [
         {
-          "title": "Attacks on tankers and energy sites in the Middle East",
+          "title": "Military Conflict and Escalating Air Strikes",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-3 months",
+          "evidence_summary": "Russian missiles pummeled Ukraine as the Christmas truce ended.",
+          "refs": [
+            {
+              "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+              "source": "kcci.com"
+            },
+            {
+              "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+              "source": "wisn.com"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ]
+        },
+        {
+          "title": "Geopolitical Confrontations and Oil Transit",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "Several tankers were hit off Iraq and UAE, and Saudi forces downed missiles and drones as Houthis claimed hits on energy sites.",
+          "evidence_summary": "Several tankers were hit off Iraq and the UAE in the latest Gulf escalation.",
           "refs": [
             {
               "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
@@ -4933,50 +5188,35 @@
           ]
         },
         {
-          "title": "European security tensions and the Russia-Ukraine war",
-          "signal_strength": "ปานกลาง",
-          "timeframe": "1-3 months",
-          "evidence_summary": "Finland shot down an armed Russian cruise missile crossing its eastern border, while fighting and truces continued in Ukraine.",
-          "refs": [
-            {
-              "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
-            },
-            {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-              "source": "Al Jazeera"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzB4U0JzdDB4Qkh2cEYxTVg1aE4yUVpyck9BNGtkakswRXgyeEctYW9aam5SbnpscHZDVjdNY3ZOU0VHbE5sN0wyZVpRb2MzdGNZbGJRcGY1ZElsRkF1aVlOYkxjcko2WGlzNGh2Rk5rWkFrVzk4TURQbFE2MHZRVVZ4N3NNY3QwZmw2Y0tweWRiU3ZBaHN4UWphTWRLV0tOMW1EZw?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ]
-        },
-        {
-          "title": "Trade tensions and technology controls",
+          "title": "Military Tensions and Troop Recruitment",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 months",
-          "evidence_summary": "China warned of global economic chaos over the US chip law.",
+          "evidence_summary": "Putin signed a decree to recruit 286,000 troops in 2027.",
           "refs": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+              "url": "http://en.people.cn/n3/2026/1226/c90000-20533344.html",
+              "source": "en.people.cn"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
             },
             {
-              "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-              "source": "Al Jazeera"
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+              "source": "Reuters (Google News)"
             }
           ]
         }
       ],
       "local_notes_en": [
-        "Disease Outbreak News regarding MERS in China",
-        "Disease Outbreak News regarding Nipah virus infection in India",
-        "Disease Outbreak News regarding Ebola disease caused by Bundibugyo virus in DR Congo"
+        "High-consequence disease outbreak reports including MERS in China.",
+        "Nipah virus infection reports in India.",
+        "Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo.",
+        "Moderate earthquake (Magnitude 5.1M) in China."
       ]
     },
-    "generated_at": "2026-12-25T18:47:55Z"
+    "generated_at": "2026-12-26T13:23:25Z"
   },
-  "updated_at": "2026-12-26T06:08:56Z",
+  "updated_at": "2026-12-26T13:23:25Z",
   "version": 1
 }

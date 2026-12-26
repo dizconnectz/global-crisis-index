@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T06:08:56Z",
-  "global_score": 42,
+  "generated_at": "2026-12-26T13:23:25Z",
+  "global_score": 49,
   "band": {
-    "key": "watch",
-    "min": 21,
-    "max": 45,
-    "label_th": "เฝ้าระวัง / ผันผวนระดับภูมิภาค",
-    "label_en": "Watch / regional volatility",
-    "color": "yellow"
+    "key": "high",
+    "min": 46,
+    "max": 70,
+    "label_th": "ตึงเครียดสูง / กระทบห่วงโซ่โลก",
+    "label_en": "High tension / global supply-chain impact",
+    "color": "orange"
   },
   "formula": {
-    "base": 41.61,
-    "boost": 0.0,
-    "cross_confirmed": false,
-    "max1": 66.2,
+    "base": 47.62,
+    "boost": 1.63,
+    "cross_confirmed": true,
+    "max1": 72.9,
     "max2": 57.6,
     "max1_pillar": "geo"
   },
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 66.2,
+      "score": 72.9,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -178,6 +178,133 @@
       "note": null,
       "top_events": [
         {
+          "id": "geo:missile_strike:a59ee23b9a",
+          "pillar": "geo",
+          "category": "missile_strike",
+          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+          "category_en": "Air / missile strikes",
+          "title": "Russian missiles pummel Ukraine as Christmas truce ends",
+          "severity": 55.0,
+          "score": 55.0,
+          "countries": [
+            "russia",
+            "ukraine"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "BBC World",
+            "Reuters (Google News)",
+            "dailyadvance.com",
+            "durangoherald.com",
+            "independent.co.uk",
+            "kcci.com",
+            "moneycontrol.com"
+          ],
+          "article_count": 3,
+          "links": [
+            "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+            "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+            "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+              "source": "kcci.com"
+            },
+            {
+              "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+              "source": "wisn.com"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "kcci.com",
+            "wisn.com",
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-11-02T06:11:14Z",
+          "last_seen": "2026-12-26T13:23:25Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "geo:invasion:c4e7ac099d",
+          "pillar": "geo",
+          "category": "invasion",
+          "category_th": "การรุกรานหรือประกาศสงคราม",
+          "category_en": "Invasion or declaration of war",
+          "title": "Is a Cuba Invasion Imminent ? New Warship Sighting Hints Something Big Is Going Down . ",
+          "severity": 80.0,
+          "score": 48.0,
+          "countries": [
+            "cuba"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "redstate.com"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://redstate.com/kyle-becker/2026/12/25/is-a-cuba-invasion-imminent-new-warship-sighting-hints-something-big-is-going-down-n2210891"
+          ],
+          "refs": [
+            {
+              "url": "https://redstate.com/kyle-becker/2026/12/25/is-a-cuba-invasion-imminent-new-warship-sighting-hints-something-big-is-going-down-n2210891",
+              "source": "redstate.com"
+            }
+          ],
+          "link_sources": [
+            "redstate.com"
+          ],
+          "first_seen": "2026-12-20T05:15:18Z",
+          "last_seen": "2026-12-26T13:23:25Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "geo:invasion:715ad508ce",
+          "pillar": "geo",
+          "category": "invasion",
+          "category_th": "การรุกรานหรือประกาศสงคราม",
+          "category_en": "Invasion or declaration of war",
+          "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+          "severity": 80.0,
+          "score": 48.0,
+          "countries": [
+            "sudan",
+            "ethiopia"
+          ],
+          "sources": [
+            "Al Jazeera"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ],
+          "link_sources": [
+            "Al Jazeera"
+          ],
+          "first_seen": "2026-12-26T13:23:25Z",
+          "last_seen": "2026-12-26T13:23:25Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
           "id": "geo:chokepoint:73ae71ea05",
           "pillar": "geo",
           "category": "chokepoint",
@@ -185,7 +312,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "How is Iran exporting oil despite the US naval blockade?",
           "severity": 85.0,
-          "score": 47.2,
+          "score": 45.0,
           "countries": [
             "iran"
           ],
@@ -220,55 +347,6 @@
           "raw_score": null
         },
         {
-          "id": "geo:missile_strike:a59ee23b9a",
-          "pillar": "geo",
-          "category": "missile_strike",
-          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-          "category_en": "Air / missile strikes",
-          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-          "severity": 55.0,
-          "score": 44.0,
-          "countries": [
-            "ukraine",
-            "russia"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "BBC World",
-            "Reuters (Google News)",
-            "dailyadvance.com",
-            "durangoherald.com",
-            "independent.co.uk",
-            "moneycontrol.com",
-            "news.az"
-          ],
-          "article_count": 3,
-          "links": [
-            "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-            "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-              "source": "Al Jazeera"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "Al Jazeera",
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-26T06:08:56Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
           "id": "geo:chokepoint:eda0d7e198",
           "pillar": "geo",
           "category": "chokepoint",
@@ -276,7 +354,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Is Lakshadweep Facing A Blockade ? Administration Responds To Priyanka Gandhi Claims In Lok Sabha",
           "severity": 85.0,
-          "score": 40.2,
+          "score": 38.2,
           "countries": [],
           "sources": [
             "oneindia.com"
@@ -300,76 +378,6 @@
           "location": null,
           "location_en": null,
           "raw_score": null
-        },
-        {
-          "id": "geo:invasion:63a890141c",
-          "pillar": "geo",
-          "category": "invasion",
-          "category_th": "การรุกรานหรือประกาศสงคราม",
-          "category_en": "Invasion or declaration of war",
-          "title": "Peel police arrest man in Brampton home invasion , shooting – Winnipeg Free Press",
-          "severity": 80.0,
-          "score": 37.8,
-          "countries": [],
-          "sources": [
-            "winnipegfreepress.com"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.winnipegfreepress.com/uncategorized/2026/12/24/peel-police-arrest-man-in-brampton-home-invasion-shooting"
-          ],
-          "refs": [
-            {
-              "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/24/peel-police-arrest-man-in-brampton-home-invasion-shooting",
-              "source": "winnipegfreepress.com"
-            }
-          ],
-          "link_sources": [
-            "winnipegfreepress.com"
-          ],
-          "first_seen": "2026-12-24T18:54:15Z",
-          "last_seen": "2026-12-24T18:54:15Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "geo:chokepoint:0c5abc2fdb",
-          "pillar": "geo",
-          "category": "chokepoint",
-          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-          "category_en": "Shipping chokepoint threat",
-          "title": "UNICEF warns of worsening humanitarian crisis for Gaza children amid Israeli blockade",
-          "severity": 85.0,
-          "score": 35.2,
-          "countries": [
-            "palestine",
-            "israel"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "presstv.co.uk"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.presstv.co.uk/Detail/2026/12/23/783901/unicef-warns-of-worsening-humanitarian-crisis-for-children-in-gaza-amid-israeli-blockade"
-          ],
-          "refs": [
-            {
-              "url": "https://www.presstv.co.uk/Detail/2026/12/23/783901/unicef-warns-of-worsening-humanitarian-crisis-for-children-in-gaza-amid-israeli-blockade",
-              "source": "presstv.co.uk"
-            }
-          ],
-          "link_sources": [
-            "presstv.co.uk"
-          ],
-          "first_seen": "2026-12-18T12:57:58Z",
-          "last_seen": "2026-12-23T23:11:34Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
         }
       ],
       "metrics": [
@@ -377,7 +385,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 90,
+          "value": 96,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -387,7 +395,7 @@
           "key": "new_events",
           "label_th": "เหตุการณ์ใหม่รอบนี้",
           "label_en": "New events this run",
-          "value": 0,
+          "value": 1,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -397,18 +405,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 77,
+          "value": 111,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 11 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 11 event clusters"
+          "hint": "ยุบรวมเหลือ 18 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 18 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 5.6,
+      "score": 30.0,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -431,7 +439,7 @@
           "key": "gdacs_orange_red",
           "label_th": "GDACS ระดับส้ม/แดง",
           "label_en": "GDACS orange/red alerts",
-          "value": 0,
+          "value": 1,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -451,7 +459,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 83,
+          "value": 85,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -499,7 +507,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-15T14:06:38Z",
-          "last_seen": "2026-12-26T06:08:56Z",
+          "last_seen": "2026-12-26T13:23:25Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -534,7 +542,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-26T06:08:56Z",
+          "last_seen": "2026-12-26T13:23:25Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -571,7 +579,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-26T06:08:56Z",
+          "last_seen": "2026-12-26T13:23:25Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -606,7 +614,7 @@
             "Reuters (Google News)"
           ],
           "first_seen": "2026-12-26T06:08:56Z",
-          "last_seen": "2026-12-26T06:08:56Z",
+          "last_seen": "2026-12-26T13:23:25Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -620,7 +628,7 @@
           "category_en": "Actual cyber incident",
           "title": "In call with Macron, Iranian president rejects cyberattack accusations",
           "severity": 40.0,
-          "score": 20.4,
+          "score": 19.5,
           "countries": [
             "iran",
             "france"
@@ -688,10 +696,10 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 66.2,
-      "contribution": 23.2,
-      "headline": "การปิด/คุกคามช่องแคบเดินเรือ: How is Iran exporting oil despite the US naval blockade?",
-      "headline_en": "Shipping chokepoint threat: How is Iran exporting oil despite the US naval blockade?"
+      "score": 72.9,
+      "contribution": 27.1,
+      "headline": "การโจมตีทางอากาศ/ขีปนาวุธ: Russian missiles pummel Ukraine as Christmas truce ends",
+      "headline_en": "Air / missile strikes: Russian missiles pummel Ukraine as Christmas truce ends"
     },
     {
       "pillar": "econ",
@@ -713,13 +721,33 @@
     }
   ],
   "summary": {
-    "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานด้านพลังงานและเส้นทางเดินเรือในตะวันออกกลางและยุโรป ท่ามกลางความตึงเครียดทางการค้าระหว่างสหรัฐฯ และจีนเรื่องกฎระเบียบชิป",
+    "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์ที่ทวีความรุนแรงขึ้น ทั้งการโจมตีทางอากาศในยูเครนและสถานการณ์ตึงเครียดในตะวันออกกลาง ส่งผลกระทบต่อตลาดน้ำดิบ Brent และความกังวลด้านอุปทานพลังงาน",
     "early_warnings_th": [
       {
-        "title": "การโจมตีเรือและสิ่งอำนวยความสะดวกด้านพลังงานในตะวันออกกลาง",
+        "title": "ความขัดแย้งทางทหารและการโจมตีทางอากาศที่เพิ่มขึ้น",
+        "signal_strength": "ปานกลาง",
+        "timeframe": "1-3 เดือน",
+        "evidence_summary": "ขีปนาวุธรัสเซียถล่มยูเครนหลังจากช่วงพักรบวันคริสต์มาสสิ้นสุดลง",
+        "refs": [
+          {
+            "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+            "source": "kcci.com"
+          },
+          {
+            "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+            "source": "wisn.com"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ]
+      },
+      {
+        "title": "การเผชิญหน้าทางภูมิรัฐศาสตร์และการขนส่งน้ำมัน",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "มีรายงานการโจมตีเรือบรรทุกน้ำมันหลายลำนอกอิรักและสหรัฐอาหรับเอมิเรตส์ รวมถึงซาอุดีอาระเบียที่สามารถสกัดขีปนาวุธและโดรนได้",
+        "evidence_summary": "เรือบรรทุกน้ำมันหลายลำถูกโจมตีนอกชายฝั่งอิรักและสหรัฐอาหรับเอมิเรตส์ท่ามกลางความตึงเครียดในอ่าวเปอร์เซีย",
         "refs": [
           {
             "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
@@ -732,54 +760,59 @@
         ]
       },
       {
-        "title": "ความตึงเครียดด้านความมั่นคงในยุโรปและสงครามรัสเซีย-ยูเครน",
-        "signal_strength": "ปานกลาง",
-        "timeframe": "1-3 เดือน",
-        "evidence_summary": "ฟินแลนด์ยิงวัตถุป้องกันภัยทางอากาศที่ล้ำน่านฟ้าตก ขณะที่สงครามยูเครนยังคงดำเนินต่อไปแม้จะมีข้อตกลงหยุดยิงชั่วคราว",
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-            "source": "Al Jazeera"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzB4U0JzdDB4Qkh2cEYxTVg1aE4yUVpyck9BNGtkakswRXgyeEctYW9aam5SbnpscHZDVjdNY3ZOU0VHbE5sN0wyZVpRb2MzdGNZbGJRcGY1ZElsRkF1aVlOYkxjcko2WGlzNGh2Rk5rWkFrVzk4TURQbFE2MHZRVVZ4N3NNY3QwZmw2Y0tweWRiU3ZBaHN4UWphTWRLV0tOMW1EZw?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ]
-      },
-      {
-        "title": "ความตึงเครียดทางการค้าและมาตรการควบคุมเทคโนโลยี",
+        "title": "ความตึงเครียดด้านการทหารและการสรรหาทหาร",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "จีนได้ออกมาเตือนถึงความวุ่นวายทางเศรษฐกิจทั่วโลกจากกฎหมายชิปของสหรัฐฯ",
+        "evidence_summary": "ปูตินลงนามในกฤษฎีกาเพื่อเกณฑ์ทหาร 286,000 นายในปี 2027",
         "refs": [
           {
-            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+            "url": "http://en.people.cn/n3/2026/1226/c90000-20533344.html",
+            "source": "en.people.cn"
+          },
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-            "source": "Al Jazeera"
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+            "source": "Reuters (Google News)"
           }
         ]
       }
     ],
     "local_notes_th": [
-      "รายงานข่าวการระบาดของโรค MERS ในประเทศจีน",
+      "รายงานข่าวการระบาดของโรคความเสี่ยงสูง รวมถึงโรคทางเดินหายใจตะวันออกกลาง (MERS) ในจีน",
       "รายงานการติดเชื้อไวรัสนิปาห์ในประเทศอินเดีย",
-      "รายงานโรคอีโบลาที่เกิดจากไวรัส Bundibugyo ในสาธารณรัฐประชาธิปไตยคองโก"
+      "รายงานโรคติดเชื้อไวรัสอีโบลา สายพันธุ์ Bundibugyo ในสาธารณรัฐประชาธิปไตยคองโก",
+      "เหตุแผ่นดินไหวระดับปานกลาง (ความรุนแรง 5.1 แมกนิจูด) ในประเทศจีน"
     ],
-    "executive_summary_en": "Global risk is currently driven by geopolitical conflicts and attacks on energy infrastructure and shipping chokepoints in the Middle East and Europe, amid US-China trade tensions over chip regulations.",
+    "executive_summary_en": "Current global risk is driven by escalating geopolitical conflicts, including missile strikes in Ukraine and tensions in the Middle East, impacting Brent crude oil markets and energy supply concerns.",
     "early_warnings_en": [
       {
-        "title": "Attacks on tankers and energy sites in the Middle East",
+        "title": "Military Conflict and Escalating Air Strikes",
+        "signal_strength": "ปานกลาง",
+        "timeframe": "1-3 months",
+        "evidence_summary": "Russian missiles pummeled Ukraine as the Christmas truce ended.",
+        "refs": [
+          {
+            "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+            "source": "kcci.com"
+          },
+          {
+            "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+            "source": "wisn.com"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ]
+      },
+      {
+        "title": "Geopolitical Confrontations and Oil Transit",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-4 weeks",
-        "evidence_summary": "Several tankers were hit off Iraq and UAE, and Saudi forces downed missiles and drones as Houthis claimed hits on energy sites.",
+        "evidence_summary": "Several tankers were hit off Iraq and the UAE in the latest Gulf escalation.",
         "refs": [
           {
             "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
@@ -792,50 +825,35 @@
         ]
       },
       {
-        "title": "European security tensions and the Russia-Ukraine war",
-        "signal_strength": "ปานกลาง",
-        "timeframe": "1-3 months",
-        "evidence_summary": "Finland shot down an armed Russian cruise missile crossing its eastern border, while fighting and truces continued in Ukraine.",
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-            "source": "Al Jazeera"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzB4U0JzdDB4Qkh2cEYxTVg1aE4yUVpyck9BNGtkakswRXgyeEctYW9aam5SbnpscHZDVjdNY3ZOU0VHbE5sN0wyZVpRb2MzdGNZbGJRcGY1ZElsRkF1aVlOYkxjcko2WGlzNGh2Rk5rWkFrVzk4TURQbFE2MHZRVVZ4N3NNY3QwZmw2Y0tweWRiU3ZBaHN4UWphTWRLV0tOMW1EZw?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ]
-      },
-      {
-        "title": "Trade tensions and technology controls",
+        "title": "Military Tensions and Troop Recruitment",
         "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 months",
-        "evidence_summary": "China warned of global economic chaos over the US chip law.",
+        "evidence_summary": "Putin signed a decree to recruit 286,000 troops in 2027.",
         "refs": [
           {
-            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+            "url": "http://en.people.cn/n3/2026/1226/c90000-20533344.html",
+            "source": "en.people.cn"
+          },
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-            "source": "Al Jazeera"
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+            "source": "Reuters (Google News)"
           }
         ]
       }
     ],
     "local_notes_en": [
-      "Disease Outbreak News regarding MERS in China",
-      "Disease Outbreak News regarding Nipah virus infection in India",
-      "Disease Outbreak News regarding Ebola disease caused by Bundibugyo virus in DR Congo"
+      "High-consequence disease outbreak reports including MERS in China.",
+      "Nipah virus infection reports in India.",
+      "Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo.",
+      "Moderate earthquake (Magnitude 5.1M) in China."
     ],
-    "source": "gemini_cached",
+    "source": "gemini",
     "model": "gemini-2.5-flash",
-    "generated_at": "2026-12-25T18:47:55Z"
+    "generated_at": "2026-12-26T13:23:25Z"
   },
   "local_events": [
     {
@@ -867,7 +885,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-20T21:44:19Z",
-      "last_seen": "2026-12-26T06:08:56Z",
+      "last_seen": "2026-12-26T13:23:25Z",
       "is_local": true,
       "location": "จีน",
       "location_en": "China",
@@ -904,7 +922,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-07T08:29:36Z",
-      "last_seen": "2026-12-26T06:08:56Z",
+      "last_seen": "2026-12-26T13:23:25Z",
       "is_local": true,
       "location": "อินเดีย",
       "location_en": "India",
@@ -941,11 +959,46 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-26T06:08:56Z",
+      "last_seen": "2026-12-26T13:23:25Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
       "raw_score": 45.0
+    },
+    {
+      "id": "gdacs:EQ1584449",
+      "pillar": "nat",
+      "category": "gdacs_eq",
+      "category_th": "แผ่นดินไหว",
+      "category_en": "Earthquake",
+      "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
+      "severity": 43.8,
+      "score": 30,
+      "countries": [
+        "China"
+      ],
+      "sources": [
+        "GDACS"
+      ],
+      "article_count": 1,
+      "links": [
+        "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449"
+      ],
+      "refs": [
+        {
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
+          "source": "GDACS"
+        }
+      ],
+      "link_sources": [
+        "GDACS"
+      ],
+      "first_seen": "2026-12-26T09:18:16Z",
+      "last_seen": "2026-12-26T09:18:16Z",
+      "is_local": true,
+      "location": "China",
+      "location_en": "China",
+      "raw_score": 43.8
     }
   ],
   "data_status": {
@@ -957,7 +1010,7 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-26T06:08:58Z",
+        "fetched_at": "2026-12-26T13:23:27Z",
         "items": 5,
         "data_as_of": "2026-12-24",
         "error": null,
@@ -967,11 +1020,11 @@
       {
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
-        "status": "error",
-        "fetched_at": "2026-12-26T06:09:08Z",
-        "items": null,
-        "data_as_of": null,
-        "error": "HTTP 429",
+        "status": "ok",
+        "fetched_at": "2026-12-26T13:23:51Z",
+        "items": 31,
+        "data_as_of": "2026-12-26T06:30:00Z",
+        "error": null,
         "note": null,
         "optional": true
       },
@@ -979,9 +1032,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-26T06:08:56Z",
-        "items": 23,
-        "data_as_of": "2026-12-26T05:23:39Z",
+        "fetched_at": "2026-12-26T13:23:26Z",
+        "items": 26,
+        "data_as_of": "2026-12-26T13:05:14Z",
         "error": null,
         "note": null,
         "optional": false
@@ -990,9 +1043,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-26T06:08:56Z",
+        "fetched_at": "2026-12-26T13:23:26Z",
         "items": 25,
-        "data_as_of": "2026-12-26T05:32:04Z",
+        "data_as_of": "2026-12-26T13:00:57Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1001,9 +1054,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-26T06:08:56Z",
+        "fetched_at": "2026-12-26T13:23:26Z",
         "items": 29,
-        "data_as_of": "2026-12-26T04:58:59Z",
+        "data_as_of": "2026-12-26T13:18:25Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1012,7 +1065,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-26T06:08:56Z",
+        "fetched_at": "2026-12-26T13:23:25Z",
         "items": 0,
         "data_as_of": null,
         "error": null,
@@ -1023,9 +1076,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-26T06:08:57Z",
-        "items": 112,
-        "data_as_of": "2026-12-25T23:27:34Z",
+        "fetched_at": "2026-12-26T13:23:27Z",
+        "items": 117,
+        "data_as_of": "2026-12-26T12:06:51Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1034,7 +1087,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-26T06:08:56Z",
+        "fetched_at": "2026-12-26T13:23:26Z",
         "items": 20,
         "data_as_of": "2026-12-20T16:27:18Z",
         "error": null,
@@ -1045,7 +1098,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-26T06:08:56Z",
+        "fetched_at": "2026-12-26T13:23:26Z",
         "items": 30,
         "data_as_of": "2026-12-23T12:00:00Z",
         "error": null,
