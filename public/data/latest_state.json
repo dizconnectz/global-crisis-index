@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T13:23:25Z",
-  "global_score": 49,
+  "generated_at": "2026-12-26T21:59:54Z",
+  "global_score": 50,
   "band": {
     "key": "high",
     "min": 46,
@@ -11,10 +11,10 @@
     "color": "orange"
   },
   "formula": {
-    "base": 47.62,
-    "boost": 1.63,
+    "base": 47.79,
+    "boost": 2.0,
     "cross_confirmed": true,
-    "max1": 72.9,
+    "max1": 73.4,
     "max2": 57.6,
     "max1_pillar": "geo"
   },
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 72.9,
+      "score": 73.4,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -188,7 +188,8 @@
           "score": 55.0,
           "countries": [
             "russia",
-            "ukraine"
+            "ukraine",
+            "north korea"
           ],
           "sources": [
             "Al Jazeera",
@@ -200,11 +201,11 @@
             "kcci.com",
             "moneycontrol.com"
           ],
-          "article_count": 3,
+          "article_count": 6,
           "links": [
             "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
             "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-            "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+            "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
           ],
           "refs": [
             {
@@ -216,17 +217,61 @@
               "source": "wisn.com"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-              "source": "Reuters (Google News)"
+              "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
             }
           ],
           "link_sources": [
             "kcci.com",
             "wisn.com",
+            "BBC World",
+            "Al Jazeera",
             "Reuters (Google News)"
           ],
           "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-26T13:23:25Z",
+          "last_seen": "2026-12-26T21:59:54Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "geo:chokepoint:73ae71ea05",
+          "pillar": "geo",
+          "category": "chokepoint",
+          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
+          "category_en": "Shipping chokepoint threat",
+          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+          "severity": 85.0,
+          "score": 51.0,
+          "countries": [
+            "iran"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "Reuters (Google News)",
+            "article.wn.com",
+            "bignewsnetwork.com",
+            "enca.com",
+            "euronews.com",
+            "hngn.com",
+            "jpost.com"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ],
+          "link_sources": [
+            "Al Jazeera"
+          ],
+          "first_seen": "2026-11-02T06:11:14Z",
+          "last_seen": "2026-12-26T21:59:54Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -262,7 +307,7 @@
             "redstate.com"
           ],
           "first_seen": "2026-12-20T05:15:18Z",
-          "last_seen": "2026-12-26T13:23:25Z",
+          "last_seen": "2026-12-26T21:59:54Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -276,7 +321,7 @@
           "category_en": "Invasion or declaration of war",
           "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
           "severity": 80.0,
-          "score": 48.0,
+          "score": 45.3,
           "countries": [
             "sudan",
             "ethiopia"
@@ -305,48 +350,6 @@
           "raw_score": null
         },
         {
-          "id": "geo:chokepoint:73ae71ea05",
-          "pillar": "geo",
-          "category": "chokepoint",
-          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-          "category_en": "Shipping chokepoint threat",
-          "title": "How is Iran exporting oil despite the US naval blockade?",
-          "severity": 85.0,
-          "score": 45.0,
-          "countries": [
-            "iran"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "Reuters (Google News)",
-            "article.wn.com",
-            "bignewsnetwork.com",
-            "enca.com",
-            "euronews.com",
-            "hngn.com",
-            "jpost.com"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
-          ],
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-              "source": "Al Jazeera"
-            }
-          ],
-          "link_sources": [
-            "Al Jazeera"
-          ],
-          "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-25T18:47:55Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
           "id": "geo:chokepoint:eda0d7e198",
           "pillar": "geo",
           "category": "chokepoint",
@@ -354,7 +357,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Is Lakshadweep Facing A Blockade ? Administration Responds To Priyanka Gandhi Claims In Lok Sabha",
           "severity": 85.0,
-          "score": 38.2,
+          "score": 36.1,
           "countries": [],
           "sources": [
             "oneindia.com"
@@ -405,11 +408,11 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 111,
+          "value": 118,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 18 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 18 event clusters"
+          "hint": "ยุบรวมเหลือ 14 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 14 event clusters"
         }
       ]
     },
@@ -459,7 +462,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 85,
+          "value": 84,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -507,7 +510,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-15T14:06:38Z",
-          "last_seen": "2026-12-26T13:23:25Z",
+          "last_seen": "2026-12-26T21:59:54Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -542,7 +545,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-26T13:23:25Z",
+          "last_seen": "2026-12-26T21:59:54Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -579,7 +582,40 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-26T13:23:25Z",
+          "last_seen": "2026-12-26T21:59:54Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "bio_infra:cyber_incident:db5b8bf787",
+          "pillar": "bio_infra",
+          "category": "cyber_incident",
+          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+          "category_en": "Actual cyber incident",
+          "title": "Hackers Breach US Air Force’s Flagship Cloud One Platform - tovima.com",
+          "severity": 40.0,
+          "score": 24.0,
+          "countries": [],
+          "sources": [
+            "Reuters (Google News)"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNnQ1UkZGWU1xbzljTk1kalVTMXNaQUFWNDg3eGNHODY5cmcxZ05QVnhTYU1QeEVYWEtlckJKUlFwR0FyOU05WEttTGFZdVpXZ19ORlZqb3pYX0RvVXN3WXBUMEhEYlY2dm52al9ONlFCUDZBbzliYjNEYlNjNGN0ZFcyUm5PWkhhS0Mzc19Mdw?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNnQ1UkZGWU1xbzljTk1kalVTMXNaQUFWNDg3eGNHODY5cmcxZ05QVnhTYU1QeEVYWEtlckJKUlFwR0FyOU05WEttTGFZdVpXZ19ORlZqb3pYX0RvVXN3WXBUMEhEYlY2dm52al9ONlFCUDZBbzliYjNEYlNjNGN0ZFcyUm5PWkhhS0Mzc19Mdw?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-12-26T21:59:54Z",
+          "last_seen": "2026-12-26T21:59:54Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -593,7 +629,7 @@
           "category_en": "Actual cyber incident",
           "title": "Hackers breach French Interior Ministry emails, access sensitive police files - The Standard (HK)",
           "severity": 40.0,
-          "score": 24.0,
+          "score": 22.6,
           "countries": [
             "france"
           ],
@@ -619,42 +655,6 @@
           "location": null,
           "location_en": null,
           "raw_score": null
-        },
-        {
-          "id": "bio_infra:cyber_incident:b801542e1b",
-          "pillar": "bio_infra",
-          "category": "cyber_incident",
-          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-          "category_en": "Actual cyber incident",
-          "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-          "severity": 40.0,
-          "score": 19.5,
-          "countries": [
-            "iran",
-            "france"
-          ],
-          "sources": [
-            "Al Jazeera"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
-          ],
-          "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-              "source": "Al Jazeera"
-            }
-          ],
-          "link_sources": [
-            "Al Jazeera"
-          ],
-          "first_seen": "2026-12-25T04:48:40Z",
-          "last_seen": "2026-12-25T06:21:53Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
         }
       ],
       "metrics": [
@@ -672,7 +672,7 @@
           "key": "cyber",
           "label_th": "เหตุการณ์ไซเบอร์/ระบบล่ม",
           "label_en": "Cyber incidents / outages",
-          "value": 11,
+          "value": 12,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -696,8 +696,8 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 72.9,
-      "contribution": 27.1,
+      "score": 73.4,
+      "contribution": 27.7,
       "headline": "การโจมตีทางอากาศ/ขีปนาวุธ: Russian missiles pummel Ukraine as Christmas truce ends",
       "headline_en": "Air / missile strikes: Russian missiles pummel Ukraine as Christmas truce ends"
     },
@@ -721,139 +721,99 @@
     }
   ],
   "summary": {
-    "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์ที่ทวีความรุนแรงขึ้น ทั้งการโจมตีทางอากาศในยูเครนและสถานการณ์ตึงเครียดในตะวันออกกลาง ส่งผลกระทบต่อตลาดน้ำดิบ Brent และความกังวลด้านอุปทานพลังงาน",
+    "executive_summary_th": "แรงกดดันหลักมาจากความขัดแย้งและภูมิรัฐศาสตร์ โดยเฉพาะการโจมตีทางอากาศ/ขีปนาวุธเกี่ยวกับรัสเซีย–ยูเครน–เกาหลีเหนือ รองลงมาคือเศรษฐกิจ การเงิน และพลังงาน จากความเคลื่อนไหวของดัชนีเซมิคอนดักเตอร์ SOXX และน้ำมันดิบ Brent วิกฤตเริ่มลุกลามข้ามหมวด จึงมีตัวเร่งเชิงระบบเพิ่มเข้ามา",
     "early_warnings_th": [
       {
-        "title": "ความขัดแย้งทางทหารและการโจมตีทางอากาศที่เพิ่มขึ้น",
+        "title": "การปิด/คุกคามช่องแคบเดินเรือ: อิหร่าน",
         "signal_strength": "ปานกลาง",
-        "timeframe": "1-3 เดือน",
-        "evidence_summary": "ขีปนาวุธรัสเซียถล่มยูเครนหลังจากช่วงพักรบวันคริสต์มาสสิ้นสุดลง",
-        "refs": [
-          {
-            "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-            "source": "kcci.com"
-          },
-          {
-            "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-            "source": "wisn.com"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ]
-      },
-      {
-        "title": "การเผชิญหน้าทางภูมิรัฐศาสตร์และการขนส่งน้ำมัน",
-        "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "เรือบรรทุกน้ำมันหลายลำถูกโจมตีนอกชายฝั่งอิรักและสหรัฐอาหรับเอมิเรตส์ท่ามกลางความตึงเครียดในอ่าวเปอร์เซีย",
         "refs": [
           {
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
-            "source": "Reuters (Google News)"
-          },
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
             "source": "Al Jazeera"
           }
-        ]
+        ],
+        "evidence_summary": "พบรายงาน 1 ชิ้นจาก 8 แหล่งข่าว เช่น “Iran says oil tanker ablaze after sea mine collision in Hormuz”"
       },
       {
-        "title": "ความตึงเครียดด้านการทหารและการสรรหาทหาร",
-        "signal_strength": "เฝ้าระวัง",
-        "timeframe": "1-3 เดือน",
-        "evidence_summary": "ปูตินลงนามในกฤษฎีกาเพื่อเกณฑ์ทหาร 286,000 นายในปี 2027",
+        "title": "การรุกรานหรือประกาศสงคราม: คิวบา",
+        "signal_strength": "ปานกลาง",
+        "timeframe": "1-4 สัปดาห์",
         "refs": [
           {
-            "url": "http://en.people.cn/n3/2026/1226/c90000-20533344.html",
-            "source": "en.people.cn"
-          },
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-            "source": "Reuters (Google News)"
+            "url": "https://redstate.com/kyle-becker/2026/12/25/is-a-cuba-invasion-imminent-new-warship-sighting-hints-something-big-is-going-down-n2210891",
+            "source": "redstate.com"
           }
-        ]
+        ],
+        "evidence_summary": "พบรายงาน 1 ชิ้นจาก 2 แหล่งข่าว เช่น “Is a Cuba Invasion Imminent ? New Warship Sighting Hints Something Big Is Going Down . ”"
+      },
+      {
+        "title": "โรคติดต่อร้ายแรง: ซูดาน",
+        "signal_strength": "ปานกลาง",
+        "timeframe": "1-3 เดือน",
+        "refs": [
+          {
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+            "source": "WHO DON"
+          }
+        ],
+        "evidence_summary": "พบรายงาน 1 ชิ้นจาก 1 แหล่งข่าว เช่น “Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025”"
       }
     ],
     "local_notes_th": [
-      "รายงานข่าวการระบาดของโรคความเสี่ยงสูง รวมถึงโรคทางเดินหายใจตะวันออกกลาง (MERS) ในจีน",
-      "รายงานการติดเชื้อไวรัสนิปาห์ในประเทศอินเดีย",
-      "รายงานโรคติดเชื้อไวรัสอีโบลา สายพันธุ์ Bundibugyo ในสาธารณรัฐประชาธิปไตยคองโก",
-      "เหตุแผ่นดินไหวระดับปานกลาง (ความรุนแรง 5.1 แมกนิจูด) ในประเทศจีน"
+      "โรคติดต่อร้ายแรง — จีน: Disease Outbreak News: Middle East respiratory syndrome (MERS) - China (น้ำหนักในดัชนีโลกถูกจำกัดไว้ที่ 25 คะแนนในหมวด)",
+      "โรคติดต่อร้ายแรง — อินเดีย: Disease Outbreak News: Nipah virus infection-India (น้ำหนักในดัชนีโลกถูกจำกัดไว้ที่ 25 คะแนนในหมวด)",
+      "โรคติดต่อร้ายแรง — คองโก: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (น้ำหนักในดัชนีโลกถูกจำกัดไว้ที่ 25 คะแนนในหมวด)",
+      "แผ่นดินไหว — China: Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km. (น้ำหนักในดัชนีโลกถูกจำกัดไว้ที่ 30 คะแนนในหมวด)"
     ],
-    "executive_summary_en": "Current global risk is driven by escalating geopolitical conflicts, including missile strikes in Ukraine and tensions in the Middle East, impacting Brent crude oil markets and energy supply concerns.",
+    "executive_summary_en": "Pressure comes mainly from conflict & geopolitics, especially air / missile strikes involving Russia–Ukraine–North Korea, followed by economy, finance & energy, driven by SOXX semiconductor ETF and Brent crude oil. The crisis is spreading across pillars, so the systemic booster is active.",
     "early_warnings_en": [
       {
-        "title": "Military Conflict and Escalating Air Strikes",
+        "title": "Shipping chokepoint threat: Iran",
         "signal_strength": "ปานกลาง",
-        "timeframe": "1-3 months",
-        "evidence_summary": "Russian missiles pummeled Ukraine as the Christmas truce ended.",
-        "refs": [
-          {
-            "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-            "source": "kcci.com"
-          },
-          {
-            "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-            "source": "wisn.com"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ]
-      },
-      {
-        "title": "Geopolitical Confrontations and Oil Transit",
-        "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-4 weeks",
-        "evidence_summary": "Several tankers were hit off Iraq and the UAE in the latest Gulf escalation.",
         "refs": [
           {
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
-            "source": "Reuters (Google News)"
-          },
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
             "source": "Al Jazeera"
           }
-        ]
+        ],
+        "evidence_summary": "1 report(s) from 8 outlet(s), e.g. “Iran says oil tanker ablaze after sea mine collision in Hormuz”"
       },
       {
-        "title": "Military Tensions and Troop Recruitment",
-        "signal_strength": "เฝ้าระวัง",
-        "timeframe": "1-3 months",
-        "evidence_summary": "Putin signed a decree to recruit 286,000 troops in 2027.",
+        "title": "Invasion or declaration of war: Cuba",
+        "signal_strength": "ปานกลาง",
+        "timeframe": "1-4 weeks",
         "refs": [
           {
-            "url": "http://en.people.cn/n3/2026/1226/c90000-20533344.html",
-            "source": "en.people.cn"
-          },
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-            "source": "Reuters (Google News)"
+            "url": "https://redstate.com/kyle-becker/2026/12/25/is-a-cuba-invasion-imminent-new-warship-sighting-hints-something-big-is-going-down-n2210891",
+            "source": "redstate.com"
           }
-        ]
+        ],
+        "evidence_summary": "1 report(s) from 2 outlet(s), e.g. “Is a Cuba Invasion Imminent ? New Warship Sighting Hints Something Big Is Going Down . ”"
+      },
+      {
+        "title": "High-consequence disease: Sudan",
+        "signal_strength": "ปานกลาง",
+        "timeframe": "1-3 months",
+        "refs": [
+          {
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+            "source": "WHO DON"
+          }
+        ],
+        "evidence_summary": "1 report(s) from 1 outlet(s), e.g. “Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025”"
       }
     ],
     "local_notes_en": [
-      "High-consequence disease outbreak reports including MERS in China.",
-      "Nipah virus infection reports in India.",
-      "Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo.",
-      "Moderate earthquake (Magnitude 5.1M) in China."
+      "High-consequence disease — China: Disease Outbreak News: Middle East respiratory syndrome (MERS) - China (weight in the global index capped at 25 points in its pillar)",
+      "High-consequence disease — India: Disease Outbreak News: Nipah virus infection-India (weight in the global index capped at 25 points in its pillar)",
+      "High-consequence disease — DR Congo: Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (weight in the global index capped at 25 points in its pillar)",
+      "Earthquake — China: Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km. (weight in the global index capped at 30 points in its pillar)"
     ],
-    "source": "gemini",
-    "model": "gemini-2.5-flash",
-    "generated_at": "2026-12-26T13:23:25Z"
+    "source": "template",
+    "model": null,
+    "generated_at": "2026-12-26T21:59:54Z"
   },
   "local_events": [
     {
@@ -885,7 +845,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-20T21:44:19Z",
-      "last_seen": "2026-12-26T13:23:25Z",
+      "last_seen": "2026-12-26T21:59:54Z",
       "is_local": true,
       "location": "จีน",
       "location_en": "China",
@@ -922,7 +882,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-07T08:29:36Z",
-      "last_seen": "2026-12-26T13:23:25Z",
+      "last_seen": "2026-12-26T21:59:54Z",
       "is_local": true,
       "location": "อินเดีย",
       "location_en": "India",
@@ -959,7 +919,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-26T13:23:25Z",
+      "last_seen": "2026-12-26T21:59:54Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -972,7 +932,7 @@
       "category_th": "แผ่นดินไหว",
       "category_en": "Earthquake",
       "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
-      "severity": 43.8,
+      "severity": 41.3,
       "score": 30,
       "countries": [
         "China"
@@ -998,7 +958,7 @@
       "is_local": true,
       "location": "China",
       "location_en": "China",
-      "raw_score": 43.8
+      "raw_score": 41.3
     }
   ],
   "data_status": {
@@ -1010,7 +970,7 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-26T13:23:27Z",
+        "fetched_at": "2026-12-26T21:59:56Z",
         "items": 5,
         "data_as_of": "2026-12-24",
         "error": null,
@@ -1021,7 +981,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-26T13:23:51Z",
+        "fetched_at": "2026-12-26T22:00:14Z",
         "items": 31,
         "data_as_of": "2026-12-26T06:30:00Z",
         "error": null,
@@ -1032,9 +992,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-26T13:23:26Z",
-        "items": 26,
-        "data_as_of": "2026-12-26T13:05:14Z",
+        "fetched_at": "2026-12-26T21:59:54Z",
+        "items": 30,
+        "data_as_of": "2026-12-26T21:38:10Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1043,9 +1003,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-26T13:23:26Z",
+        "fetched_at": "2026-12-26T21:59:54Z",
         "items": 25,
-        "data_as_of": "2026-12-26T13:00:57Z",
+        "data_as_of": "2026-12-26T21:25:48Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1054,9 +1014,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-26T13:23:26Z",
-        "items": 29,
-        "data_as_of": "2026-12-26T13:18:25Z",
+        "fetched_at": "2026-12-26T21:59:55Z",
+        "items": 32,
+        "data_as_of": "2026-12-26T19:39:12Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1065,7 +1025,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-26T13:23:25Z",
+        "fetched_at": "2026-12-26T21:59:54Z",
         "items": 0,
         "data_as_of": null,
         "error": null,
@@ -1076,9 +1036,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-26T13:23:27Z",
-        "items": 117,
-        "data_as_of": "2026-12-26T12:06:51Z",
+        "fetched_at": "2026-12-26T21:59:56Z",
+        "items": 123,
+        "data_as_of": "2026-12-26T21:18:59Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1087,7 +1047,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-26T13:23:26Z",
+        "fetched_at": "2026-12-26T21:59:54Z",
         "items": 20,
         "data_as_of": "2026-12-20T16:27:18Z",
         "error": null,
@@ -1098,7 +1058,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-26T13:23:26Z",
+        "fetched_at": "2026-12-26T21:59:54Z",
         "items": 30,
         "data_as_of": "2026-12-23T12:00:00Z",
         "error": null,
