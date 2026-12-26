@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T18:47:55Z",
-  "global_score": 43,
+  "generated_at": "2026-12-26T06:08:56Z",
+  "global_score": 42,
   "band": {
     "key": "watch",
     "min": 21,
@@ -11,10 +11,10 @@
     "color": "yellow"
   },
   "formula": {
-    "base": 42.62,
+    "base": 41.61,
     "boost": 0.0,
     "cross_confirmed": false,
-    "max1": 69.0,
+    "max1": 66.2,
     "max2": 57.6,
     "max1_pillar": "geo"
   },
@@ -25,9 +25,9 @@
       "score": 25.6,
       "weight": 0.35,
       "effective_weight": 0.35,
-      "status": "ok",
-      "status_th": "ปกติ",
-      "status_en": "Normal",
+      "status": "market_closed",
+      "status_th": "ตลาดปิดสุดสัปดาห์",
+      "status_en": "Market closed (weekend)",
       "note": null,
       "top_events": [],
       "metrics": [
@@ -95,7 +95,7 @@
           "change_pct": -27.28,
           "drawdown_pct": -58.71,
           "score": 9.4,
-          "status": "ok",
+          "status": "market_closed",
           "last_date": "2026-12-24",
           "provider": "yfinance"
         },
@@ -111,7 +111,7 @@
           "change_pct": 1.27,
           "drawdown_pct": -23.28,
           "score": 31.0,
-          "status": "ok",
+          "status": "market_closed",
           "last_date": "2026-12-24",
           "provider": "yfinance"
         },
@@ -127,7 +127,7 @@
           "change_pct": -2.35,
           "drawdown_pct": -31.43,
           "score": 5.0,
-          "status": "ok",
+          "status": "market_closed",
           "last_date": "2026-12-24",
           "provider": "yfinance"
         },
@@ -143,7 +143,7 @@
           "change_pct": 3.26,
           "drawdown_pct": -4.96,
           "score": 12.4,
-          "status": "ok",
+          "status": "market_closed",
           "last_date": "2026-12-24",
           "provider": "yfinance"
         },
@@ -159,7 +159,7 @@
           "change_pct": -4.72,
           "drawdown_pct": -35.07,
           "score": 80.1,
-          "status": "ok",
+          "status": "market_closed",
           "last_date": "2026-12-24",
           "provider": "yfinance"
         }
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 69.0,
+      "score": 66.2,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -185,7 +185,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "How is Iran exporting oil despite the US naval blockade?",
           "severity": 85.0,
-          "score": 51.0,
+          "score": 47.2,
           "countries": [
             "iran"
           ],
@@ -220,6 +220,55 @@
           "raw_score": null
         },
         {
+          "id": "geo:missile_strike:a59ee23b9a",
+          "pillar": "geo",
+          "category": "missile_strike",
+          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+          "category_en": "Air / missile strikes",
+          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+          "severity": 55.0,
+          "score": 44.0,
+          "countries": [
+            "ukraine",
+            "russia"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "BBC World",
+            "Reuters (Google News)",
+            "dailyadvance.com",
+            "durangoherald.com",
+            "independent.co.uk",
+            "moneycontrol.com",
+            "news.az"
+          ],
+          "article_count": 3,
+          "links": [
+            "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+            "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+              "source": "Al Jazeera"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Al Jazeera",
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-11-02T06:11:14Z",
+          "last_seen": "2026-12-26T06:08:56Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
           "id": "geo:chokepoint:eda0d7e198",
           "pillar": "geo",
           "category": "chokepoint",
@@ -227,7 +276,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Is Lakshadweep Facing A Blockade ? Administration Responds To Priyanka Gandhi Claims In Lok Sabha",
           "severity": 85.0,
-          "score": 43.4,
+          "score": 40.2,
           "countries": [],
           "sources": [
             "oneindia.com"
@@ -253,62 +302,6 @@
           "raw_score": null
         },
         {
-          "id": "geo:missile_strike:a59ee23b9a",
-          "pillar": "geo",
-          "category": "missile_strike",
-          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-          "category_en": "Air / missile strikes",
-          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-          "severity": 55.0,
-          "score": 43.0,
-          "countries": [
-            "ukraine",
-            "russia",
-            "iran"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "BBC World",
-            "Reuters (Google News)",
-            "dailyadvance.com",
-            "durangoherald.com",
-            "independent.co.uk",
-            "moneycontrol.com",
-            "news.az"
-          ],
-          "article_count": 5,
-          "links": [
-            "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-            "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-            "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzB4U0JzdDB4Qkh2cEYxTVg1aE4yUVpyck9BNGtkakswRXgyeEctYW9aam5SbnpscHZDVjdNY3ZOU0VHbE5sN0wyZVpRb2MzdGNZbGJRcGY1ZElsRkF1aVlOYkxjcko2WGlzNGh2Rk5rWkFrVzk4TURQbFE2MHZRVVZ4N3NNY3QwZmw2Y0tweWRiU3ZBaHN4UWphTWRLV0tOMW1EZw?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World"
-            },
-            {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-              "source": "Al Jazeera"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzB4U0JzdDB4Qkh2cEYxTVg1aE4yUVpyck9BNGtkakswRXgyeEctYW9aam5SbnpscHZDVjdNY3ZOU0VHbE5sN0wyZVpRb2MzdGNZbGJRcGY1ZElsRkF1aVlOYkxjcko2WGlzNGh2Rk5rWkFrVzk4TURQbFE2MHZRVVZ4N3NNY3QwZmw2Y0tweWRiU3ZBaHN4UWphTWRLV0tOMW1EZw?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "BBC World",
-            "Al Jazeera",
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-24T06:19:51Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
           "id": "geo:invasion:63a890141c",
           "pillar": "geo",
           "category": "invasion",
@@ -316,7 +309,7 @@
           "category_en": "Invasion or declaration of war",
           "title": "Peel police arrest man in Brampton home invasion , shooting – Winnipeg Free Press",
           "severity": 80.0,
-          "score": 40.8,
+          "score": 37.8,
           "countries": [],
           "sources": [
             "winnipegfreepress.com"
@@ -349,7 +342,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "UNICEF warns of worsening humanitarian crisis for Gaza children amid Israeli blockade",
           "severity": 85.0,
-          "score": 38.0,
+          "score": 35.2,
           "countries": [
             "palestine",
             "israel"
@@ -384,7 +377,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 97,
+          "value": 90,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -404,18 +397,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 69,
+          "value": 77,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 10 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 10 event clusters"
+          "hint": "ยุบรวมเหลือ 11 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 11 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 5.8,
+      "score": 5.6,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -458,7 +451,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 95,
+          "value": 83,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -506,7 +499,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-15T14:06:38Z",
-          "last_seen": "2026-12-25T18:47:55Z",
+          "last_seen": "2026-12-26T06:08:56Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -541,7 +534,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-25T18:47:55Z",
+          "last_seen": "2026-12-26T06:08:56Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -578,7 +571,42 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-25T18:47:55Z",
+          "last_seen": "2026-12-26T06:08:56Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "bio_infra:cyber_incident:23e591e8c3",
+          "pillar": "bio_infra",
+          "category": "cyber_incident",
+          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+          "category_en": "Actual cyber incident",
+          "title": "Hackers breach French Interior Ministry emails, access sensitive police files - The Standard (HK)",
+          "severity": 40.0,
+          "score": 24.0,
+          "countries": [
+            "france"
+          ],
+          "sources": [
+            "Reuters (Google News)"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSDJEeTRMSVo2X1dmUkZyVjhLMjZmVzBxcFZTZ2w2YlB0TC16Ry1ZN2txY0ZkMVJ1VTFFb3pFNTBMUU9RTDBoTE9laXhTX0pKRWw1aDEzV0k2WWxEWFQ1QVdfQXpqRWhmU1NFUWdBUXFSa0ZWNnZjTjQwYVNWamluVFVLMW9ydlJqX3VzVUlOZV9sYVZfeGZEMFZQNmFLLWNmNGZBWVdGUlNnaDdwWjMtbkFGdkRNWS1BZk1sdXAtMEdOMWFUS2t3?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSDJEeTRMSVo2X1dmUkZyVjhLMjZmVzBxcFZTZ2w2YlB0TC16Ry1ZN2txY0ZkMVJ1VTFFb3pFNTBMUU9RTDBoTE9laXhTX0pKRWw1aDEzV0k2WWxEWFQ1QVdfQXpqRWhmU1NFUWdBUXFSa0ZWNnZjTjQwYVNWamluVFVLMW9ydlJqX3VzVUlOZV9sYVZfeGZEMFZQNmFLLWNmNGZBWVdGUlNnaDdwWjMtbkFGdkRNWS1BZk1sdXAtMEdOMWFUS2t3?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-12-26T06:08:56Z",
+          "last_seen": "2026-12-26T06:08:56Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -592,7 +620,7 @@
           "category_en": "Actual cyber incident",
           "title": "In call with Macron, Iranian president rejects cyberattack accusations",
           "severity": 40.0,
-          "score": 22.1,
+          "score": 20.4,
           "countries": [
             "iran",
             "france"
@@ -619,39 +647,6 @@
           "location": null,
           "location_en": null,
           "raw_score": null
-        },
-        {
-          "id": "bio_infra:cyber_incident:eebdebf1b8",
-          "pillar": "bio_infra",
-          "category": "cyber_incident",
-          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-          "category_en": "Actual cyber incident",
-          "title": "Cyberattack exposes personal data of 1.1 million in Singapore NHG Health breach - The Standard (HK)",
-          "severity": 40.0,
-          "score": 21.8,
-          "countries": [],
-          "sources": [
-            "Reuters (Google News)"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODRsUkdYYW9WUlpURzlYSUtvTXJBYmVzUWd4ZkFkRnd2ZHdQb1pSRUI2NUstY1ZQQWVyUEY2UmJ3TEhfbkNVNG9sbnE3XzZlT3RYa3FJZTdUaml5N3pzdkZ6cVBwQ0tzN0NjQy1ZRHp4XzVDczJpdGxWc0tnUUx3cUdZT3E3UDZ4WTJHTlVFRTRxaS1WMlVsMWdHcWNhLWY5VVc4MW90Q0FHenBlbG5vanA1OTZKWGVlSUktbWFrcEljZHhtUUZKNzRR?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODRsUkdYYW9WUlpURzlYSUtvTXJBYmVzUWd4ZkFkRnd2ZHdQb1pSRUI2NUstY1ZQQWVyUEY2UmJ3TEhfbkNVNG9sbnE3XzZlT3RYa3FJZTdUaml5N3pzdkZ6cVBwQ0tzN0NjQy1ZRHp4XzVDczJpdGxWc0tnUUx3cUdZT3E3UDZ4WTJHTlVFRTRxaS1WMlVsMWdHcWNhLWY5VVc4MW90Q0FHenBlbG5vanA1OTZKWGVlSUktbWFrcEljZHhtUUZKNzRR?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-12-25T04:52:02Z",
-          "last_seen": "2026-12-25T04:52:02Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
         }
       ],
       "metrics": [
@@ -669,7 +664,7 @@
           "key": "cyber",
           "label_th": "เหตุการณ์ไซเบอร์/ระบบล่ม",
           "label_en": "Cyber incidents / outages",
-          "value": 13,
+          "value": 11,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -693,8 +688,8 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 69.0,
-      "contribution": 24.1,
+      "score": 66.2,
+      "contribution": 23.2,
       "headline": "การปิด/คุกคามช่องแคบเดินเรือ: How is Iran exporting oil despite the US naval blockade?",
       "headline_en": "Shipping chokepoint threat: How is Iran exporting oil despite the US naval blockade?"
     },
@@ -838,7 +833,7 @@
       "Disease Outbreak News regarding Nipah virus infection in India",
       "Disease Outbreak News regarding Ebola disease caused by Bundibugyo virus in DR Congo"
     ],
-    "source": "gemini",
+    "source": "gemini_cached",
     "model": "gemini-2.5-flash",
     "generated_at": "2026-12-25T18:47:55Z"
   },
@@ -872,7 +867,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-20T21:44:19Z",
-      "last_seen": "2026-12-25T18:47:55Z",
+      "last_seen": "2026-12-26T06:08:56Z",
       "is_local": true,
       "location": "จีน",
       "location_en": "China",
@@ -909,7 +904,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-07T08:29:36Z",
-      "last_seen": "2026-12-25T18:47:55Z",
+      "last_seen": "2026-12-26T06:08:56Z",
       "is_local": true,
       "location": "อินเดีย",
       "location_en": "India",
@@ -946,7 +941,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-25T18:47:55Z",
+      "last_seen": "2026-12-26T06:08:56Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -954,15 +949,15 @@
     }
   ],
   "data_status": {
-    "key": "ok",
-    "label_th": "ปกติ",
-    "label_en": "Normal",
+    "key": "market_closed",
+    "label_th": "ตลาดปิดสุดสัปดาห์",
+    "label_en": "Market closed (weekend)",
     "sources": [
       {
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-25T18:47:57Z",
+        "fetched_at": "2026-12-26T06:08:58Z",
         "items": 5,
         "data_as_of": "2026-12-24",
         "error": null,
@@ -973,7 +968,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-25T18:48:08Z",
+        "fetched_at": "2026-12-26T06:09:08Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -984,9 +979,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T18:47:55Z",
-        "items": 28,
-        "data_as_of": "2026-12-25T17:30:13Z",
+        "fetched_at": "2026-12-26T06:08:56Z",
+        "items": 23,
+        "data_as_of": "2026-12-26T05:23:39Z",
         "error": null,
         "note": null,
         "optional": false
@@ -995,9 +990,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T18:47:55Z",
+        "fetched_at": "2026-12-26T06:08:56Z",
         "items": 25,
-        "data_as_of": "2026-12-25T18:23:08Z",
+        "data_as_of": "2026-12-26T05:32:04Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1006,9 +1001,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-25T18:47:56Z",
-        "items": 16,
-        "data_as_of": "2026-12-25T13:41:43Z",
+        "fetched_at": "2026-12-26T06:08:56Z",
+        "items": 29,
+        "data_as_of": "2026-12-26T04:58:59Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1017,7 +1012,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-25T18:47:55Z",
+        "fetched_at": "2026-12-26T06:08:56Z",
         "items": 0,
         "data_as_of": null,
         "error": null,
@@ -1028,9 +1023,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-25T18:47:57Z",
-        "items": 136,
-        "data_as_of": "2026-12-25T16:06:27Z",
+        "fetched_at": "2026-12-26T06:08:57Z",
+        "items": 112,
+        "data_as_of": "2026-12-25T23:27:34Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1039,7 +1034,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-25T18:47:55Z",
+        "fetched_at": "2026-12-26T06:08:56Z",
         "items": 20,
         "data_as_of": "2026-12-20T16:27:18Z",
         "error": null,
@@ -1050,7 +1045,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-25T18:47:55Z",
+        "fetched_at": "2026-12-26T06:08:56Z",
         "items": 30,
         "data_as_of": "2026-12-23T12:00:00Z",
         "error": null,
