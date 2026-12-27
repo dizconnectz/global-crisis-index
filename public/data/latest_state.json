@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T13:33:37Z",
+  "generated_at": "2026-12-27T22:25:45Z",
   "global_score": 49,
   "band": {
     "key": "high",
@@ -11,10 +11,10 @@
     "color": "orange"
   },
   "formula": {
-    "base": 47.37,
-    "boost": 1.79,
+    "base": 47.44,
+    "boost": 1.94,
     "cross_confirmed": true,
-    "max1": 73.1,
+    "max1": 73.3,
     "max2": 57.6,
     "max1_pillar": "geo"
   },
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 73.1,
+      "score": 73.3,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -178,6 +178,61 @@
       "note": null,
       "top_events": [
         {
+          "id": "geo:missile_strike:a59ee23b9a",
+          "pillar": "geo",
+          "category": "missile_strike",
+          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+          "category_en": "Air / missile strikes",
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "severity": 55.0,
+          "score": 55.0,
+          "countries": [
+            "russia",
+            "ukraine"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "BBC World",
+            "Reuters (Google News)",
+            "dailyadvance.com",
+            "durangoherald.com",
+            "independent.co.uk",
+            "kcci.com",
+            "moneycontrol.com"
+          ],
+          "article_count": 4,
+          "links": [
+            "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+            "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLUFhSTJJOTgteTlGcW9nRVFCd29lNHRhSjl1eTVlVmstTjczVUE3dUlKRFlEMXd4VFZtY3EwdjhyMXlCMGh6a1ZEYXNpbjhLRzIwSXdKM19Na01aN3B3YzROMGJUWUhnSTh0c0ZITU1vWERCOFZNYkl2X25mSGFCQXJHNm1sUEhSTW9zNEZsT3Z2TThSNnd2TWo0Snptckx1V2w1ZmZYTzlTcmI1dW9sZURTY0xZODFvREZQX1ZpTlJaWkItWENXazg2RTZNUQ?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+              "source": "Al Jazeera"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLUFhSTJJOTgteTlGcW9nRVFCd29lNHRhSjl1eTVlVmstTjczVUE3dUlKRFlEMXd4VFZtY3EwdjhyMXlCMGh6a1ZEYXNpbjhLRzIwSXdKM19Na01aN3B3YzROMGJUWUhnSTh0c0ZITU1vWERCOFZNYkl2X25mSGFCQXJHNm1sUEhSTW9zNEZsT3Z2TThSNnd2TWo0Snptckx1V2w1ZmZYTzlTcmI1dW9sZURTY0xZODFvREZQX1ZpTlJaWkItWENXazg2RTZNUQ?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "BBC World",
+            "Al Jazeera",
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-11-02T06:11:14Z",
+          "last_seen": "2026-12-27T22:25:45Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
           "id": "geo:missile_strike:8dfd5ff85f",
           "pillar": "geo",
           "category": "missile_strike",
@@ -185,7 +240,7 @@
           "category_en": "Air / missile strikes",
           "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
           "severity": 55.0,
-          "score": 55.0,
+          "score": 51.8,
           "countries": [
             "yemen",
             "saudi arabia",
@@ -201,11 +256,10 @@
             "freemalaysiatoday.com",
             "gulfnews.com"
           ],
-          "article_count": 4,
+          "article_count": 2,
           "links": [
             "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-            "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-            "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5"
+            "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss"
           ],
           "refs": [
             {
@@ -213,79 +267,60 @@
               "source": "BBC World"
             },
             {
-              "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
               "source": "Al Jazeera"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
-              "source": "Reuters (Google News)"
             }
           ],
           "link_sources": [
             "BBC World",
-            "Al Jazeera",
-            "Reuters (Google News)"
+            "Al Jazeera"
           ],
           "first_seen": "2026-11-02T10:22:19Z",
-          "last_seen": "2026-12-27T13:33:37Z",
+          "last_seen": "2026-12-27T22:25:45Z",
           "is_local": false,
           "location": null,
           "location_en": null,
           "raw_score": null
         },
         {
-          "id": "geo:missile_strike:a59ee23b9a",
+          "id": "geo:missile_strike:a383595182",
           "pillar": "geo",
           "category": "missile_strike",
           "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
           "category_en": "Air / missile strikes",
-          "title": "Russian missiles pummel Ukraine as Christmas truce ends",
+          "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
           "severity": 55.0,
-          "score": 49.5,
+          "score": 44.0,
           "countries": [
-            "russia",
-            "ukraine",
-            "north korea"
+            "lebanon",
+            "israel"
           ],
           "sources": [
             "Al Jazeera",
             "BBC World",
-            "Reuters (Google News)",
-            "dailyadvance.com",
-            "durangoherald.com",
-            "independent.co.uk",
-            "kcci.com",
-            "moneycontrol.com"
+            "Reuters (Google News)"
           ],
-          "article_count": 6,
+          "article_count": 2,
           "links": [
-            "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-            "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-            "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+            "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdG5sM0RhdnJEcW01Q3phRnh4WkhBZU93RnR1aWF5aXdKU0tPaUxDWVdfS0p1TGlIX0FyUFc5V2NtMDZJUFJGY2JobGltdzYxLWs3bjNMNlBNLVRLVFI4S0cwSGZsTE4xUEFuNTltYlYwaFVXR0FtYXllYU8ycEhkU0MxZWk1ZUQzRnlXZ3pUazZwX3NUN3pXdnFNWGxpWWgyMWFFVXZMeUo?oc=5"
           ],
           "refs": [
             {
-              "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-              "source": "kcci.com"
-            },
-            {
-              "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-              "source": "wisn.com"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdG5sM0RhdnJEcW01Q3phRnh4WkhBZU93RnR1aWF5aXdKU0tPaUxDWVdfS0p1TGlIX0FyUFc5V2NtMDZJUFJGY2JobGltdzYxLWs3bjNMNlBNLVRLVFI4S0cwSGZsTE4xUEFuNTltYlYwaFVXR0FtYXllYU8ycEhkU0MxZWk1ZUQzRnlXZ3pUazZwX3NUN3pXdnFNWGxpWWgyMWFFVXZMeUo?oc=5",
+              "source": "Reuters (Google News)"
             }
           ],
           "link_sources": [
-            "kcci.com",
-            "wisn.com",
             "BBC World",
-            "Al Jazeera",
             "Reuters (Google News)"
           ],
-          "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-26T21:59:54Z",
+          "first_seen": "2026-12-26T21:59:54Z",
+          "last_seen": "2026-12-27T22:25:45Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -299,7 +334,7 @@
           "category_en": "Shipping chokepoint threat",
           "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
           "severity": 85.0,
-          "score": 45.9,
+          "score": 43.2,
           "countries": [
             "iran"
           ],
@@ -341,7 +376,7 @@
           "category_en": "Air / missile strikes",
           "title": "Israeli forces bombard several areas of southern Syria",
           "severity": 55.0,
-          "score": 44.0,
+          "score": 41.4,
           "countries": [
             "israel",
             "syria",
@@ -376,42 +411,6 @@
           "location": null,
           "location_en": null,
           "raw_score": null
-        },
-        {
-          "id": "geo:invasion:c4e7ac099d",
-          "pillar": "geo",
-          "category": "invasion",
-          "category_th": "การรุกรานหรือประกาศสงคราม",
-          "category_en": "Invasion or declaration of war",
-          "title": "Is a Cuba Invasion Imminent ? New Warship Sighting Hints Something Big Is Going Down . ",
-          "severity": 80.0,
-          "score": 43.2,
-          "countries": [
-            "cuba"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "redstate.com"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://redstate.com/kyle-becker/2026/12/25/is-a-cuba-invasion-imminent-new-warship-sighting-hints-something-big-is-going-down-n2210891"
-          ],
-          "refs": [
-            {
-              "url": "https://redstate.com/kyle-becker/2026/12/25/is-a-cuba-invasion-imminent-new-warship-sighting-hints-something-big-is-going-down-n2210891",
-              "source": "redstate.com"
-            }
-          ],
-          "link_sources": [
-            "redstate.com"
-          ],
-          "first_seen": "2026-12-20T05:15:18Z",
-          "last_seen": "2026-12-26T21:59:54Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
         }
       ],
       "metrics": [
@@ -419,7 +418,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 94,
+          "value": 93,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -439,11 +438,11 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 89,
+          "value": 83,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 11 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 11 event clusters"
+          "hint": "ยุบรวมเหลือ 9 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 9 event clusters"
         }
       ]
     },
@@ -493,7 +492,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 65,
+          "value": 69,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -541,7 +540,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-15T14:06:38Z",
-          "last_seen": "2026-12-27T13:33:37Z",
+          "last_seen": "2026-12-27T22:25:45Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -576,7 +575,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-27T13:33:37Z",
+          "last_seen": "2026-12-27T22:25:45Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -613,7 +612,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-27T13:33:37Z",
+          "last_seen": "2026-12-27T22:25:45Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -627,7 +626,7 @@
           "category_en": "Actual cyber incident",
           "title": "Hackers Breach US Air Force’s Flagship Cloud One Platform - tovima.com",
           "severity": 40.0,
-          "score": 22.8,
+          "score": 21.5,
           "countries": [],
           "sources": [
             "Reuters (Google News)"
@@ -660,7 +659,7 @@
           "category_en": "Actual cyber incident",
           "title": "Hackers breach French Interior Ministry emails, access sensitive police files - The Standard (HK)",
           "severity": 40.0,
-          "score": 20.4,
+          "score": 19.2,
           "countries": [
             "france"
           ],
@@ -703,7 +702,7 @@
           "key": "cyber",
           "label_th": "เหตุการณ์ไซเบอร์/ระบบล่ม",
           "label_en": "Cyber incidents / outages",
-          "value": 12,
+          "value": 11,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -727,10 +726,10 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 73.1,
-      "contribution": 27.4,
-      "headline": "การโจมตีทางอากาศ/ขีปนาวุธ: Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "headline_en": "Air / missile strikes: Two women killed by intercepted Houthi missile debris in Riyadh, officials say"
+      "score": 73.3,
+      "contribution": 27.6,
+      "headline": "การโจมตีทางอากาศ/ขีปนาวุธ: Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "headline_en": "Air / missile strikes: Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
     },
     {
       "pillar": "econ",
@@ -866,7 +865,7 @@
       "Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo.",
       "An orange earthquake (Magnitude 5.1M, Depth: 10km) in China affecting 20 million people within 100km."
     ],
-    "source": "gemini",
+    "source": "gemini_cached",
     "model": "gemini-2.5-flash",
     "generated_at": "2026-12-27T13:33:37Z"
   },
@@ -900,7 +899,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-20T21:44:19Z",
-      "last_seen": "2026-12-27T13:33:37Z",
+      "last_seen": "2026-12-27T22:25:45Z",
       "is_local": true,
       "location": "จีน",
       "location_en": "China",
@@ -937,7 +936,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-07T08:29:36Z",
-      "last_seen": "2026-12-27T13:33:37Z",
+      "last_seen": "2026-12-27T22:25:45Z",
       "is_local": true,
       "location": "อินเดีย",
       "location_en": "India",
@@ -974,7 +973,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-27T13:33:37Z",
+      "last_seen": "2026-12-27T22:25:45Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -987,7 +986,7 @@
       "category_th": "แผ่นดินไหว",
       "category_en": "Earthquake",
       "title": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.",
-      "severity": 37.2,
+      "severity": 35.0,
       "score": 30,
       "countries": [
         "China"
@@ -1013,7 +1012,7 @@
       "is_local": true,
       "location": "China",
       "location_en": "China",
-      "raw_score": 37.2
+      "raw_score": 35.0
     }
   ],
   "data_status": {
@@ -1025,7 +1024,7 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-27T13:33:39Z",
+        "fetched_at": "2026-12-27T22:25:47Z",
         "items": 5,
         "data_as_of": "2026-12-24",
         "error": null,
@@ -1036,7 +1035,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-27T13:33:48Z",
+        "fetched_at": "2026-12-27T22:25:57Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -1047,9 +1046,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-27T13:33:37Z",
-        "items": 33,
-        "data_as_of": "2026-12-27T12:53:59Z",
+        "fetched_at": "2026-12-27T22:25:45Z",
+        "items": 24,
+        "data_as_of": "2026-12-27T21:55:31Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1058,9 +1057,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-27T13:33:37Z",
+        "fetched_at": "2026-12-27T22:25:45Z",
         "items": 25,
-        "data_as_of": "2026-12-27T13:09:16Z",
+        "data_as_of": "2026-12-27T20:50:19Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1069,9 +1068,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-27T13:33:37Z",
-        "items": 31,
-        "data_as_of": "2026-12-27T12:59:24Z",
+        "fetched_at": "2026-12-27T22:25:45Z",
+        "items": 34,
+        "data_as_of": "2026-12-27T21:39:12Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1080,7 +1079,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-27T13:33:37Z",
+        "fetched_at": "2026-12-27T22:25:45Z",
         "items": 0,
         "data_as_of": null,
         "error": null,
@@ -1091,9 +1090,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-27T13:33:38Z",
-        "items": 91,
-        "data_as_of": "2026-12-27T12:07:15Z",
+        "fetched_at": "2026-12-27T22:25:47Z",
+        "items": 97,
+        "data_as_of": "2026-12-27T22:04:19Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1102,7 +1101,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-27T13:33:37Z",
+        "fetched_at": "2026-12-27T22:25:45Z",
         "items": 20,
         "data_as_of": "2026-12-20T16:27:18Z",
         "error": null,
@@ -1113,7 +1112,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-27T13:33:37Z",
+        "fetched_at": "2026-12-27T22:25:45Z",
         "items": 30,
         "data_as_of": "2026-12-23T12:00:00Z",
         "error": null,

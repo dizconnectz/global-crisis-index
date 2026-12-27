@@ -7,31 +7,72 @@
         "category": "conflict",
         "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
         "category_en": "Armed conflict",
-        "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
         "severity": 30.0,
-        "score": 18.0,
+        "score": 24.0,
         "countries": [
           "lebanon",
-          "israel"
+          "israel",
+          "palestine"
         ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World"
+        ],
+        "article_count": 3,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:e8b79eebaa": {
+        "id": "geo:conflict:e8b79eebaa",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
         "sources": [
           "BBC World"
         ],
         "article_count": 1,
         "links": [
-          "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
         ],
         "refs": [
           {
-            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
           }
         ],
         "link_sources": [
           "BBC World"
         ],
-        "first_seen": "2026-12-27T13:33:37Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "first_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -45,7 +86,7 @@
         "category_en": "Air / missile strikes",
         "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
         "severity": 55.0,
-        "score": 55.0,
+        "score": 51.8,
         "countries": [
           "yemen",
           "saudi arabia",
@@ -61,11 +102,10 @@
           "freemalaysiatoday.com",
           "gulfnews.com"
         ],
-        "article_count": 4,
+        "article_count": 2,
         "links": [
           "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-          "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5"
+          "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss"
         ],
         "refs": [
           {
@@ -73,11 +113,61 @@
             "source": "BBC World"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+            "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-02T10:22:19Z",
+        "last_seen": "2026-12-27T22:25:45Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:a59ee23b9a": {
+        "id": "geo:missile_strike:a59ee23b9a",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "severity": 55.0,
+        "score": 55.0,
+        "countries": [
+          "russia",
+          "ukraine"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "dailyadvance.com",
+          "durangoherald.com",
+          "independent.co.uk",
+          "kcci.com",
+          "moneycontrol.com"
+        ],
+        "article_count": 4,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+          "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLUFhSTJJOTgteTlGcW9nRVFCd29lNHRhSjl1eTVlVmstTjczVUE3dUlKRFlEMXd4VFZtY3EwdjhyMXlCMGh6a1ZEYXNpbjhLRzIwSXdKM19Na01aN3B3YzROMGJUWUhnSTh0c0ZITU1vWERCOFZNYkl2X25mSGFCQXJHNm1sUEhSTW9zNEZsT3Z2TThSNnd2TWo0Snptckx1V2w1ZmZYTzlTcmI1dW9sZURTY0xZODFvREZQX1ZpTlJaWkItWENXazg2RTZNUQ?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
             "source": "Al Jazeera"
           },
           {
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLUFhSTJJOTgteTlGcW9nRVFCd29lNHRhSjl1eTVlVmstTjczVUE3dUlKRFlEMXd4VFZtY3EwdjhyMXlCMGh6a1ZEYXNpbjhLRzIwSXdKM19Na01aN3B3YzROMGJUWUhnSTh0c0ZITU1vWERCOFZNYkl2X25mSGFCQXJHNm1sUEhSTW9zNEZsT3Z2TThSNnd2TWo0Snptckx1V2w1ZmZYTzlTcmI1dW9sZURTY0xZODFvREZQX1ZpTlJaWkItWENXazg2RTZNUQ?oc=5",
             "source": "Reuters (Google News)"
           }
         ],
@@ -86,8 +176,202 @@
           "Al Jazeera",
           "Reuters (Google News)"
         ],
-        "first_seen": "2026-11-02T10:22:19Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-12-27T22:25:45Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:a383595182": {
+        "id": "geo:missile_strike:a383595182",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+        "severity": 55.0,
+        "score": 44.0,
+        "countries": [
+          "lebanon",
+          "israel"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+          "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdG5sM0RhdnJEcW01Q3phRnh4WkhBZU93RnR1aWF5aXdKU0tPaUxDWVdfS0p1TGlIX0FyUFc5V2NtMDZJUFJGY2JobGltdzYxLWs3bjNMNlBNLVRLVFI4S0cwSGZsTE4xUEFuNTltYlYwaFVXR0FtYXllYU8ycEhkU0MxZWk1ZUQzRnlXZ3pUazZwX3NUN3pXdnFNWGxpWWgyMWFFVXZMeUo?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdG5sM0RhdnJEcW01Q3phRnh4WkhBZU93RnR1aWF5aXdKU0tPaUxDWVdfS0p1TGlIX0FyUFc5V2NtMDZJUFJGY2JobGltdzYxLWs3bjNMNlBNLVRLVFI4S0cwSGZsTE4xUEFuNTltYlYwaFVXR0FtYXllYU8ycEhkU0MxZWk1ZUQzRnlXZ3pUazZwX3NUN3pXdnFNWGxpWWgyMWFFVXZMeUo?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-26T21:59:54Z",
+        "last_seen": "2026-12-27T22:25:45Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:c4e7ac099d": {
+        "id": "geo:sanctions:c4e7ac099d",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Why are tensions high between the US and Cuba right now?",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "cuba"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-19T05:25:04Z",
+        "last_seen": "2026-12-27T22:25:45Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:73ae71ea05": {
+        "id": "geo:conflict:73ae71ea05",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+        "severity": 30.0,
+        "score": 24.0,
+        "countries": [
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "nypost.com",
+          "truthout.org",
+          "wfmz.com"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+          "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzBVSWNiN1NQd0s2M2I4QjFZTXU1dGd4MVA2TmMwRl91X0RBeG5PVy13YURDbmc1bExWejg0VldsM01iR2Q2MVBTWFkyVlNTb1AtLVB0bXRLZV9GNEVXbE5Sb2xCWFRjTE5hcG5SbTZVdmRYVXlZMUp1Skt5Q3Zja0w3VVR0X1NKRnVMU3FVNHhlcGhEakxrWFJ0aG5CNXhhUmFaWmVFU2xGdTRfRlBud3I0YWQyRzQ?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzBVSWNiN1NQd0s2M2I4QjFZTXU1dGd4MVA2TmMwRl91X0RBeG5PVy13YURDbmc1bExWejg0VldsM01iR2Q2MVBTWFkyVlNTb1AtLVB0bXRLZV9GNEVXbE5Sb2xCWFRjTE5hcG5SbTZVdmRYVXlZMUp1Skt5Q3Zja0w3VVR0X1NKRnVMU3FVNHhlcGhEakxrWFJ0aG5CNXhhUmFaWmVFU2xGdTRfRlBud3I0YWQyRzQ?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-02T07:08:00Z",
+        "last_seen": "2026-12-27T22:25:45Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:46eb8b3d43": {
+        "id": "geo:conflict:46eb8b3d43",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "palestine"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-19T12:27:21Z",
+        "last_seen": "2026-12-27T22:25:45Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:254a6091ab": {
+        "id": "geo:conflict:254a6091ab",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "At least 21 killed in Cameroon stadium crush ahead of concert - Reuters",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-27T22:25:45Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -124,39 +408,6 @@
           "BBC World"
         ],
         "first_seen": "2026-12-14T14:26:17Z",
-        "last_seen": "2026-12-27T13:33:37Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:e8b79eebaa": {
-        "id": "geo:conflict:e8b79eebaa",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [],
-        "sources": [
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-27T05:57:22Z",
         "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
@@ -312,42 +563,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:sanctions:c4e7ac099d": {
-        "id": "geo:sanctions:c4e7ac099d",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "Why are tensions high between the US and Cuba right now?",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "cuba"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-27T13:33:37Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:missile_strike:b6a18e0a51": {
         "id": "geo:missile_strike:b6a18e0a51",
         "pillar": "geo",
@@ -387,90 +602,6 @@
         ],
         "first_seen": "2026-12-16T21:11:59Z",
         "last_seen": "2026-12-27T13:33:37Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:73ae71ea05": {
-        "id": "geo:conflict:73ae71ea05",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "iran"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "nypost.com",
-          "truthout.org",
-          "wfmz.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T07:08:00Z",
-        "last_seen": "2026-12-27T13:33:37Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:missile_strike:a383595182": {
-        "id": "geo:missile_strike:a383595182",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Hezbollah's top military commander killed in Israeli air strike",
-        "severity": 55.0,
-        "score": 44.0,
-        "countries": [
-          "lebanon",
-          "israel",
-          "syria"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "BBC World",
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-26T21:59:54Z",
-        "last_seen": "2026-12-27T05:57:22Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -652,64 +783,6 @@
         ],
         "first_seen": "2026-12-26T13:23:25Z",
         "last_seen": "2026-12-27T05:57:22Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:missile_strike:a59ee23b9a": {
-        "id": "geo:missile_strike:a59ee23b9a",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Russian missiles pummel Ukraine as Christmas truce ends",
-        "severity": 55.0,
-        "score": 55.0,
-        "countries": [
-          "russia",
-          "ukraine",
-          "north korea"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "dailyadvance.com",
-          "durangoherald.com",
-          "independent.co.uk",
-          "kcci.com",
-          "moneycontrol.com"
-        ],
-        "article_count": 6,
-        "links": [
-          "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-          "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-          "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-            "source": "kcci.com"
-          },
-          {
-            "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-            "source": "wisn.com"
-          },
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "kcci.com",
-          "wisn.com",
-          "BBC World",
-          "Al Jazeera",
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-26T21:59:54Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2600,41 +2673,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:46eb8b3d43": {
-        "id": "geo:conflict:46eb8b3d43",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "palestine"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-19T12:27:21Z",
-        "last_seen": "2026-12-21T05:51:24Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:conflict:b794b0d588": {
         "id": "geo:conflict:b794b0d588",
         "pillar": "geo",
@@ -2892,41 +2930,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:c705264ec3": {
-        "id": "geo:conflict:c705264ec3",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "russia"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-17T13:23:12Z",
-        "last_seen": "2026-12-19T21:27:51Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:sanctions:62204bb407": {
         "id": "geo:sanctions:62204bb407",
         "pillar": "geo",
@@ -3165,39 +3168,6 @@
         ],
         "link_sources": [
           "philippinetimes.com"
-        ],
-        "first_seen": "2026-12-18T05:34:13Z",
-        "last_seen": "2026-12-18T05:34:13Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:9cfcff653d": {
-        "id": "geo:sanctions:9cfcff653d",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "Ministry : Process of lifting CAATSA sanctions on Türkiye and procuring F - 35 fighter jets to begin after S - 400 transfer",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "en.apa.az"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://en.apa.az/asia/ministry-process-of-lifting-caatsa-sanctions-on-turkiye-and-procuring-f-35-fighter-jets-to-begin-after-s-400-transfer-542876"
-        ],
-        "refs": [
-          {
-            "url": "https://en.apa.az/asia/ministry-process-of-lifting-caatsa-sanctions-on-turkiye-and-procuring-f-35-fighter-jets-to-begin-after-s-400-transfer-542876",
-            "source": "en.apa.az"
-          }
-        ],
-        "link_sources": [
-          "en.apa.az"
         ],
         "first_seen": "2026-12-18T05:34:13Z",
         "last_seen": "2026-12-18T05:34:13Z",
@@ -3448,7 +3418,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-20T21:44:19Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": true,
         "location": "จีน",
         "location_en": "China",
@@ -3485,7 +3455,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": true,
         "location": "อินเดีย",
         "location_en": "India",
@@ -3520,7 +3490,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3557,7 +3527,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3594,7 +3564,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -3629,7 +3599,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-15T14:06:38Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3662,7 +3632,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3695,7 +3665,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3728,7 +3698,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3761,7 +3731,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3794,7 +3764,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3827,7 +3797,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3860,7 +3830,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3893,7 +3863,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3926,7 +3896,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3959,7 +3929,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3992,7 +3962,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4025,7 +3995,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4058,7 +4028,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4091,7 +4061,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4124,7 +4094,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4157,7 +4127,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4190,7 +4160,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4223,7 +4193,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4256,7 +4226,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4289,7 +4259,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4322,7 +4292,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4355,7 +4325,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4388,7 +4358,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4421,7 +4391,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T22:25:45Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4901,60 +4871,25 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "bio_infra:cyber_incident:ab65d8b961": {
-        "id": "bio_infra:cyber_incident:ab65d8b961",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "canada"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-18T05:34:13Z",
-        "last_seen": "2026-12-18T05:34:13Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     }
   },
   "last_valid": {
     "econ": {
       "score": 24.7,
-      "as_of": "2026-12-27T13:33:37Z"
+      "as_of": "2026-12-27T22:25:45Z"
     },
     "geo": {
-      "score": 73.1,
-      "as_of": "2026-12-27T13:33:37Z"
+      "score": 73.3,
+      "as_of": "2026-12-27T22:25:45Z"
     },
     "nat": {
       "score": 30.0,
-      "as_of": "2026-12-27T13:33:37Z"
+      "as_of": "2026-12-27T22:25:45Z"
     },
     "bio_infra": {
       "score": 57.6,
-      "as_of": "2026-12-27T13:33:37Z"
+      "as_of": "2026-12-27T22:25:45Z"
     }
   },
   "econ_indicators": {
@@ -4963,7 +4898,7 @@
       "change_pct": -27.28,
       "drawdown_pct": -58.71,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-27T13:33:37Z",
+      "as_of": "2026-12-27T22:25:45Z",
       "provider": "yfinance"
     },
     "brent": {
@@ -4971,7 +4906,7 @@
       "change_pct": -1.92,
       "drawdown_pct": -25.69,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-27T13:33:37Z",
+      "as_of": "2026-12-27T22:25:45Z",
       "provider": "yfinance"
     },
     "gold": {
@@ -4979,7 +4914,7 @@
       "change_pct": -2.23,
       "drawdown_pct": -31.34,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-27T13:33:37Z",
+      "as_of": "2026-12-27T22:25:45Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -4987,7 +4922,7 @@
       "change_pct": 3.26,
       "drawdown_pct": -4.96,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-27T13:33:37Z",
+      "as_of": "2026-12-27T22:25:45Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -4995,7 +4930,7 @@
       "change_pct": -4.72,
       "drawdown_pct": -35.07,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-27T13:33:37Z",
+      "as_of": "2026-12-27T22:25:45Z",
       "provider": "yfinance"
     }
   },
@@ -5139,6 +5074,6 @@
     },
     "generated_at": "2026-12-27T13:33:37Z"
   },
-  "updated_at": "2026-12-27T13:33:37Z",
+  "updated_at": "2026-12-27T22:25:45Z",
   "version": 1
 }
