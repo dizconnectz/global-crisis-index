@@ -1,6 +1,437 @@
 {
   "active_events": {
     "geo": {
+      "geo:conflict:a383595182": {
+        "id": "geo:conflict:a383595182",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "lebanon",
+          "israel"
+        ],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-27T13:33:37Z",
+        "last_seen": "2026-12-27T13:33:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:8dfd5ff85f": {
+        "id": "geo:missile_strike:8dfd5ff85f",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+        "severity": 55.0,
+        "score": 55.0,
+        "countries": [
+          "yemen",
+          "saudi arabia",
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "asiaone.com",
+          "bignewsnetwork.com",
+          "clickorlando.com",
+          "freemalaysiatoday.com",
+          "gulfnews.com"
+        ],
+        "article_count": 4,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+          "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-02T10:22:19Z",
+        "last_seen": "2026-12-27T13:33:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:c705264ec3": {
+        "id": "geo:missile_strike:c705264ec3",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "severity": 55.0,
+        "score": 33.0,
+        "countries": [
+          "russia"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-14T14:26:17Z",
+        "last_seen": "2026-12-27T13:33:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:e8b79eebaa": {
+        "id": "geo:conflict:e8b79eebaa",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:a59ee23b9a": {
+        "id": "geo:conflict:a59ee23b9a",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+        "severity": 30.0,
+        "score": 27.0,
+        "countries": [
+          "ukraine",
+          "russia"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "abcnews.com",
+          "aol.co.uk",
+          "channelnewsasia.com",
+          "edp24.co.uk",
+          "en.people.cn"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-12-27T13:33:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:90d014520e": {
+        "id": "geo:conflict:90d014520e",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+        "severity": 30.0,
+        "score": 20.3,
+        "countries": [
+          "brazil"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-27T13:33:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:3ab9380fa2": {
+        "id": "geo:sanctions:3ab9380fa2",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "China warns of global economic chaos over US chip law",
+        "severity": 40.0,
+        "score": 30.4,
+        "countries": [
+          "china"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-11T15:20:26Z",
+        "last_seen": "2026-12-27T13:33:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:c6b8b6f652": {
+        "id": "geo:conflict:c6b8b6f652",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Rescuers search for survivors after deadly Ecuador landslides",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-26T06:08:56Z",
+        "last_seen": "2026-12-27T13:33:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:c4e7ac099d": {
+        "id": "geo:sanctions:c4e7ac099d",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Why are tensions high between the US and Cuba right now?",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "cuba"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-19T05:25:04Z",
+        "last_seen": "2026-12-27T13:33:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:b6a18e0a51": {
+        "id": "geo:missile_strike:b6a18e0a51",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Israeli forces bombard several areas of southern Syria",
+        "severity": 55.0,
+        "score": 44.0,
+        "countries": [
+          "israel",
+          "syria",
+          "lebanon"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "article_count": 3,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+          "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdm9md09KWUtrM0dGdHFCUl9PVzdCRnFsQl9jdVFPR1JRcC1BRGU5aHhaZjNXS3MzOEliVC1pQmozWV9NWGZaTDVxRkV3X1Y4MmR1QnJxQlpfQkZpbVVRMExYS3pvclFCcW9sT0pQQ2lydkVWV2cyYXVwOUZnUTY5Q1NjalpoX1d1R0FZU3pqODRNb3RpSVNlTS1POWlzOEFYMjJIc2RzUVpOTFN5enNDQmIyZEZral9GMmZoSl9xdXhCOXZWVC1sNGQwb2ZGTXd3a2Z6MEc5aXRJNGdVb0w0TVYzMlNmU3VDZTFZ0gHcAUFVX3lxTE00YV9sVjFPQUEydWsyMHdCUGprc2k1LXpVUEVNSTViakhXZE4wRVREV3QxWGU5b1dtYTZWUVpjcUpZWGNnd0Q0RFdRNDZVWUVNc0hUWjF0cEtuSHJTOGdUa2dxY3ZnZUgyVFlSa21jdUpNd2xkZ2dteXotNVZscWgyam9rdWxLNVY3ekJ6UmNBeVYyWDJUMElOSENmSFgxSEdhalpxX3JNMTdtazhuUTFwdWEtTTBmTG91SEJQaWNoZE1YdWZYTTllaHZpMm40WXk3ZWFBTUpldUZVU24?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdm9md09KWUtrM0dGdHFCUl9PVzdCRnFsQl9jdVFPR1JRcC1BRGU5aHhaZjNXS3MzOEliVC1pQmozWV9NWGZaTDVxRkV3X1Y4MmR1QnJxQlpfQkZpbVVRMExYS3pvclFCcW9sT0pQQ2lydkVWV2cyYXVwOUZnUTY5Q1NjalpoX1d1R0FZU3pqODRNb3RpSVNlTS1POWlzOEFYMjJIc2RzUVpOTFN5enNDQmIyZEZral9GMmZoSl9xdXhCOXZWVC1sNGQwb2ZGTXd3a2Z6MEc5aXRJNGdVb0w0TVYzMlNmU3VDZTFZ0gHcAUFVX3lxTE00YV9sVjFPQUEydWsyMHdCUGprc2k1LXpVUEVNSTViakhXZE4wRVREV3QxWGU5b1dtYTZWUVpjcUpZWGNnd0Q0RFdRNDZVWUVNc0hUWjF0cEtuSHJTOGdUa2dxY3ZnZUgyVFlSa21jdUpNd2xkZ2dteXotNVZscWgyam9rdWxLNVY3ekJ6UmNBeVYyWDJUMElOSENmSFgxSEdhalpxX3JNMTdtazhuUTFwdWEtTTBmTG91SEJQaWNoZE1YdWZYTTllaHZpMm40WXk3ZWFBTUpldUZVU24?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-16T21:11:59Z",
+        "last_seen": "2026-12-27T13:33:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:73ae71ea05": {
+        "id": "geo:conflict:73ae71ea05",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "iran"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "nypost.com",
+          "truthout.org",
+          "wfmz.com"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-11-02T07:08:00Z",
+        "last_seen": "2026-12-27T13:33:37Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
       "geo:missile_strike:a383595182": {
         "id": "geo:missile_strike:a383595182",
         "pillar": "geo",
@@ -39,275 +470,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-26T21:59:54Z",
-        "last_seen": "2026-12-27T05:57:22Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:a59ee23b9a": {
-        "id": "geo:conflict:a59ee23b9a",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-        "severity": 30.0,
-        "score": 28.4,
-        "countries": [
-          "ukraine",
-          "russia",
-          "poland",
-          "nato"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "abcnews.com",
-          "aol.co.uk",
-          "channelnewsasia.com",
-          "edp24.co.uk",
-          "en.people.cn"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "BBC World",
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-27T05:57:22Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:missile_strike:c705264ec3": {
-        "id": "geo:missile_strike:c705264ec3",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [
-          "russia"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-14T14:26:17Z",
-        "last_seen": "2026-12-27T05:57:22Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:e8b79eebaa": {
-        "id": "geo:conflict:e8b79eebaa",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [],
-        "sources": [
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-27T05:57:22Z",
-        "last_seen": "2026-12-27T05:57:22Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:90d014520e": {
-        "id": "geo:conflict:90d014520e",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-        "severity": 30.0,
-        "score": 21.4,
-        "countries": [
-          "brazil"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-26T06:08:56Z",
-        "last_seen": "2026-12-27T05:57:22Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:3ab9380fa2": {
-        "id": "geo:sanctions:3ab9380fa2",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "China warns of global economic chaos over US chip law",
-        "severity": 40.0,
-        "score": 32.0,
-        "countries": [
-          "china"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "BBC World",
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-11T15:20:26Z",
-        "last_seen": "2026-12-27T05:57:22Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:c6b8b6f652": {
-        "id": "geo:conflict:c6b8b6f652",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Rescuers search for survivors after deadly Ecuador landslides",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [],
-        "sources": [
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-26T06:08:56Z",
-        "last_seen": "2026-12-27T05:57:22Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:c4e7ac099d": {
-        "id": "geo:sanctions:c4e7ac099d",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "Why are tensions high between the US and Cuba right now?",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "cuba"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-19T05:25:04Z",
         "last_seen": "2026-12-27T05:57:22Z",
         "is_local": false,
         "location": null,
@@ -583,49 +745,6 @@
           "redstate.com"
         ],
         "first_seen": "2026-12-20T05:15:18Z",
-        "last_seen": "2026-12-26T21:59:54Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:missile_strike:8dfd5ff85f": {
-        "id": "geo:missile_strike:8dfd5ff85f",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [
-          "saudi arabia",
-          "yemen"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "asiaone.com",
-          "bignewsnetwork.com",
-          "clickorlando.com",
-          "freemalaysiatoday.com",
-          "gulfnews.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T10:22:19Z",
         "last_seen": "2026-12-26T21:59:54Z",
         "is_local": false,
         "location": null,
@@ -1663,46 +1782,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-16T21:11:59Z",
-        "last_seen": "2026-12-24T06:19:51Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:73ae71ea05": {
-        "id": "geo:conflict:73ae71ea05",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "iran"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "nypost.com",
-          "truthout.org",
-          "wfmz.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-11-02T07:08:00Z",
         "last_seen": "2026-12-24T06:19:51Z",
         "is_local": false,
         "location": null,
@@ -2848,39 +2927,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:16a9326dbb": {
-        "id": "geo:conflict:16a9326dbb",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Why is the world fighting over AI chips?",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-19T12:27:21Z",
-        "last_seen": "2026-12-19T12:27:21Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:sanctions:62204bb407": {
         "id": "geo:sanctions:62204bb407",
         "pillar": "geo",
@@ -2978,75 +3024,6 @@
         ],
         "first_seen": "2026-12-19T05:25:04Z",
         "last_seen": "2026-12-19T05:25:04Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:terror:8accff43fa": {
-        "id": "geo:terror:8accff43fa",
-        "pillar": "geo",
-        "category": "terror",
-        "category_th": "การก่อการร้าย",
-        "category_en": "Terrorism",
-        "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-        "severity": 35.0,
-        "score": 21.0,
-        "countries": [],
-        "sources": [
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-18T12:57:58Z",
-        "last_seen": "2026-12-18T12:57:58Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:coup_unrest:0c5abc2fdb": {
-        "id": "geo:coup_unrest:0c5abc2fdb",
-        "pillar": "geo",
-        "category": "coup_unrest",
-        "category_th": "รัฐประหาร/ความไม่สงบทางการเมือง",
-        "category_en": "Coup / political unrest",
-        "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
-        "severity": 35.0,
-        "score": 21.0,
-        "countries": [
-          "israel",
-          "palestine"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-18T12:57:58Z",
-        "last_seen": "2026-12-18T12:57:58Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3407,42 +3384,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:missile_strike:b6a18e0a51": {
-        "id": "geo:missile_strike:b6a18e0a51",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
-        "severity": 55.0,
-        "score": 33.0,
-        "countries": [
-          "israel",
-          "syria"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-16T21:11:59Z",
-        "last_seen": "2026-12-16T21:11:59Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:chokepoint:f6a05a6662": {
         "id": "geo:chokepoint:f6a05a6662",
         "pillar": "geo",
@@ -3507,7 +3448,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-20T21:44:19Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": true,
         "location": "จีน",
         "location_en": "China",
@@ -3544,7 +3485,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": true,
         "location": "อินเดีย",
         "location_en": "India",
@@ -3579,7 +3520,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3616,7 +3557,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3653,7 +3594,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -3688,7 +3629,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-15T14:06:38Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3721,7 +3662,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3754,7 +3695,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3787,7 +3728,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3820,7 +3761,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3853,7 +3794,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3886,7 +3827,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3919,7 +3860,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3952,7 +3893,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3985,7 +3926,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4018,7 +3959,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4051,7 +3992,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4084,7 +4025,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4117,7 +4058,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4150,7 +4091,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4183,7 +4124,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4216,7 +4157,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4249,7 +4190,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4282,7 +4223,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4315,7 +4256,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4348,7 +4289,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4381,7 +4322,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4414,7 +4355,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4447,7 +4388,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4480,7 +4421,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-16T08:41:07Z",
-        "last_seen": "2026-12-27T05:57:22Z",
+        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4995,58 +4936,25 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "bio_infra:outbreak:6a854e9957": {
-        "id": "bio_infra:outbreak:6a854e9957",
-        "pillar": "bio_infra",
-        "category": "outbreak",
-        "category_th": "การระบาดของโรค",
-        "category_en": "Disease outbreak",
-        "title": "Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global",
-        "severity": 25.0,
-        "score": 25.0,
-        "countries": [],
-        "sources": [
-          "WHO DON"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
-        ],
-        "refs": [
-          {
-            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
-            "source": "WHO DON"
-          }
-        ],
-        "link_sources": [
-          "WHO DON"
-        ],
-        "first_seen": "2026-12-04T08:00:47Z",
-        "last_seen": "2026-12-17T13:23:12Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     }
   },
   "last_valid": {
     "econ": {
       "score": 24.7,
-      "as_of": "2026-12-27T05:57:22Z"
+      "as_of": "2026-12-27T13:33:37Z"
     },
     "geo": {
-      "score": 71.0,
-      "as_of": "2026-12-27T05:57:22Z"
+      "score": 73.1,
+      "as_of": "2026-12-27T13:33:37Z"
     },
     "nat": {
       "score": 30.0,
-      "as_of": "2026-12-27T05:57:22Z"
+      "as_of": "2026-12-27T13:33:37Z"
     },
     "bio_infra": {
       "score": 57.6,
-      "as_of": "2026-12-27T05:57:22Z"
+      "as_of": "2026-12-27T13:33:37Z"
     }
   },
   "econ_indicators": {
@@ -5055,7 +4963,7 @@
       "change_pct": -27.28,
       "drawdown_pct": -58.71,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-27T05:57:22Z",
+      "as_of": "2026-12-27T13:33:37Z",
       "provider": "yfinance"
     },
     "brent": {
@@ -5063,15 +4971,15 @@
       "change_pct": -1.92,
       "drawdown_pct": -25.69,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-27T05:57:22Z",
+      "as_of": "2026-12-27T13:33:37Z",
       "provider": "yfinance"
     },
     "gold": {
-      "last": 3646.699951171875,
-      "change_pct": -2.35,
-      "drawdown_pct": -31.43,
+      "last": 3651.5,
+      "change_pct": -2.23,
+      "drawdown_pct": -31.34,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-27T05:57:22Z",
+      "as_of": "2026-12-27T13:33:37Z",
       "provider": "yfinance"
     },
     "spx": {
@@ -5079,7 +4987,7 @@
       "change_pct": 3.26,
       "drawdown_pct": -4.96,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-27T05:57:22Z",
+      "as_of": "2026-12-27T13:33:37Z",
       "provider": "yfinance"
     },
     "soxx": {
@@ -5087,7 +4995,7 @@
       "change_pct": -4.72,
       "drawdown_pct": -35.07,
       "last_date": "2026-12-24",
-      "as_of": "2026-12-27T05:57:22Z",
+      "as_of": "2026-12-27T13:33:37Z",
       "provider": "yfinance"
     }
   },
@@ -5095,7 +5003,7 @@
     "source": "gemini",
     "model": "gemini-2.5-flash",
     "prompt_version": 4,
-    "events_hash": "ae86129ce6d37585",
+    "events_hash": "81208516802f1103",
     "event_ids": [
       "bio_infra:high_consequence:38384a8522",
       "gdacs:EQ1584449",
@@ -5108,132 +5016,129 @@
       "geo:missile_strike:8dfd5ff85f",
       "geo:missile_strike:a383595182",
       "geo:missile_strike:a59ee23b9a",
+      "geo:missile_strike:b6a18e0a51",
       "geo:missile_strike:c705264ec3",
       "geo:sanctions:3ab9380fa2"
     ],
     "econ_score": 24.7,
     "summary": {
-      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์ที่รุนแรงขึ้น ทั้งการโจมตีด้วยขีปนาวุธและการปะทะกันในหลายภูมิภาค รวมถึงภัยคุกคามต่อเส้นทางเดินเรือและท่าทีตึงเครียดด้านการค้า ในขณะที่ตลาดการเงินมีความผันผวนลดลง",
+      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีด้วยขีปนาวุธในหลายภูมิภาค รวมถึงเหตุการณ์เรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ ในขณะที่ตลาดหุ้น S&P 500 ปรับตัวเพิ่มขึ้นและความผันผวนลดลง",
       "early_warnings_th": [
         {
-          "title": "ความตึงเครียดด้านภูมิรัฐศาสตร์และการโจมตีทางอากาศที่เพิ่มขึ้น",
+          "title": "ความตึงเครียดทางภูมิรัฐศาสตร์และการโจมตีทางอากาศ",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-3 เดือน",
-          "evidence_summary": "ขีปนาวุธรัสเซียระดมโจมตีเป้าหมายในยูเครนหลังจากช่วงพักรบวันคริสต์มาสสิ้นสุดลง และมีการใช้กำลังทางทหารในภูมิภาคอื่นๆ",
+          "evidence_summary": "ขีปนาวุธรัสเซียถล่มยูเครนหลังจากการสงบศึกวันคริสต์มาสสิ้นสุดลง และเศษซากขีปนาวุธฮูตีที่ถูกสกัดกั้นทำให้มีผู้เสียชีวิตในริยาด",
           "refs": [
             {
-              "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-              "source": "kcci.com"
-            },
-            {
-              "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-              "source": "wisn.com"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
-            }
-          ]
-        },
-        {
-          "title": "ภัยคุกคามต่อเส้นทางเดินเรือและการขนส่งน้ำมัน",
-          "signal_strength": "ปานกลาง",
-          "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "อิหร่านระบุว่ามีเรือบรรทุกน้ำมันเกิดเพลิงไหม้หลังจากการชนกับทุ่นระเบิดในช่องแคบฮอร์มุซ และมีการโจมตีเรือบรรทุกน้ำมันลำอื่นๆ นอกชายฝั่งอิรักและสหรัฐอาหรับเอมิเรตส์",
-          "refs": [
+            },
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
               "source": "Al Jazeera"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
               "source": "Reuters (Google News)"
             }
           ]
         },
         {
-          "title": "ความขัดแย้งทางการค้าและมาตรการคว่ำบาตร",
-          "signal_strength": "เฝ้าระวัง",
-          "timeframe": "1-3 เดือน",
-          "evidence_summary": "จีนออกมาเตือนถึงความโกลาหลทางเศรษฐกิจโลกอันเนื่องมาจากกฎหมายชิปของสหรัฐอเมริกา",
+          "title": "ภัยคุกคามต่อจุดยุทธศาสตร์การเดินเรือและพลังงาน",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-4 สัปดาห์",
+          "evidence_summary": "อิหร่านระบุว่ามีเรือบรรทุกน้ำมันเพลิงลุกไหม้หลังจากการชนกับทุ่นระเบิดทะเลในช่องแคบฮอร์มุซ",
           "refs": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "ความขัดแย้งและมาตรการทางการค้า",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-4 สัปดาห์",
+          "evidence_summary": "จีนเตือนถึงความโกลาหลทางเศรษฐกิจโลกจากกฎหมายชิปของสหรัฐฯ ขณะที่ซูดานระบุว่าการรุกรานของเอธิโอเปียผ่าน RSF คือการประกาศสงคราม",
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+              "source": "Al Jazeera"
+            },
             {
               "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
-            },
-            {
-              "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-              "source": "Al Jazeera"
             }
           ]
         }
       ],
       "local_notes_th": [
-        "รายงานโรคระบาดสำคัญในพื้นที่ต่างๆ เช่น MERS ในประเทศจีน, เชื้อไวรัสนิปาห์ในประเทศอินเดีย, โรคอีโบลาจากไวรัสบุนดิบูเกียวในสาธารณรัฐประชาธิปไตยคองโก",
-        "เกิดเหตุแผ่นดินไหวระดับสีส้ม (ขนาด 5.1 ความลึก 10 กม.) ในประเทศจีนเมื่อวันที่ 26 ธันวาคม 2026 โดยมีประชากรอาศัยอยู่ราว 20 ล้านคนในรัศมี 100 กิโลเมตร"
+        "รายงานข่าวการระบาดของโรคความรุนแรงสูง ได้แก่ โรคทางเดินหายใจตะวันออกกลาง (MERS) ในประเทศจีน",
+        "การติดเชื้อไวรัส นิปาห์ ในประเทศอินเดีย",
+        "โรคอีโบลาที่เกิดจากไวรัสบันดิบูกโย ในสาธารณรัฐประชาธิปไตยคองโก",
+        "แผ่นดินไหวระดับปานกลาง (ขนาด 5.1 ความลึก 10 กิโลเมตร) ในประเทศจีน โดยมีประชากร 20 ล้านคนในรัศมี 100 กิโลเมตร"
       ],
-      "executive_summary_en": "Global risk is currently driven by intensifying geopolitical conflicts, including missile strikes and clashes across multiple regions, alongside threats to shipping lanes and trade tensions, while financial market volatility has decreased.",
+      "executive_summary_en": "Global risk is currently driven by geopolitical conflicts and missile strikes across multiple regions, including tanker attacks in the Hormuz strait, while the S&P 500 index rose and market volatility decreased.",
       "early_warnings_en": [
         {
-          "title": "Geopolitical Tensions and Increased Airstrikes",
+          "title": "Geopolitical Tensions and Air Strikes",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-3 months",
-          "evidence_summary": "Russian missiles pummeled Ukraine as the Christmas truce ended, alongside military escalations in other regions.",
+          "evidence_summary": "Russian missiles pummeled Ukraine as the Christmas truce ended, and intercepted Houthi missile debris killed two women in Riyadh.",
           "refs": [
             {
-              "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-              "source": "kcci.com"
-            },
-            {
-              "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
-              "source": "wisn.com"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
-            }
-          ]
-        },
-        {
-          "title": "Threats to Shipping Lanes and Oil Transport",
-          "signal_strength": "ปานกลาง",
-          "timeframe": "1-4 weeks",
-          "evidence_summary": "Iran stated an oil tanker was ablaze after a sea mine collision in Hormuz, with several tankers hit off Iraq and the UAE.",
-          "refs": [
+            },
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
               "source": "Al Jazeera"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
               "source": "Reuters (Google News)"
             }
           ]
         },
         {
-          "title": "Trade Conflicts and Sanctions",
-          "signal_strength": "เฝ้าระวัง",
-          "timeframe": "1-3 months",
-          "evidence_summary": "China warned of global economic chaos over the US chip law.",
+          "title": "Threats to Shipping Chokepoints and Energy",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-4 weeks",
+          "evidence_summary": "Iran stated that an oil tanker was ablaze after a sea mine collision in Hormuz.",
           "refs": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "Conflicts and Trade Measures",
+          "signal_strength": "ปานกลาง",
+          "timeframe": "1-4 weeks",
+          "evidence_summary": "China warned of global economic chaos over the US chip law, while Sudan stated that Ethiopian aggression through RSF is a declaration of war.",
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+              "source": "Al Jazeera"
+            },
             {
               "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
-            },
-            {
-              "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-              "source": "Al Jazeera"
             }
           ]
         }
       ],
       "local_notes_en": [
-        "High-consequence disease outbreak reports including MERS in China, Nipah virus in India, and Ebola (Bundibugyo virus) in the Democratic Republic of the Congo.",
-        "An orange earthquake (Magnitude 5.1M, Depth: 10km) occurred in China on 26/12/2026, affecting an estimated 20 million people within 100km."
+        "High-consequence disease outbreak reports include Middle East respiratory syndrome (MERS) in China.",
+        "Nipah virus infection in India.",
+        "Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo.",
+        "An orange earthquake (Magnitude 5.1M, Depth: 10km) in China affecting 20 million people within 100km."
       ]
     },
-    "generated_at": "2026-12-27T05:57:22Z"
+    "generated_at": "2026-12-27T13:33:37Z"
   },
-  "updated_at": "2026-12-27T05:57:22Z",
+  "updated_at": "2026-12-27T13:33:37Z",
   "version": 1
 }
