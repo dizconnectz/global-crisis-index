@@ -1,6 +1,318 @@
 {
   "active_events": {
     "geo": {
+      "geo:conflict:a59ee23b9a": {
+        "id": "geo:conflict:a59ee23b9a",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+        "severity": 30.0,
+        "score": 30.0,
+        "countries": [
+          "russia",
+          "ukraine"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "abcnews.com",
+          "aol.co.uk",
+          "channelnewsasia.com",
+          "edp24.co.uk",
+          "en.people.cn"
+        ],
+        "article_count": 4,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+          "https://news.google.com/rss/articles/CBMitwFBVV95cUxOalNpbGFSeGJpckNKN0l4MzRwMEJMbUFnNHhjeEJObkgwX1dBQWFSY21RX2FfVGhYWDhyR0lSRlU3Tm96ZDZqNVUtWjVrbGJvS1VLbEx0YjBYT2Y5Um5lYzQ2U3B5OVh2SGRSQkt2b3k0ZDUxRVFJYnB1RFVZbEFEZ0dKaEcwQUVsOXZmMkR5bGVmS21XS1RYX1hYa08xbzZwTFhKWTJlSW9scTBINjNGbUJCZjFCRGc?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOalNpbGFSeGJpckNKN0l4MzRwMEJMbUFnNHhjeEJObkgwX1dBQWFSY21RX2FfVGhYWDhyR0lSRlU3Tm96ZDZqNVUtWjVrbGJvS1VLbEx0YjBYT2Y5Um5lYzQ2U3B5OVh2SGRSQkt2b3k0ZDUxRVFJYnB1RFVZbEFEZ0dKaEcwQUVsOXZmMkR5bGVmS21XS1RYX1hYa08xbzZwTFhKWTJlSW9scTBINjNGbUJCZjFCRGc?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-12-30T19:41:31Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:9aec35c79b": {
+        "id": "geo:conflict:9aec35c79b",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Resident investigated after eight killed in German building collapse",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "germany"
+        ],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-30T19:41:31Z",
+        "last_seen": "2026-12-30T19:41:31Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:a59ee23b9a": {
+        "id": "geo:missile_strike:a59ee23b9a",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+        "severity": 55.0,
+        "score": 44.0,
+        "countries": [
+          "russia",
+          "ukraine"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)",
+          "dailyadvance.com",
+          "durangoherald.com",
+          "independent.co.uk",
+          "kcci.com",
+          "moneycontrol.com"
+        ],
+        "article_count": 3,
+        "links": [
+          "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcVRUSWtRWlhMWC1YalBocmZmTll4UEY1NUlFTU02S1FXTThGLW96aWtubXphZkEtM3BZM19XYm9SbjhZd05hZkVYSWl2N1dfT3FWOVE5bGc5WXp6TkV0a1pZbGI2aDNMUmNuVHpZMFNfd1pFZnQ4UE5fNUlwSFhwUV9sSVFLNUlBTWk3MnpzbHpyd2kzcWw1dEt1VVN1d0wza2lGTnVEM3VqRF9DYjBF?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcVRUSWtRWlhMWC1YalBocmZmTll4UEY1NUlFTU02S1FXTThGLW96aWtubXphZkEtM3BZM19XYm9SbjhZd05hZkVYSWl2N1dfT3FWOVE5bGc5WXp6TkV0a1pZbGI2aDNMUmNuVHpZMFNfd1pFZnQ4UE5fNUlwSFhwUV9sSVFLNUlBTWk3MnpzbHpyd2kzcWw1dEt1VVN1d0wza2lGTnVEM3VqRF9DYjBF?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-11-02T06:11:14Z",
+        "last_seen": "2026-12-30T19:41:31Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:8a25946441": {
+        "id": "geo:conflict:8a25946441",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Record crises, eroding rules: Is the world becoming more unstable?",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-30T19:41:31Z",
+        "last_seen": "2026-12-30T19:41:31Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:aa3802e483": {
+        "id": "geo:conflict:aa3802e483",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "cuba",
+          "united states"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-30T19:41:31Z",
+        "last_seen": "2026-12-30T19:41:31Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:6baa9c9c85": {
+        "id": "geo:conflict:6baa9c9c85",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-30T19:41:31Z",
+        "last_seen": "2026-12-30T19:41:31Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:e7413ae3d6": {
+        "id": "geo:sanctions:e7413ae3d6",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-30T19:41:31Z",
+        "last_seen": "2026-12-30T19:41:31Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:great_power:5eac72d88e": {
+        "id": "geo:great_power:5eac72d88e",
+        "pillar": "geo",
+        "category": "great_power",
+        "category_th": "การปะทะของมหาอำนาจ",
+        "category_en": "Great-power clash",
+        "title": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters",
+        "severity": 90.0,
+        "score": 61.4,
+        "countries": [
+          "china",
+          "cuba",
+          "united states"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-29T07:20:28Z",
+        "last_seen": "2026-12-30T19:41:31Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
       "geo:conflict:c4e7ac099d": {
         "id": "geo:conflict:c4e7ac099d",
         "pillar": "geo",
@@ -132,55 +444,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-26T13:23:25Z",
-        "last_seen": "2026-12-30T06:45:24Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:missile_strike:a59ee23b9a": {
-        "id": "geo:missile_strike:a59ee23b9a",
-        "pillar": "geo",
-        "category": "missile_strike",
-        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-        "category_en": "Air / missile strikes",
-        "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-        "severity": 55.0,
-        "score": 44.3,
-        "countries": [
-          "russia",
-          "ukraine"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "dailyadvance.com",
-          "durangoherald.com",
-          "independent.co.uk",
-          "kcci.com",
-          "moneycontrol.com"
-        ],
-        "article_count": 2,
-        "links": [
-          "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "BBC World",
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
         "last_seen": "2026-12-30T06:45:24Z",
         "is_local": false,
         "location": null,
@@ -621,52 +884,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:great_power:5eac72d88e": {
-        "id": "geo:great_power:5eac72d88e",
-        "pillar": "geo",
-        "category": "great_power",
-        "category_th": "การปะทะของมหาอำนาจ",
-        "category_en": "Great-power clash",
-        "title": "UN Security Council members spar over US strike on Cuba, international law",
-        "severity": 90.0,
-        "score": 72.0,
-        "countries": [
-          "cuba",
-          "china",
-          "russia",
-          "united kingdom",
-          "united states"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "Reuters (Google News)"
-        ],
-        "article_count": 3,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-          "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-            "source": "Al Jazeera"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera",
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-29T07:20:28Z",
-        "last_seen": "2026-12-29T20:06:40Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:missile_strike:c705264ec3": {
         "id": "geo:missile_strike:c705264ec3",
         "pillar": "geo",
@@ -1081,49 +1298,6 @@
         ],
         "first_seen": "2026-12-27T05:57:22Z",
         "last_seen": "2026-12-27T22:25:45Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:a59ee23b9a": {
-        "id": "geo:conflict:a59ee23b9a",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-        "severity": 30.0,
-        "score": 27.0,
-        "countries": [
-          "ukraine",
-          "russia"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "abcnews.com",
-          "aol.co.uk",
-          "channelnewsasia.com",
-          "edp24.co.uk",
-          "en.people.cn"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-27T13:33:37Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2948,39 +3122,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:9e5ce5ed5f": {
-        "id": "geo:conflict:9e5ce5ed5f",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Two polar bears killed in Iceland after rare sighting in country",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [],
-        "sources": [
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-22T00:46:04Z",
-        "last_seen": "2026-12-22T14:17:23Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:missile_strike:0c5abc2fdb": {
         "id": "geo:missile_strike:0c5abc2fdb",
         "pillar": "geo",
@@ -3398,7 +3539,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-20T21:44:19Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": true,
         "location": "จีน",
         "location_en": "China",
@@ -3435,7 +3576,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": true,
         "location": "อินเดีย",
         "location_en": "India",
@@ -3470,7 +3611,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3507,7 +3648,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3544,7 +3685,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -3563,7 +3704,7 @@
         "sources": [
           "CISA"
         ],
-        "article_count": 7,
+        "article_count": 6,
         "links": [
           "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         ],
@@ -3577,7 +3718,7 @@
           "CISA"
         ],
         "first_seen": "2026-11-02T06:49:49Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3610,7 +3751,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3643,7 +3784,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3676,7 +3817,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3709,7 +3850,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3742,7 +3883,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3775,7 +3916,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3808,7 +3949,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3841,7 +3982,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3874,7 +4015,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3907,7 +4048,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3940,7 +4081,143 @@
           "CISA"
         ],
         "first_seen": "2026-12-17T22:13:28Z",
-        "last_seen": "2026-12-30T06:45:24Z",
+        "last_seen": "2026-12-30T19:41:31Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:cyber_incident:20568bb402": {
+        "id": "bio_infra:cyber_incident:20568bb402",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-30T19:41:31Z",
+        "last_seen": "2026-12-30T19:41:31Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:cyber_incident:3ab9380fa2": {
+        "id": "bio_infra:cyber_incident:3ab9380fa2",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "china"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-30T19:41:31Z",
+        "last_seen": "2026-12-30T19:41:31Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:cyber_incident:e074138d45": {
+        "id": "bio_infra:cyber_incident:e074138d45",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "india"
+        ],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-30T19:41:31Z",
+        "last_seen": "2026-12-30T19:41:31Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:cyber_incident:db5b8bf787": {
+        "id": "bio_infra:cyber_incident:db5b8bf787",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "Hackers Breach US Air Force’s Flagship Cloud One Platform - tovima.com",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNnQ1UkZGWU1xbzljTk1kalVTMXNaQUFWNDg3eGNHODY5cmcxZ05QVnhTYU1QeEVYWEtlckJKUlFwR0FyOU05WEttTGFZdVpXZ19ORlZqb3pYX0RvVXN3WXBUMEhEYlY2dm52al9ONlFCUDZBbzliYjNEYlNjNGN0ZFcyUm5PWkhhS0Mzc19Mdw?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNnQ1UkZGWU1xbzljTk1kalVTMXNaQUFWNDg3eGNHODY5cmcxZ05QVnhTYU1QeEVYWEtlckJKUlFwR0FyOU05WEttTGFZdVpXZ19ORlZqb3pYX0RvVXN3WXBUMEhEYlY2dm52al9ONlFCUDZBbzliYjNEYlNjNGN0ZFcyUm5PWkhhS0Mzc19Mdw?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-26T21:59:54Z",
+        "last_seen": "2026-12-30T19:41:31Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4178,39 +4455,6 @@
         ],
         "first_seen": "2026-12-28T22:38:32Z",
         "last_seen": "2026-12-28T22:38:32Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "bio_infra:cyber_incident:db5b8bf787": {
-        "id": "bio_infra:cyber_incident:db5b8bf787",
-        "pillar": "bio_infra",
-        "category": "cyber_incident",
-        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-        "category_en": "Actual cyber incident",
-        "title": "Hackers Breach US Air Force’s Flagship Cloud One Platform - tovima.com",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNnQ1UkZGWU1xbzljTk1kalVTMXNaQUFWNDg3eGNHODY5cmcxZ05QVnhTYU1QeEVYWEtlckJKUlFwR0FyOU05WEttTGFZdVpXZ19ORlZqb3pYX0RvVXN3WXBUMEhEYlY2dm52al9ONlFCUDZBbzliYjNEYlNjNGN0ZFcyUm5PWkhhS0Mzc19Mdw?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNnQ1UkZGWU1xbzljTk1kalVTMXNaQUFWNDg3eGNHODY5cmcxZ05QVnhTYU1QeEVYWEtlckJKUlFwR0FyOU05WEttTGFZdVpXZ19ORlZqb3pYX0RvVXN3WXBUMEhEYlY2dm52al9ONlFCUDZBbzliYjNEYlNjNGN0ZFcyUm5PWkhhS0Mzc19Mdw?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-26T21:59:54Z",
-        "last_seen": "2026-12-27T05:57:22Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -4530,61 +4774,61 @@
   },
   "last_valid": {
     "econ": {
-      "score": 29.8,
-      "as_of": "2026-12-30T06:45:24Z"
+      "score": 34.6,
+      "as_of": "2026-12-30T19:41:31Z"
     },
     "geo": {
-      "score": 89.3,
-      "as_of": "2026-12-30T06:45:24Z"
+      "score": 85.0,
+      "as_of": "2026-12-30T19:41:31Z"
     },
     "nat": {
-      "score": 26.1,
-      "as_of": "2026-12-30T06:45:24Z"
+      "score": 7.5,
+      "as_of": "2026-12-30T19:41:31Z"
     },
     "bio_infra": {
-      "score": 52.5,
-      "as_of": "2026-12-30T06:45:24Z"
+      "score": 50.1,
+      "as_of": "2026-12-30T19:41:31Z"
     }
   },
   "econ_indicators": {
     "vix": {
-      "last": 15.550000190734863,
-      "change_pct": -8.53,
-      "drawdown_pct": -56.67,
-      "last_date": "2026-12-29",
-      "as_of": "2026-12-30T06:45:24Z",
+      "last": 17.260000228881836,
+      "change_pct": -0.52,
+      "drawdown_pct": -51.91,
+      "last_date": "2026-12-30",
+      "as_of": "2026-12-30T19:41:31Z",
       "provider": "yfinance"
     },
     "brent": {
-      "last": 85.94999694824219,
-      "change_pct": -8.47,
-      "drawdown_pct": -27.38,
+      "last": 84.61000061035156,
+      "change_pct": -9.89,
+      "drawdown_pct": -28.51,
       "last_date": "2026-12-30",
-      "as_of": "2026-12-30T06:45:24Z",
+      "as_of": "2026-12-30T19:41:31Z",
       "provider": "yfinance"
     },
     "gold": {
-      "last": 3578.39990234375,
-      "change_pct": -0.8,
-      "drawdown_pct": -32.72,
+      "last": 3539.800048828125,
+      "change_pct": -1.87,
+      "drawdown_pct": -33.44,
       "last_date": "2026-12-30",
-      "as_of": "2026-12-30T06:45:24Z",
+      "as_of": "2026-12-30T19:41:31Z",
       "provider": "yfinance"
     },
     "spx": {
-      "last": 7393.39990234375,
-      "change_pct": 0.6,
-      "drawdown_pct": -5.44,
-      "last_date": "2026-12-29",
-      "as_of": "2026-12-30T06:45:24Z",
+      "last": 7303.009765625,
+      "change_pct": -0.21,
+      "drawdown_pct": -6.6,
+      "last_date": "2026-12-30",
+      "as_of": "2026-12-30T19:41:31Z",
       "provider": "yfinance"
     },
     "soxx": {
-      "last": 139.97000122070312,
-      "change_pct": -5.12,
-      "drawdown_pct": -35.89,
-      "last_date": "2026-12-29",
-      "as_of": "2026-12-30T06:45:24Z",
+      "last": 136.89999389648438,
+      "change_pct": -2.64,
+      "drawdown_pct": -37.3,
+      "last_date": "2026-12-30",
+      "as_of": "2026-12-30T19:41:31Z",
       "provider": "yfinance"
     }
   },
@@ -4592,30 +4836,28 @@
     "source": "gemini",
     "model": "gemini-2.5-flash",
     "prompt_version": 4,
-    "events_hash": "4df26bff433f92e1",
+    "events_hash": "353406d1637fe6c4",
     "event_ids": [
       "bio_infra:high_consequence:38384a8522",
       "geo:chokepoint:73ae71ea05",
       "geo:chokepoint:e074138d45",
-      "geo:conflict:00234a4e4e",
+      "geo:conflict:a59ee23b9a",
       "geo:great_power:5eac72d88e",
-      "geo:missile_strike:4a3f268c25",
       "geo:missile_strike:51b7069180",
       "geo:missile_strike:8dfd5ff85f",
-      "geo:missile_strike:a383595182",
       "geo:missile_strike:a59ee23b9a",
       "geo:missile_strike:c4e7ac099d",
       "geo:missile_strike:d48f9ad5c9"
     ],
-    "econ_score": 29.8,
+    "econ_score": 34.6,
     "summary": {
-      "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีจุดยุทธศาสตร์การขนส่งสินค้าทางเรือ โดยเฉพาะในช่องแคบฮอร์มุซและตะวันออกกลาง รวมถึงการเผชิญหน้าระหว่างมหาอำนาจ ส่งผลให้ตลาดพลังงานและดัชนีทางการเงินมีความผันผวน",
+      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยวิกฤตภูมิรัฐศาสตร์ในตะวันออกกลางและช่องแคบฮอร์มุส รวมถึงความตึงเครียดระหว่างสหรัฐฯ และคิวบา ท่ามกลางราคาน้ำมันดิบเบรนต์ที่ปรับตัวลดลงร้อยละ 9.89",
       "early_warnings_th": [
         {
-          "title": "ภัยคุกคามต่อจุดยุทธศาสตร์การขนส่งน้ำมันและเหตุโจมตีในตะวันออกกลาง",
+          "title": "ภัยคุกคามการเดินเรือในช่องแคบฮอร์มุส",
           "signal_strength": "สูง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "อิหร่านระบุว่ามีเรือบรรทุกน้ำมัน 2 ลำเกิดเพลิงลุกไหม้ และเหตุการณ์โดรนโจมตีทำให้มีลูกเรือชาวอินเดียเสียชีวิตในช่องแคบฮอร์มุซ",
+          "evidence_summary": "อิหร่านระบุว่ามีเรือบรรทุกน้ำมัน 2 ลำเกิดเพลิงไหม้ และเกิดเหตุการณ์โดโจมตีทำให้ลูกเรือชาวอินเดียเสียชีวิตในช่องแคบฮอร์มุส",
           "refs": [
             {
               "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
@@ -4628,58 +4870,54 @@
           ]
         },
         {
-          "title": "ความขัดแย้งและการปะทะระหว่างมหาอำนาจและประเทศต่างๆ",
+          "title": "ความตึงเครียดทางทหารระหว่างสหรัฐฯ และคิวบา",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "สมาชิกคณะมนตรีความมั่นคงแห่งสหประชาชาติโต้เถียงกันเกี่ยวกับการโจมตีคิวบาของสหรัฐฯ และกฎหมายระหว่างประเทศ",
+          "evidence_summary": "จีนประณามการโจมตีคิวบาของสหรัฐฯ ขณะที่พบการเคลื่อนไหวของเรือรบและความกังวลเรื่องการบุกรุก",
           "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-              "source": "Al Jazeera"
-            },
             {
               "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
               "source": "Reuters (Google News)"
             },
             {
-              "url": "https://www.theyeshivaworld.com/news/general/2642672/cuba-showdown-from-obamas-havana-visit-to-president-trumps-airstrikes-the-roots-of-a-decades-long-confrontation.html",
-              "source": "theyeshivaworld.com"
+              "url": "https://www.myjoyonline.com/nigerian-professor-urges-african-countries-to-deploy-troops-to-cuba-as-trump-announces-us-strike/",
+              "source": "myjoyonline.com"
+            },
+            {
+              "url": "https://www.scoop.co.nz/stories/WO2612/S00253/amistad-condemns-trumps-bombing-of-havana-calls-to-stop-us-war-on-cuba.htm",
+              "source": "scoop.co.nz"
             }
           ]
         },
         {
-          "title": "การระบาดของโรคติดต่อสำคัญและการเฝ้าระวังขององค์การอนามัยโลก",
+          "title": "การโจมตีทางอากาศและพลังงานในตะวันออกกลาง",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 เดือน",
-          "evidence_summary": "องค์การอนามัยโลกรายงานข่าวการระบาดของโรค รวมถึง Mpox สายพันธุ์ Ia ในเยอรมนี และไข้เหลืองในภูมิภาคแอฟริกา",
+          "evidence_summary": "กลุ่มฮูตีในเยเมนอ้างสิทธิ์การโจมตีสถานที่ด้านพลังงานของซาอุดีอาระเบียและเตือนท่าเรือทะเลแดง",
           "refs": [
             {
-              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-              "source": "WHO DON"
+              "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+              "source": "Al Jazeera"
             },
             {
-              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-              "source": "WHO DON"
-            },
-            {
-              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
-              "source": "WHO DON"
+              "url": "https://www.wsbradio.com/news/world/12-killed-airstrike/U7OO5YRK3AZWZCNF6LZZ7AEUZQ/",
+              "source": "wsbradio.com"
             }
           ]
         }
       ],
       "local_notes_th": [
-        "มีการรายงานข่าวการระบาดของโรคติดเชื้อทางเดินหายใจตะวันออกกลาง (MERS) ในประเทศจีน",
-        "มีการรายงานข่าวการติดเชื้อไวรัสนิปาห์ (Nipah virus) ในประเทศอินเดีย",
-        "มีการรายงานข่าวโรคอีโบลาที่เกิดจากไวรัส Bundibugyo ในสาธารณรัฐประชาธิปไตยคองโก"
+        "รายงานข่าวโรคระบาดที่มีความรุนแรงสูงในท้องถิ่น ได้แก่ โรคทางเดินหายใจตะวันออกกลาง (MERS) ในประเทศจีน",
+        "รายงานการติดเชื้อไวรัสนิปาห์ในประเทศอินเดีย",
+        "รายงานโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก"
       ],
-      "executive_summary_en": "Current global risk is driven by geopolitical conflicts and attacks on maritime shipping chokepoints, particularly in the Strait of Hormuz and the Middle East, alongside great-power confrontations, impacting energy markets and financial indices.",
+      "executive_summary_en": "Global risk is currently driven by geopolitical crises in the Middle East and the Strait of Hormuz, as well as US-Cuba tensions, amidst a 9.89% decline in Brent crude oil prices.",
       "early_warnings_en": [
         {
-          "title": "Threats to Oil Shipping Chokepoints and Middle East Attacks",
+          "title": "Shipping chokepoint threat in the Strait of Hormuz",
           "signal_strength": "สูง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "Tehran says two tankers are ablaze and a drone attack kills an Indian seafarer in the Strait of Hormuz.",
+          "evidence_summary": "Iran stated that 2 tankers are ablaze, and a drone attack killed an Indian seafarer in the Strait of Hormuz.",
           "refs": [
             {
               "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
@@ -4692,54 +4930,50 @@
           ]
         },
         {
-          "title": "Conflicts and Clashes Involving Great Powers and Nations",
+          "title": "Military tensions between the US and Cuba",
           "signal_strength": "ปานกลาง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "UN Security Council members spar over US strike on Cuba and international law.",
+          "evidence_summary": "China condemns the US strike on Cuba, amid warship sightings and concerns of an imminent invasion.",
           "refs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-              "source": "Al Jazeera"
-            },
             {
               "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
               "source": "Reuters (Google News)"
             },
             {
-              "url": "https://www.theyeshivaworld.com/news/general/2642672/cuba-showdown-from-obamas-havana-visit-to-president-trumps-airstrikes-the-roots-of-a-decades-long-confrontation.html",
-              "source": "theyeshivaworld.com"
+              "url": "https://www.myjoyonline.com/nigerian-professor-urges-african-countries-to-deploy-troops-to-cuba-as-trump-announces-us-strike/",
+              "source": "myjoyonline.com"
+            },
+            {
+              "url": "https://www.scoop.co.nz/stories/WO2612/S00253/amistad-condemns-trumps-bombing-of-havana-calls-to-stop-us-war-on-cuba.htm",
+              "source": "scoop.co.nz"
             }
           ]
         },
         {
-          "title": "Major Disease Outbreaks and WHO Surveillance",
+          "title": "Air and energy site strikes in the Middle East",
           "signal_strength": "เฝ้าระวัง",
           "timeframe": "1-3 months",
-          "evidence_summary": "WHO reports disease outbreak news including Mpox clade Ia in Germany and yellow fever in the WHO African Region.",
+          "evidence_summary": "Yemen's Houthis claim attacks on Saudi energy sites and warn Red Sea ports.",
           "refs": [
             {
-              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
-              "source": "WHO DON"
+              "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+              "source": "Al Jazeera"
             },
             {
-              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-              "source": "WHO DON"
-            },
-            {
-              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
-              "source": "WHO DON"
+              "url": "https://www.wsbradio.com/news/world/12-killed-airstrike/U7OO5YRK3AZWZCNF6LZZ7AEUZQ/",
+              "source": "wsbradio.com"
             }
           ]
         }
       ],
       "local_notes_en": [
-        "Disease outbreak news reported for Middle East respiratory syndrome (MERS) in China.",
-        "Disease outbreak news reported for Nipah virus infection in India.",
-        "Disease outbreak news reported for Ebola disease caused by Bundibugyo virus in DR Congo."
+        "High-consequence disease outbreak reports include Middle East respiratory syndrome (MERS) in China.",
+        "Reports of Nipah virus infection in India.",
+        "Reports of Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo."
       ]
     },
-    "generated_at": "2026-12-30T06:45:24Z"
+    "generated_at": "2026-12-30T19:41:31Z"
   },
-  "updated_at": "2026-12-30T06:45:24Z",
+  "updated_at": "2026-12-30T19:41:31Z",
   "version": 1
 }
