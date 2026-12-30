@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:06:40Z",
-  "global_score": 75,
+  "generated_at": "2026-12-30T06:45:24Z",
+  "global_score": 71,
   "band": {
     "key": "critical",
     "min": 71,
@@ -11,18 +11,18 @@
     "color": "red"
   },
   "formula": {
-    "base": 53.94,
-    "boost": 20.84,
+    "base": 53.47,
+    "boost": 17.04,
     "cross_confirmed": true,
-    "max1": 92.7,
-    "max2": 54.7,
+    "max1": 89.3,
+    "max2": 52.5,
     "max1_pillar": "geo"
   },
   "pillars": {
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 26.0,
+      "score": 29.8,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -35,37 +35,37 @@
           "key": "vix",
           "label_th": "ดัชนีความผันผวน VIX",
           "label_en": "VIX volatility index",
-          "value": 15.61,
+          "value": 15.55,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "-8.2% (5 วันทำการ)",
-          "hint_en": "-8.2% (5 trading days)"
+          "hint": "-8.5% (5 วันทำการ)",
+          "hint_en": "-8.5% (5 trading days)"
         },
         {
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 87.1,
+          "value": 85.95,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
-          "hint": "-3.9% (5 วันทำการ)",
-          "hint_en": "-3.9% (5 trading days)"
+          "hint": "-8.5% (5 วันทำการ)",
+          "hint_en": "-8.5% (5 trading days)"
         },
         {
           "key": "gold",
           "label_th": "ทองคำ (Safe Haven)",
           "label_en": "Gold (safe haven)",
-          "value": 3555.8,
+          "value": 3578.4,
           "unit": "USD/ออนซ์",
           "unit_en": "USD/oz",
-          "hint": "-2.2% (5 วันทำการ)",
-          "hint_en": "-2.2% (5 trading days)"
+          "hint": "-0.8% (5 วันทำการ)",
+          "hint_en": "-0.8% (5 trading days)"
         },
         {
           "key": "spx",
           "label_th": "ดัชนี S&P 500",
           "label_en": "S&P 500 index",
-          "value": 7391.69,
+          "value": 7393.4,
           "unit": "จุด",
           "unit_en": "pts",
           "hint": "+0.6% (5 วันทำการ)",
@@ -75,7 +75,7 @@
           "key": "soxx",
           "label_th": "ดัชนีเซมิคอนดักเตอร์ SOXX",
           "label_en": "SOXX semiconductor ETF",
-          "value": 139.95,
+          "value": 139.97,
           "unit": "USD",
           "unit_en": "USD",
           "hint": "-5.1% (5 วันทำการ)",
@@ -91,10 +91,10 @@
           "unit_en": "pts",
           "ticker": "^VIX",
           "weight": 0.3,
-          "value": 15.61,
-          "change_pct": -8.18,
-          "drawdown_pct": -56.51,
-          "score": 12.4,
+          "value": 15.55,
+          "change_pct": -8.53,
+          "drawdown_pct": -56.67,
+          "score": 12.2,
           "status": "ok",
           "last_date": "2026-12-29",
           "provider": "yfinance"
@@ -107,12 +107,12 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 87.1,
-          "change_pct": -3.87,
-          "drawdown_pct": -26.4,
-          "score": 26.5,
+          "value": 85.95,
+          "change_pct": -8.47,
+          "drawdown_pct": -27.38,
+          "score": 42.0,
           "status": "ok",
-          "last_date": "2026-12-29",
+          "last_date": "2026-12-30",
           "provider": "yfinance"
         },
         {
@@ -123,12 +123,12 @@
           "unit_en": "USD/oz",
           "ticker": "GC=F",
           "weight": 0.1,
-          "value": 3555.8,
-          "change_pct": -2.2,
-          "drawdown_pct": -33.14,
+          "value": 3578.4,
+          "change_pct": -0.8,
+          "drawdown_pct": -32.72,
           "score": 5.0,
           "status": "ok",
-          "last_date": "2026-12-29",
+          "last_date": "2026-12-30",
           "provider": "yfinance"
         },
         {
@@ -139,9 +139,9 @@
           "unit_en": "pts",
           "ticker": "^GSPC",
           "weight": 0.2,
-          "value": 7391.69,
-          "change_pct": 0.58,
-          "drawdown_pct": -5.46,
+          "value": 7393.4,
+          "change_pct": 0.6,
+          "drawdown_pct": -5.44,
           "score": 14.2,
           "status": "ok",
           "last_date": "2026-12-29",
@@ -155,9 +155,9 @@
           "unit_en": "USD",
           "ticker": "SOXX",
           "weight": 0.15,
-          "value": 139.95,
-          "change_pct": -5.13,
-          "drawdown_pct": -35.9,
+          "value": 139.97,
+          "change_pct": -5.12,
+          "drawdown_pct": -35.89,
           "score": 81.8,
           "status": "ok",
           "last_date": "2026-12-29",
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 92.7,
+      "score": 89.3,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -183,9 +183,9 @@
           "category": "chokepoint",
           "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
           "category_en": "Shipping chokepoint threat",
-          "title": "Iran Says No US Talks Without End to Sanctions , Naval Blockade",
+          "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
           "severity": 85.0,
-          "score": 85.0,
+          "score": 79.1,
           "countries": [
             "iran"
           ],
@@ -199,33 +199,21 @@
             "euronews.com",
             "hngn.com"
           ],
-          "article_count": 3,
+          "article_count": 1,
           "links": [
-            "https://www.theepochtimes.com/world/iran-says-no-us-talks-without-end-to-sanctions-naval-blockade-6142393",
-            "https://www.al-monitor.com/originals/2026/12/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended",
-            "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html"
+            "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss"
           ],
           "refs": [
             {
-              "url": "https://www.theepochtimes.com/world/iran-says-no-us-talks-without-end-to-sanctions-naval-blockade-6142393",
-              "source": "theepochtimes.com"
-            },
-            {
-              "url": "https://www.al-monitor.com/originals/2026/12/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended",
-              "source": "al-monitor.com"
-            },
-            {
-              "url": "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html",
-              "source": "yahoo.com"
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+              "source": "Al Jazeera"
             }
           ],
           "link_sources": [
-            "theepochtimes.com",
-            "al-monitor.com",
-            "yahoo.com"
+            "Al Jazeera"
           ],
           "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-29T20:06:40Z",
+          "last_seen": "2026-12-30T06:45:24Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -239,7 +227,7 @@
           "category_en": "Great-power clash",
           "title": "UN Security Council members spar over US strike on Cuba, international law",
           "severity": 90.0,
-          "score": 72.0,
+          "score": 67.0,
           "countries": [
             "cuba",
             "china",
@@ -285,7 +273,7 @@
           "category_en": "Air / missile strikes",
           "title": "An airstrike on a Yemeni market leaves 12 people dead , and other Mideast news - Las Vegas Sun News",
           "severity": 55.0,
-          "score": 55.0,
+          "score": 51.2,
           "countries": [],
           "sources": [
             "lasvegassun.com",
@@ -332,7 +320,7 @@
           "category_en": "Air / missile strikes",
           "title": "CUBA SHOWDOWN : From Obama Havana Visit To President Trump Airstrikes , The Roots Of A Decades - Long Confrontation – The Yeshiva World",
           "severity": 55.0,
-          "score": 55.0,
+          "score": 51.2,
           "countries": [
             "cuba"
           ],
@@ -408,7 +396,7 @@
             "Reuters (Google News)"
           ],
           "first_seen": "2026-12-29T20:06:40Z",
-          "last_seen": "2026-12-29T20:06:40Z",
+          "last_seen": "2026-12-30T06:45:24Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -420,7 +408,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 93,
+          "value": 90,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -430,7 +418,7 @@
           "key": "new_events",
           "label_th": "เหตุการณ์ใหม่รอบนี้",
           "label_en": "New events this run",
-          "value": 5,
+          "value": 1,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -440,18 +428,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 163,
+          "value": 96,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 11 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 11 event clusters"
+          "hint": "ยุบรวมเหลือ 8 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 8 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 27.9,
+      "score": 26.1,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -494,7 +482,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 79,
+          "value": 68,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -505,7 +493,7 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 54.7,
+      "score": 52.5,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -521,7 +509,7 @@
           "category_en": "High-consequence disease",
           "title": "Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025",
           "severity": 45.0,
-          "score": 41.3,
+          "score": 38.4,
           "countries": [
             "sudan"
           ],
@@ -577,7 +565,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-29T20:06:40Z",
+          "last_seen": "2026-12-30T06:45:24Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -614,7 +602,40 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-29T20:06:40Z",
+          "last_seen": "2026-12-30T06:45:24Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "bio_infra:cyber_incident:cab09e036b",
+          "pillar": "bio_infra",
+          "category": "cyber_incident",
+          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+          "category_en": "Actual cyber incident",
+          "title": "Google says hackers stole code from Gemini AI models",
+          "severity": 40.0,
+          "score": 24.0,
+          "countries": [],
+          "sources": [
+            "Al Jazeera"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+              "source": "Al Jazeera"
+            }
+          ],
+          "link_sources": [
+            "Al Jazeera"
+          ],
+          "first_seen": "2026-12-30T06:45:24Z",
+          "last_seen": "2026-12-30T06:45:24Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -647,40 +668,7 @@
             "Reuters (Google News)"
           ],
           "first_seen": "2026-12-29T20:06:40Z",
-          "last_seen": "2026-12-29T20:06:40Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "bio_infra:cyber_incident:0e803cb45f",
-          "pillar": "bio_infra",
-          "category": "cyber_incident",
-          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-          "category_en": "Actual cyber incident",
-          "title": "Banks’ new No. 1 priority: Keeping hackers out, whatever it costs - Reuters",
-          "severity": 40.0,
-          "score": 22.0,
-          "countries": [],
-          "sources": [
-            "Reuters (Google News)"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzRBcXdKQUV5X0hOUG13dTlHVlhTQ0tob3ZUQWR5M0REazJTSU5WVnlRWURpZHJQaEItY3pvZEdSRlZkQmVoalZDM3VfOWo4eVZzQUJJQlMxQXhEelRNNk04eFFGNGNndFNsclBoaWpxUzRDODNxR1dXMU80Y1F3Q1F6eE9taWw5TncwUG5NRnZ0ZVVrTUV5WTdaay1JMWhkenR0cmc5QXBhVGNXbTlab0YwWTJQNkQ5Q2kyUDgtR3pHTktDTFhkQ0pQTHY?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzRBcXdKQUV5X0hOUG13dTlHVlhTQ0tob3ZUQWR5M0REazJTSU5WVnlRWURpZHJQaEItY3pvZEdSRlZkQmVoalZDM3VfOWo4eVZzQUJJQlMxQXhEelRNNk04eFFGNGNndFNsclBoaWpxUzRDODNxR1dXMU80Y1F3Q1F6eE9taWw5TncwUG5NRnZ0ZVVrTUV5WTdaay1JMWhkenR0cmc5QXBhVGNXbTlab0YwWTJQNkQ5Q2kyUDgtR3pHTktDTFhkQ0pQTHY?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-12-28T22:38:32Z",
-          "last_seen": "2026-12-29T07:20:28Z",
+          "last_seen": "2026-12-30T06:45:24Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -702,7 +690,7 @@
           "key": "cyber",
           "label_th": "เหตุการณ์ไซเบอร์/ระบบล่ม",
           "label_en": "Cyber incidents / outages",
-          "value": 12,
+          "value": 13,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -726,58 +714,54 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 92.7,
-      "contribution": 53.3,
-      "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Iran Says No US Talks Without End to Sanctions , Naval Blockade",
-      "headline_en": "Shipping chokepoint threat: Iran Says No US Talks Without End to Sanctions , Naval Blockade"
+      "score": 89.3,
+      "contribution": 48.3,
+      "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
+      "headline_en": "Shipping chokepoint threat: Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission"
     },
     {
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 26.0,
-      "contribution": 9.1,
-      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 139.95 USD",
-      "headline_en": "SOXX semiconductor ETF 139.95 USD"
+      "score": 29.8,
+      "contribution": 10.4,
+      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 139.97 USD",
+      "headline_en": "SOXX semiconductor ETF 139.97 USD"
     },
     {
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 54.7,
-      "contribution": 8.2,
+      "score": 52.5,
+      "contribution": 7.9,
       "headline": "โรคติดต่อร้ายแรง: Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025",
       "headline_en": "High-consequence disease: Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025"
     }
   ],
   "summary": {
-    "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความตึงเครียดทางภูมิรัฐศาสตร์ที่รุนแรงขึ้น ทั้งภัยคุกคามการปิดล้อมทางเรือและการโจมตีด้วยโดรนในช่องแคบฮอร์มุซ ความขัดแย้งระหว่างสหรัฐฯ และคิวบา ตลอดจนการโจมตีทางอากาศในเยเมนและยูเครน ท่ามกลางตลาดการเงินที่ราคาน้ำมันดิบและทองคำปรับตัวลดลงเล็กน้อย",
+    "executive_summary_th": "ความเสี่ยงระดับโลกในปัจจุบันขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์และการโจมตีจุดยุทธศาสตร์การขนส่งสินค้าทางเรือ โดยเฉพาะในช่องแคบฮอร์มุซและตะวันออกกลาง รวมถึงการเผชิญหน้าระหว่างมหาอำนาจ ส่งผลให้ตลาดพลังงานและดัชนีทางการเงินมีความผันผวน",
     "early_warnings_th": [
       {
-        "title": "ความตึงเครียดในช่องแคบฮอร์มุซและการปิดล้อมทางเรือ",
+        "title": "ภัยคุกคามต่อจุดยุทธศาสตร์การขนส่งน้ำมันและเหตุโจมตีในตะวันออกกลาง",
         "signal_strength": "สูง",
         "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "อิหร่านระบุว่าจะไม่มีการเจรจากับสหรัฐฯ จนกว่าจะมีการยกเลิกคว่ำบาตรและการปิดล้อมทางเรือ ขณะที่เกิดเหตุการณ์โดรนโจมตีทำให้ลูกเรือชาวอินเดียเสียชีวิตในช่องแคบฮอร์มุซ",
+        "evidence_summary": "อิหร่านระบุว่ามีเรือบรรทุกน้ำมัน 2 ลำเกิดเพลิงลุกไหม้ และเหตุการณ์โดรนโจมตีทำให้มีลูกเรือชาวอินเดียเสียชีวิตในช่องแคบฮอร์มุซ",
         "refs": [
           {
-            "url": "https://www.theepochtimes.com/world/iran-says-no-us-talks-without-end-to-sanctions-naval-blockade-6142393",
-            "source": "theepochtimes.com"
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+            "source": "Al Jazeera"
           },
           {
-            "url": "https://www.al-monitor.com/originals/2026/12/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended",
-            "source": "al-monitor.com"
-          },
-          {
-            "url": "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html",
-            "source": "yahoo.com"
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5",
+            "source": "Reuters (Google News)"
           }
         ]
       },
       {
-        "title": "ความขัดแย้งระหว่างสหรัฐฯ และคิวบา",
+        "title": "ความขัดแย้งและการปะทะระหว่างมหาอำนาจและประเทศต่างๆ",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "สมาชิกคณะมนตรีความมั่นคงแห่งสหประชาชาติโต้แย้งกันเรื่องการโจมตีคิวบาของสหรัฐฯ ท่ามกลางรายงานการพบเรือรบและการประกาศเตือนภัยจากนานาชาติ",
+        "evidence_summary": "สมาชิกคณะมนตรีความมั่นคงแห่งสหประชาชาติโต้เถียงกันเกี่ยวกับการโจมตีคิวบาของสหรัฐฯ และกฎหมายระหว่างประเทศ",
         "refs": [
           {
             "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
@@ -794,10 +778,10 @@
         ]
       },
       {
-        "title": "สถานการณ์การแพร่ระบาดของโรคติดต่อทั่วโลก",
-        "signal_strength": "ปานกลาง",
+        "title": "การระบาดของโรคติดต่อสำคัญและการเฝ้าระวังขององค์การอนามัยโลก",
+        "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "องค์การอนามัยโลกรายงานข่าวการแพร่ระบาดของโรค รวมถึงกิจกรรมข่าวกรองด้านสาธารณสุขระดับโลกและโรคฝีดาษลิง (Mpox) ในเยอรมนี",
+        "evidence_summary": "องค์การอนามัยโลกรายงานข่าวการระบาดของโรค รวมถึง Mpox สายพันธุ์ Ia ในเยอรมนี และไข้เหลืองในภูมิภาคแอฟริกา",
         "refs": [
           {
             "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
@@ -815,37 +799,33 @@
       }
     ],
     "local_notes_th": [
-      "มีการติดตามการแพร่ระบาดของโรคทางเดินหายใจตะวันออกกลาง (MERS) ในประเทศจีน",
-      "องค์การอนามัยโลกและหน่วยงานที่เกี่ยวข้องติดตามการติดเชื้อไวรัสนิปาห์ในประเทศอินเดีย",
-      "มีการเฝ้าระวังโรคติดเชื้อไวรัสอีโบลาที่เกิดจากไวรัสบันดิบูกโย (Bundibugyo) ในสาธารณรัฐประชาธิปไตยคองโก"
+      "มีการรายงานข่าวการระบาดของโรคติดเชื้อทางเดินหายใจตะวันออกกลาง (MERS) ในประเทศจีน",
+      "มีการรายงานข่าวการติดเชื้อไวรัสนิปาห์ (Nipah virus) ในประเทศอินเดีย",
+      "มีการรายงานข่าวโรคอีโบลาที่เกิดจากไวรัส Bundibugyo ในสาธารณรัฐประชาธิปไตยคองโก"
     ],
-    "executive_summary_en": "Global risk is currently driven by intensifying geopolitical tensions, including shipping chokepoint threats and a drone attack in the Strait of Hormuz, US-Cuba confrontations, and airstrikes in Yemen and Ukraine, alongside slight downward movements in crude oil and gold markets.",
+    "executive_summary_en": "Current global risk is driven by geopolitical conflicts and attacks on maritime shipping chokepoints, particularly in the Strait of Hormuz and the Middle East, alongside great-power confrontations, impacting energy markets and financial indices.",
     "early_warnings_en": [
       {
-        "title": "Strait of Hormuz Tensions and Naval Blockade Threats",
+        "title": "Threats to Oil Shipping Chokepoints and Middle East Attacks",
         "signal_strength": "สูง",
         "timeframe": "1-4 weeks",
-        "evidence_summary": "Iran stated there will be no US talks without an end to sanctions and a naval blockade, while a drone attack killed an Indian seafarer in the Strait of Hormuz.",
+        "evidence_summary": "Tehran says two tankers are ablaze and a drone attack kills an Indian seafarer in the Strait of Hormuz.",
         "refs": [
           {
-            "url": "https://www.theepochtimes.com/world/iran-says-no-us-talks-without-end-to-sanctions-naval-blockade-6142393",
-            "source": "theepochtimes.com"
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+            "source": "Al Jazeera"
           },
           {
-            "url": "https://www.al-monitor.com/originals/2026/12/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended",
-            "source": "al-monitor.com"
-          },
-          {
-            "url": "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html",
-            "source": "yahoo.com"
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5",
+            "source": "Reuters (Google News)"
           }
         ]
       },
       {
-        "title": "US and Cuba Confrontation Escalation",
+        "title": "Conflicts and Clashes Involving Great Powers and Nations",
         "signal_strength": "ปานกลาง",
         "timeframe": "1-4 weeks",
-        "evidence_summary": "UN Security Council members sparred over a US strike on Cuba, amidst warship sightings and warnings of potential escalation.",
+        "evidence_summary": "UN Security Council members spar over US strike on Cuba and international law.",
         "refs": [
           {
             "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
@@ -862,10 +842,10 @@
         ]
       },
       {
-        "title": "Global Disease Outbreak Monitoring",
-        "signal_strength": "ปานกลาง",
+        "title": "Major Disease Outbreaks and WHO Surveillance",
+        "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 months",
-        "evidence_summary": "The WHO reported disease outbreak news including global public health intelligence activities and Mpox clade Ia in Germany.",
+        "evidence_summary": "WHO reports disease outbreak news including Mpox clade Ia in Germany and yellow fever in the WHO African Region.",
         "refs": [
           {
             "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
@@ -883,13 +863,13 @@
       }
     ],
     "local_notes_en": [
-      "Monitoring of Middle East respiratory syndrome (MERS) outbreaks in China.",
-      "Tracking of Nipah virus infection cases in India.",
-      "Surveillance of Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo."
+      "Disease outbreak news reported for Middle East respiratory syndrome (MERS) in China.",
+      "Disease outbreak news reported for Nipah virus infection in India.",
+      "Disease outbreak news reported for Ebola disease caused by Bundibugyo virus in DR Congo."
     ],
     "source": "gemini",
     "model": "gemini-2.5-flash",
-    "generated_at": "2026-12-29T20:06:40Z"
+    "generated_at": "2026-12-30T06:45:24Z"
   },
   "local_events": [
     {
@@ -921,7 +901,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-20T21:44:19Z",
-      "last_seen": "2026-12-29T20:06:40Z",
+      "last_seen": "2026-12-30T06:45:24Z",
       "is_local": true,
       "location": "จีน",
       "location_en": "China",
@@ -958,7 +938,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-07T08:29:36Z",
-      "last_seen": "2026-12-29T20:06:40Z",
+      "last_seen": "2026-12-30T06:45:24Z",
       "is_local": true,
       "location": "อินเดีย",
       "location_en": "India",
@@ -995,7 +975,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-29T20:06:40Z",
+      "last_seen": "2026-12-30T06:45:24Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -1011,9 +991,9 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-29T20:06:42Z",
+        "fetched_at": "2026-12-30T06:45:26Z",
         "items": 5,
-        "data_as_of": "2026-12-29",
+        "data_as_of": "2026-12-30",
         "error": null,
         "note": null,
         "optional": false
@@ -1021,11 +1001,11 @@
       {
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
-        "status": "ok",
-        "fetched_at": "2026-12-29T20:06:56Z",
-        "items": 75,
-        "data_as_of": "2026-12-29T19:45:00Z",
-        "error": null,
+        "status": "error",
+        "fetched_at": "2026-12-30T06:45:37Z",
+        "items": null,
+        "data_as_of": null,
+        "error": "HTTP 429",
         "note": null,
         "optional": true
       },
@@ -1033,9 +1013,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-29T20:06:41Z",
-        "items": 27,
-        "data_as_of": "2026-12-29T19:26:38Z",
+        "fetched_at": "2026-12-30T06:45:24Z",
+        "items": 30,
+        "data_as_of": "2026-12-30T06:20:15Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1044,9 +1024,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-29T20:06:41Z",
+        "fetched_at": "2026-12-30T06:45:24Z",
         "items": 25,
-        "data_as_of": "2026-12-29T19:15:05Z",
+        "data_as_of": "2026-12-30T06:28:42Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1055,9 +1035,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-29T20:06:41Z",
-        "items": 36,
-        "data_as_of": "2026-12-29T19:51:43Z",
+        "fetched_at": "2026-12-30T06:45:24Z",
+        "items": 41,
+        "data_as_of": "2026-12-30T04:48:32Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1066,7 +1046,7 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-29T20:06:41Z",
+        "fetched_at": "2026-12-30T06:45:24Z",
         "items": 0,
         "data_as_of": null,
         "error": null,
@@ -1077,9 +1057,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-29T20:06:42Z",
-        "items": 106,
-        "data_as_of": "2026-12-29T20:04:59Z",
+        "fetched_at": "2026-12-30T06:45:25Z",
+        "items": 87,
+        "data_as_of": "2026-12-30T00:20:49Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1088,7 +1068,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-29T20:06:41Z",
+        "fetched_at": "2026-12-30T06:45:24Z",
         "items": 20,
         "data_as_of": "2026-12-20T16:27:18Z",
         "error": null,
@@ -1099,7 +1079,7 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-29T20:06:41Z",
+        "fetched_at": "2026-12-30T06:45:24Z",
         "items": 30,
         "data_as_of": "2026-12-29T12:00:00Z",
         "error": null,
