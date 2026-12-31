@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T19:41:31Z",
-  "global_score": 64,
+  "generated_at": "2026-12-31T06:43:36Z",
+  "global_score": 57,
   "band": {
     "key": "high",
     "min": 46,
@@ -11,18 +11,18 @@
     "color": "orange"
   },
   "formula": {
-    "base": 50.5,
-    "boost": 13.07,
+    "base": 46.89,
+    "boost": 9.81,
     "cross_confirmed": true,
-    "max1": 85.0,
-    "max2": 50.1,
+    "max1": 81.4,
+    "max2": 48.1,
     "max1_pillar": "geo"
   },
   "pillars": {
     "econ": {
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 34.6,
+      "score": 28.4,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -35,51 +35,51 @@
           "key": "vix",
           "label_th": "ดัชนีความผันผวน VIX",
           "label_en": "VIX volatility index",
-          "value": 17.26,
+          "value": 16.82,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "-0.5% (5 วันทำการ)",
-          "hint_en": "-0.5% (5 trading days)"
+          "hint": "-3.0% (5 วันทำการ)",
+          "hint_en": "-3.0% (5 trading days)"
         },
         {
           "key": "brent",
           "label_th": "น้ำมันดิบ Brent",
           "label_en": "Brent crude oil",
-          "value": 84.61,
+          "value": 87.54,
           "unit": "USD/บาร์เรล",
           "unit_en": "USD/bbl",
-          "hint": "-9.9% (5 วันทำการ)",
-          "hint_en": "-9.9% (5 trading days)"
+          "hint": "-3.4% (5 วันทำการ)",
+          "hint_en": "-3.4% (5 trading days)"
         },
         {
           "key": "gold",
           "label_th": "ทองคำ (Safe Haven)",
           "label_en": "Gold (safe haven)",
-          "value": 3539.8,
+          "value": 3576.1,
           "unit": "USD/ออนซ์",
           "unit_en": "USD/oz",
-          "hint": "-1.9% (5 วันทำการ)",
-          "hint_en": "-1.9% (5 trading days)"
+          "hint": "-1.2% (5 วันทำการ)",
+          "hint_en": "-1.2% (5 trading days)"
         },
         {
           "key": "spx",
           "label_th": "ดัชนี S&P 500",
           "label_en": "S&P 500 index",
-          "value": 7303.01,
+          "value": 7331.44,
           "unit": "จุด",
           "unit_en": "pts",
-          "hint": "-0.2% (5 วันทำการ)",
-          "hint_en": "-0.2% (5 trading days)"
+          "hint": "+0.2% (5 วันทำการ)",
+          "hint_en": "+0.2% (5 trading days)"
         },
         {
           "key": "soxx",
           "label_th": "ดัชนีเซมิคอนดักเตอร์ SOXX",
           "label_en": "SOXX semiconductor ETF",
-          "value": 136.9,
+          "value": 137.82,
           "unit": "USD",
           "unit_en": "USD",
-          "hint": "-2.6% (5 วันทำการ)",
-          "hint_en": "-2.6% (5 trading days)"
+          "hint": "-2.0% (5 วันทำการ)",
+          "hint_en": "-2.0% (5 trading days)"
         }
       ],
       "indicators": [
@@ -91,10 +91,10 @@
           "unit_en": "pts",
           "ticker": "^VIX",
           "weight": 0.3,
-          "value": 17.26,
-          "change_pct": -0.52,
-          "drawdown_pct": -51.91,
-          "score": 19.0,
+          "value": 16.82,
+          "change_pct": -3.05,
+          "drawdown_pct": -53.13,
+          "score": 17.3,
           "status": "ok",
           "last_date": "2026-12-30",
           "provider": "yfinance"
@@ -107,12 +107,12 @@
           "unit_en": "USD/bbl",
           "ticker": "BZ=F",
           "weight": 0.25,
-          "value": 84.61,
-          "change_pct": -9.89,
-          "drawdown_pct": -28.51,
-          "score": 48.1,
+          "value": 87.54,
+          "change_pct": -3.43,
+          "drawdown_pct": -26.03,
+          "score": 27.0,
           "status": "ok",
-          "last_date": "2026-12-30",
+          "last_date": "2026-12-31",
           "provider": "yfinance"
         },
         {
@@ -123,12 +123,12 @@
           "unit_en": "USD/oz",
           "ticker": "GC=F",
           "weight": 0.1,
-          "value": 3539.8,
-          "change_pct": -1.87,
-          "drawdown_pct": -33.44,
+          "value": 3576.1,
+          "change_pct": -1.17,
+          "drawdown_pct": -32.76,
           "score": 5.0,
           "status": "ok",
-          "last_date": "2026-12-30",
+          "last_date": "2026-12-31",
           "provider": "yfinance"
         },
         {
@@ -139,10 +139,10 @@
           "unit_en": "pts",
           "ticker": "^GSPC",
           "weight": 0.2,
-          "value": 7303.01,
-          "change_pct": -0.21,
-          "drawdown_pct": -6.6,
-          "score": 18.5,
+          "value": 7331.44,
+          "change_pct": 0.18,
+          "drawdown_pct": -6.23,
+          "score": 17.1,
           "status": "ok",
           "last_date": "2026-12-30",
           "provider": "yfinance"
@@ -155,10 +155,10 @@
           "unit_en": "USD",
           "ticker": "SOXX",
           "weight": 0.15,
-          "value": 136.9,
-          "change_pct": -2.64,
-          "drawdown_pct": -37.3,
-          "score": 84.6,
+          "value": 137.82,
+          "change_pct": -1.98,
+          "drawdown_pct": -36.88,
+          "score": 83.8,
           "status": "ok",
           "last_date": "2026-12-30",
           "provider": "yfinance"
@@ -169,7 +169,7 @@
     "geo": {
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 85.0,
+      "score": 81.4,
       "weight": 0.35,
       "effective_weight": 0.35,
       "status": "ok",
@@ -183,9 +183,9 @@
           "category": "chokepoint",
           "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
           "category_en": "Shipping chokepoint threat",
-          "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
+          "title": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
           "severity": 85.0,
-          "score": 72.5,
+          "score": 67.2,
           "countries": [
             "iran"
           ],
@@ -201,11 +201,11 @@
           ],
           "article_count": 1,
           "links": [
-            "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss"
+            "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
           ],
           "refs": [
             {
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
               "source": "Al Jazeera"
             }
           ],
@@ -213,7 +213,7 @@
             "Al Jazeera"
           ],
           "first_seen": "2026-11-02T06:11:14Z",
-          "last_seen": "2026-12-30T06:45:24Z",
+          "last_seen": "2026-12-31T06:43:36Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -227,7 +227,7 @@
           "category_en": "Great-power clash",
           "title": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters",
           "severity": 90.0,
-          "score": 61.4,
+          "score": 57.0,
           "countries": [
             "china",
             "cuba",
@@ -258,6 +258,83 @@
           "raw_score": null
         },
         {
+          "id": "geo:energy_infra:8dfd5ff85f",
+          "pillar": "geo",
+          "category": "energy_infra",
+          "category_th": "การโจมตีโครงสร้างพื้นฐานพลังงาน",
+          "category_en": "Attack on energy infrastructure",
+          "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
+          "severity": 75.0,
+          "score": 45.0,
+          "countries": [
+            "yemen",
+            "saudi arabia"
+          ],
+          "sources": [
+            "Reuters (Google News)"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-12-31T06:43:36Z",
+          "last_seen": "2026-12-31T06:43:36Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "geo:missile_strike:c4e7ac099d",
+          "pillar": "geo",
+          "category": "missile_strike",
+          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+          "category_en": "Air / missile strikes",
+          "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+          "severity": 55.0,
+          "score": 43.5,
+          "countries": [
+            "cuba"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "Reuters (Google News)",
+            "kenya-today.com",
+            "moneycontrol.com",
+            "oyetimes.com",
+            "thestatesmanonline.com",
+            "theyeshivaworld.com"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5"
+          ],
+          "refs": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+              "source": "Reuters (Google News)"
+            }
+          ],
+          "link_sources": [
+            "Reuters (Google News)"
+          ],
+          "first_seen": "2026-12-18T05:34:13Z",
+          "last_seen": "2026-12-31T06:43:36Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
           "id": "geo:missile_strike:51b7069180",
           "pillar": "geo",
           "category": "missile_strike",
@@ -265,7 +342,7 @@
           "category_en": "Air / missile strikes",
           "title": "An airstrike on a Yemeni market leaves 12 people dead , and other Mideast news - Las Vegas Sun News",
           "severity": 55.0,
-          "score": 46.9,
+          "score": 43.5,
           "countries": [],
           "sources": [
             "lasvegassun.com",
@@ -303,96 +380,6 @@
           "location": null,
           "location_en": null,
           "raw_score": null
-        },
-        {
-          "id": "geo:missile_strike:c4e7ac099d",
-          "pillar": "geo",
-          "category": "missile_strike",
-          "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
-          "category_en": "Air / missile strikes",
-          "title": "CUBA SHOWDOWN : From Obama Havana Visit To President Trump Airstrikes , The Roots Of A Decades - Long Confrontation – The Yeshiva World",
-          "severity": 55.0,
-          "score": 46.9,
-          "countries": [
-            "cuba"
-          ],
-          "sources": [
-            "Al Jazeera",
-            "Reuters (Google News)",
-            "kenya-today.com",
-            "moneycontrol.com",
-            "oyetimes.com",
-            "thestatesmanonline.com",
-            "theyeshivaworld.com"
-          ],
-          "article_count": 5,
-          "links": [
-            "https://www.theyeshivaworld.com/news/general/2642672/cuba-showdown-from-obamas-havana-visit-to-president-trumps-airstrikes-the-roots-of-a-decades-long-confrontation.html",
-            "https://www.moneycontrol.com/world/cuban-missile-crisis-when-us-and-soviet-union-came-close-to-nuclear-war-in-1962-article-14112942.html",
-            "https://kenya-today.com/report-us-airstrikes-hit-cuban-naval-shipyard-in-havana-escalating-bilateral-tensions-48645/"
-          ],
-          "refs": [
-            {
-              "url": "https://www.theyeshivaworld.com/news/general/2642672/cuba-showdown-from-obamas-havana-visit-to-president-trumps-airstrikes-the-roots-of-a-decades-long-confrontation.html",
-              "source": "theyeshivaworld.com"
-            },
-            {
-              "url": "https://www.moneycontrol.com/world/cuban-missile-crisis-when-us-and-soviet-union-came-close-to-nuclear-war-in-1962-article-14112942.html",
-              "source": "moneycontrol.com"
-            },
-            {
-              "url": "https://kenya-today.com/report-us-airstrikes-hit-cuban-naval-shipyard-in-havana-escalating-bilateral-tensions-48645/",
-              "source": "kenya-today.com"
-            }
-          ],
-          "link_sources": [
-            "theyeshivaworld.com",
-            "moneycontrol.com",
-            "kenya-today.com",
-            "oyetimes.com",
-            "thestatesmanonline.com"
-          ],
-          "first_seen": "2026-12-18T05:34:13Z",
-          "last_seen": "2026-12-29T20:06:40Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "geo:chokepoint:e074138d45",
-          "pillar": "geo",
-          "category": "chokepoint",
-          "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-          "category_en": "Shipping chokepoint threat",
-          "title": "Drone attack kills Indian seafarer in Strait of Hormuz - Reuters",
-          "severity": 85.0,
-          "score": 46.7,
-          "countries": [
-            "india"
-          ],
-          "sources": [
-            "Reuters (Google News)"
-          ],
-          "article_count": 1,
-          "links": [
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-12-29T20:06:40Z",
-          "last_seen": "2026-12-30T06:45:24Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
         }
       ],
       "metrics": [
@@ -400,7 +387,7 @@
           "key": "active_events",
           "label_th": "เหตุการณ์ที่ติดตามอยู่",
           "label_en": "Active events tracked",
-          "value": 94,
+          "value": 92,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -410,7 +397,7 @@
           "key": "new_events",
           "label_th": "เหตุการณ์ใหม่รอบนี้",
           "label_en": "New events this run",
-          "value": 0,
+          "value": 2,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -420,18 +407,18 @@
           "key": "articles",
           "label_th": "บทความที่วิเคราะห์",
           "label_en": "Articles analysed",
-          "value": 107,
+          "value": 108,
           "unit": "ชิ้น",
           "unit_en": "articles",
-          "hint": "ยุบรวมเหลือ 8 กลุ่มเหตุการณ์",
-          "hint_en": "deduplicated into 8 event clusters"
+          "hint": "ยุบรวมเหลือ 9 กลุ่มเหตุการณ์",
+          "hint_en": "deduplicated into 9 event clusters"
         }
       ]
     },
     "nat": {
       "label_th": "ภัยธรรมชาติต่อจุดยุทธศาสตร์",
       "label_en": "Natural hazards at strategic hubs",
-      "score": 7.5,
+      "score": 8.3,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -444,7 +431,7 @@
           "key": "quakes",
           "label_th": "แผ่นดินไหว M6.0+ (7 วัน)",
           "label_en": "M6.0+ earthquakes (7 days)",
-          "value": 1,
+          "value": 2,
           "unit": "ครั้ง",
           "unit_en": "quakes",
           "hint": null,
@@ -474,7 +461,7 @@
           "key": "local",
           "label_th": "จำกัดเป็นเหตุการณ์ท้องถิ่น",
           "label_en": "Capped as local events",
-          "value": 73,
+          "value": 68,
           "unit": "เหตุการณ์",
           "unit_en": "events",
           "hint": null,
@@ -485,7 +472,7 @@
     "bio_infra": {
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 50.1,
+      "score": 48.1,
       "weight": 0.15,
       "effective_weight": 0.15,
       "status": "ok",
@@ -501,7 +488,7 @@
           "category_en": "High-consequence disease",
           "title": "Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025",
           "severity": 45.0,
-          "score": 35.2,
+          "score": 32.6,
           "countries": [
             "sudan"
           ],
@@ -557,7 +544,7 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-30T19:41:31Z",
+          "last_seen": "2026-12-31T06:43:36Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -594,7 +581,44 @@
             "WHO DON"
           ],
           "first_seen": "2026-12-19T05:25:04Z",
-          "last_seen": "2026-12-30T19:41:31Z",
+          "last_seen": "2026-12-31T06:43:36Z",
+          "is_local": false,
+          "location": null,
+          "location_en": null,
+          "raw_score": null
+        },
+        {
+          "id": "bio_infra:cyber_incident:75b298a477",
+          "pillar": "bio_infra",
+          "category": "cyber_incident",
+          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+          "category_en": "Actual cyber incident",
+          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "severity": 40.0,
+          "score": 24.0,
+          "countries": [
+            "australia"
+          ],
+          "sources": [
+            "Al Jazeera",
+            "BBC World",
+            "Reuters (Google News)"
+          ],
+          "article_count": 1,
+          "links": [
+            "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+          ],
+          "refs": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World"
+            }
+          ],
+          "link_sources": [
+            "BBC World"
+          ],
+          "first_seen": "2026-12-09T11:38:48Z",
+          "last_seen": "2026-12-31T06:43:36Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -627,42 +651,7 @@
             "Reuters (Google News)"
           ],
           "first_seen": "2026-12-30T19:41:31Z",
-          "last_seen": "2026-12-30T19:41:31Z",
-          "is_local": false,
-          "location": null,
-          "location_en": null,
-          "raw_score": null
-        },
-        {
-          "id": "bio_infra:cyber_incident:3ab9380fa2",
-          "pillar": "bio_infra",
-          "category": "cyber_incident",
-          "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
-          "category_en": "Actual cyber incident",
-          "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say - Reuters",
-          "severity": 40.0,
-          "score": 24.0,
-          "countries": [
-            "china"
-          ],
-          "sources": [
-            "Reuters (Google News)"
-          ],
-          "article_count": 2,
-          "links": [
-            "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5"
-          ],
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ],
-          "link_sources": [
-            "Reuters (Google News)"
-          ],
-          "first_seen": "2026-12-30T19:41:31Z",
-          "last_seen": "2026-12-30T19:41:31Z",
+          "last_seen": "2026-12-31T06:43:36Z",
           "is_local": false,
           "location": null,
           "location_en": null,
@@ -708,42 +697,46 @@
       "pillar": "geo",
       "label_th": "ความขัดแย้งและภูมิรัฐศาสตร์",
       "label_en": "Conflict & geopolitics",
-      "score": 85.0,
-      "contribution": 42.8,
-      "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
-      "headline_en": "Shipping chokepoint threat: Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission"
+      "score": 81.4,
+      "contribution": 38.3,
+      "headline": "การปิด/คุกคามช่องแคบเดินเรือ: Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
+      "headline_en": "Shipping chokepoint threat: Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze"
     },
     {
       "pillar": "econ",
       "label_th": "เศรษฐกิจ การเงิน และพลังงาน",
       "label_en": "Economy, finance & energy",
-      "score": 34.6,
-      "contribution": 12.1,
-      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 136.9 USD",
-      "headline_en": "SOXX semiconductor ETF 136.9 USD"
+      "score": 28.4,
+      "contribution": 9.9,
+      "headline": "ดัชนีเซมิคอนดักเตอร์ SOXX 137.82 USD",
+      "headline_en": "SOXX semiconductor ETF 137.82 USD"
     },
     {
       "pillar": "bio_infra",
       "label_th": "สุขภาพและโครงสร้างพื้นฐาน",
       "label_en": "Health & critical infrastructure",
-      "score": 50.1,
-      "contribution": 7.5,
+      "score": 48.1,
+      "contribution": 7.2,
       "headline": "โรคติดต่อร้ายแรง: Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025",
       "headline_en": "High-consequence disease: Disease Outbreak News: WHO’s Global Public Health Intelligence Activities – 2025"
     }
   ],
   "summary": {
-    "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยวิกฤตภูมิรัฐศาสตร์ในตะวันออกกลางและช่องแคบฮอร์มุส รวมถึงความตึงเครียดระหว่างสหรัฐฯ และคิวบา ท่ามกลางราคาน้ำมันดิบเบรนต์ที่ปรับตัวลดลงร้อยละ 9.89",
+    "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์ โดยเฉพาะการโจมตีและการคุกคามเส้นทางเดินเรือขนส่งสินค้าและพลังงานในช่องแคบฮอร์มุสและทะเลแดง ท่ามกลางราคาน้ำมันดิบเบรนต์ที่ปรับตัวลดลงเล็กน้อย",
     "early_warnings_th": [
       {
-        "title": "ภัยคุกคามการเดินเรือในช่องแคบฮอร์มุส",
+        "title": "ภัยคุกคามเส้นทางเดินเรือขนส่งและโครงสร้างพื้นฐานด้านพลังงาน",
         "signal_strength": "สูง",
         "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "อิหร่านระบุว่ามีเรือบรรทุกน้ำมัน 2 ลำเกิดเพลิงไหม้ และเกิดเหตุการณ์โดโจมตีทำให้ลูกเรือชาวอินเดียเสียชีวิตในช่องแคบฮอร์มุส",
+        "evidence_summary": "เหตุการณ์เรือบรรทุกน้ำมันถูกโจมตีเพลิงไหม้ในช่องแคบฮอร์มุสและการอ้างความรับผิดชอบการโจมตีสถานที่ด้านพลังงานในซาอุดีอาระเบียโดยกลุ่มฮูตี",
         "refs": [
           {
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
             "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
+            "source": "Reuters (Google News)"
           },
           {
             "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5",
@@ -752,58 +745,46 @@
         ]
       },
       {
-        "title": "ความตึงเครียดทางทหารระหว่างสหรัฐฯ และคิวบา",
+        "title": "การปะทะและการโจมตีทางอากาศในภูมิภาคยุโรปและตะวันออกกลาง",
         "signal_strength": "ปานกลาง",
-        "timeframe": "1-4 สัปดาห์",
-        "evidence_summary": "จีนประณามการโจมตีคิวบาของสหรัฐฯ ขณะที่พบการเคลื่อนไหวของเรือรบและความกังวลเรื่องการบุกรุก",
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
-            "source": "Reuters (Google News)"
-          },
-          {
-            "url": "https://www.myjoyonline.com/nigerian-professor-urges-african-countries-to-deploy-troops-to-cuba-as-trump-announces-us-strike/",
-            "source": "myjoyonline.com"
-          },
-          {
-            "url": "https://www.scoop.co.nz/stories/WO2612/S00253/amistad-condemns-trumps-bombing-of-havana-calls-to-stop-us-war-on-cuba.htm",
-            "source": "scoop.co.nz"
-          }
-        ]
-      },
-      {
-        "title": "การโจมตีทางอากาศและพลังงานในตะวันออกกลาง",
-        "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 เดือน",
-        "evidence_summary": "กลุ่มฮูตีในเยเมนอ้างสิทธิ์การโจมตีสถานที่ด้านพลังงานของซาอุดีอาระเบียและเตือนท่าเรือทะเลแดง",
+        "evidence_summary": "รัสเซียเปิดฉากโจมตียูเครนด้วยขีปนาวุธและโดรนจำนวนมาก ควบคู่กับการหยุดยิงชั่วคราวและการโจมตีทางอากาศในตะวันออกกลาง",
         "refs": [
           {
-            "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-            "source": "Al Jazeera"
+            "url": "https://lasvegassun.com/news/2026/dec/28/an-airstrike-on-a-yemeni-market-leaves-12-people-d/",
+            "source": "lasvegassun.com"
           },
           {
-            "url": "https://www.wsbradio.com/news/world/12-killed-airstrike/U7OO5YRK3AZWZCNF6LZZ7AEUZQ/",
-            "source": "wsbradio.com"
+            "url": "http://www.rockymounttelegram.com/news/national/an-airstrike-on-a-yemeni-market-leaves-12-people-dead-and-other-mideast-news/article_94a6d7e5-7590-58dc-81b0-630921af58ee.html",
+            "source": "rockymounttelegram.com"
+          },
+          {
+            "url": "http://www.reflector.com/news/national/an-airstrike-on-a-yemeni-market-leaves-12-people-dead-and-other-mideast-news/article_fd627976-ff67-5158-b968-60b659f8a3ac.html",
+            "source": "reflector.com"
           }
         ]
       }
     ],
     "local_notes_th": [
-      "รายงานข่าวโรคระบาดที่มีความรุนแรงสูงในท้องถิ่น ได้แก่ โรคทางเดินหายใจตะวันออกกลาง (MERS) ในประเทศจีน",
-      "รายงานการติดเชื้อไวรัสนิปาห์ในประเทศอินเดีย",
-      "รายงานโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก"
+      "รายงานข่าวการระบาดของโรคติดต่อความรุนแรงสูงในพื้นที่ต่างๆ เช่น โรคทางเดินหายใจตะวันออกกลาง (MERS) ในประเทศจีน",
+      "การรายงานการติดเชื้อไวรัสนิปาห์ในประเทศอินเดีย",
+      "การระบาดของโรคอีโบลาที่เกิดจากไวรัสบันดิบูกโยในสาธารณรัฐประชาธิปไตยคองโก"
     ],
-    "executive_summary_en": "Global risk is currently driven by geopolitical crises in the Middle East and the Strait of Hormuz, as well as US-Cuba tensions, amidst a 9.89% decline in Brent crude oil prices.",
+    "executive_summary_en": "Global risk is currently driven by geopolitical conflicts, specifically attacks and threats against shipping and energy chokepoints in the Strait of Hormuz and the Red Sea, amid a slight decline in Brent crude oil prices.",
     "early_warnings_en": [
       {
-        "title": "Shipping chokepoint threat in the Strait of Hormuz",
+        "title": "Shipping Chokepoint Threats and Energy Infrastructure Attacks",
         "signal_strength": "สูง",
         "timeframe": "1-4 weeks",
-        "evidence_summary": "Iran stated that 2 tankers are ablaze, and a drone attack killed an Indian seafarer in the Strait of Hormuz.",
+        "evidence_summary": "Tankers ablaze in the Strait of Hormuz and Houthi claims of attacks on Saudi energy sites.",
         "refs": [
           {
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
             "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
+            "source": "Reuters (Google News)"
           },
           {
             "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5",
@@ -812,50 +793,34 @@
         ]
       },
       {
-        "title": "Military tensions between the US and Cuba",
+        "title": "Armed Conflict and Airstrikes in Europe and the Middle East",
         "signal_strength": "ปานกลาง",
-        "timeframe": "1-4 weeks",
-        "evidence_summary": "China condemns the US strike on Cuba, amid warship sightings and concerns of an imminent invasion.",
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
-            "source": "Reuters (Google News)"
-          },
-          {
-            "url": "https://www.myjoyonline.com/nigerian-professor-urges-african-countries-to-deploy-troops-to-cuba-as-trump-announces-us-strike/",
-            "source": "myjoyonline.com"
-          },
-          {
-            "url": "https://www.scoop.co.nz/stories/WO2612/S00253/amistad-condemns-trumps-bombing-of-havana-calls-to-stop-us-war-on-cuba.htm",
-            "source": "scoop.co.nz"
-          }
-        ]
-      },
-      {
-        "title": "Air and energy site strikes in the Middle East",
-        "signal_strength": "เฝ้าระวัง",
         "timeframe": "1-3 months",
-        "evidence_summary": "Yemen's Houthis claim attacks on Saudi energy sites and warn Red Sea ports.",
+        "evidence_summary": "Russia launched missiles and drones at Ukraine alongside temporary ceasefires, while airstrikes continued in the Middle East.",
         "refs": [
           {
-            "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-            "source": "Al Jazeera"
+            "url": "https://lasvegassun.com/news/2026/dec/28/an-airstrike-on-a-yemeni-market-leaves-12-people-d/",
+            "source": "lasvegassun.com"
           },
           {
-            "url": "https://www.wsbradio.com/news/world/12-killed-airstrike/U7OO5YRK3AZWZCNF6LZZ7AEUZQ/",
-            "source": "wsbradio.com"
+            "url": "http://www.rockymounttelegram.com/news/national/an-airstrike-on-a-yemeni-market-leaves-12-people-dead-and-other-mideast-news/article_94a6d7e5-7590-58dc-81b0-630921af58ee.html",
+            "source": "rockymounttelegram.com"
+          },
+          {
+            "url": "http://www.reflector.com/news/national/an-airstrike-on-a-yemeni-market-leaves-12-people-dead-and-other-mideast-news/article_fd627976-ff67-5158-b968-60b659f8a3ac.html",
+            "source": "reflector.com"
           }
         ]
       }
     ],
     "local_notes_en": [
-      "High-consequence disease outbreak reports include Middle East respiratory syndrome (MERS) in China.",
+      "Reports of high-consequence disease outbreaks including MERS in China.",
       "Reports of Nipah virus infection in India.",
-      "Reports of Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo."
+      "Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo."
     ],
     "source": "gemini",
     "model": "gemini-2.5-flash",
-    "generated_at": "2026-12-30T19:41:31Z"
+    "generated_at": "2026-12-31T06:43:36Z"
   },
   "local_events": [
     {
@@ -887,7 +852,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-20T21:44:19Z",
-      "last_seen": "2026-12-30T19:41:31Z",
+      "last_seen": "2026-12-31T06:43:36Z",
       "is_local": true,
       "location": "จีน",
       "location_en": "China",
@@ -924,7 +889,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-12-07T08:29:36Z",
-      "last_seen": "2026-12-30T19:41:31Z",
+      "last_seen": "2026-12-31T06:43:36Z",
       "is_local": true,
       "location": "อินเดีย",
       "location_en": "India",
@@ -961,7 +926,7 @@
         "WHO DON"
       ],
       "first_seen": "2026-11-02T06:11:14Z",
-      "last_seen": "2026-12-30T19:41:31Z",
+      "last_seen": "2026-12-31T06:43:36Z",
       "is_local": true,
       "location": "คองโก",
       "location_en": "DR Congo",
@@ -977,9 +942,9 @@
         "name": "Market data (Yahoo/FRED)",
         "pillar": "econ",
         "status": "ok",
-        "fetched_at": "2026-12-30T19:41:33Z",
+        "fetched_at": "2026-12-31T06:43:37Z",
         "items": 5,
-        "data_as_of": "2026-12-30",
+        "data_as_of": "2026-12-31",
         "error": null,
         "note": null,
         "optional": false
@@ -988,7 +953,7 @@
         "name": "GDELT DOC 2.0",
         "pillar": "geo",
         "status": "error",
-        "fetched_at": "2026-12-30T19:41:43Z",
+        "fetched_at": "2026-12-31T06:43:47Z",
         "items": null,
         "data_as_of": null,
         "error": "HTTP 429",
@@ -999,9 +964,9 @@
         "name": "BBC World",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-30T19:41:32Z",
-        "items": 29,
-        "data_as_of": "2026-12-30T19:17:46Z",
+        "fetched_at": "2026-12-31T06:43:36Z",
+        "items": 28,
+        "data_as_of": "2026-12-31T06:32:41Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1010,9 +975,9 @@
         "name": "Al Jazeera",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-30T19:41:32Z",
+        "fetched_at": "2026-12-31T06:43:36Z",
         "items": 25,
-        "data_as_of": "2026-12-30T18:56:01Z",
+        "data_as_of": "2026-12-31T06:01:34Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1021,9 +986,9 @@
         "name": "Reuters (Google News)",
         "pillar": "geo",
         "status": "ok",
-        "fetched_at": "2026-12-30T19:41:32Z",
-        "items": 53,
-        "data_as_of": "2026-12-30T19:21:52Z",
+        "fetched_at": "2026-12-31T06:43:36Z",
+        "items": 55,
+        "data_as_of": "2026-12-31T05:54:10Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1032,9 +997,9 @@
         "name": "USGS Earthquakes",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-30T19:41:31Z",
-        "items": 1,
-        "data_as_of": "2026-12-30T13:08:41Z",
+        "fetched_at": "2026-12-31T06:43:36Z",
+        "items": 2,
+        "data_as_of": "2026-12-31T02:17:00Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1043,9 +1008,9 @@
         "name": "GDACS Alerts",
         "pillar": "nat",
         "status": "ok",
-        "fetched_at": "2026-12-30T19:41:33Z",
-        "items": 97,
-        "data_as_of": "2026-12-30T16:12:51Z",
+        "fetched_at": "2026-12-31T06:43:38Z",
+        "items": 84,
+        "data_as_of": "2026-12-31T04:18:02Z",
         "error": null,
         "note": null,
         "optional": false
@@ -1054,7 +1019,7 @@
         "name": "WHO Disease Outbreak News",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-30T19:41:32Z",
+        "fetched_at": "2026-12-31T06:43:36Z",
         "items": 20,
         "data_as_of": "2026-12-20T16:27:18Z",
         "error": null,
@@ -1065,9 +1030,9 @@
         "name": "CISA Cybersecurity Alerts",
         "pillar": "bio_infra",
         "status": "ok",
-        "fetched_at": "2026-12-30T19:41:32Z",
+        "fetched_at": "2026-12-31T06:43:36Z",
         "items": 30,
-        "data_as_of": "2026-12-29T12:00:00Z",
+        "data_as_of": "2026-12-30T12:00:00Z",
         "error": null,
         "note": null,
         "optional": false
