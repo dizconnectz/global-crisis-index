@@ -1,15 +1,59 @@
 {
   "active_events": {
     "geo": {
+      "geo:sanctions:a65295dd0b": {
+        "id": "geo:sanctions:a65295dd0b",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "severity": 40.0,
+        "score": 32.0,
+        "countries": [
+          "canada",
+          "china"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-31T19:57:35Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
       "geo:conflict:a59ee23b9a": {
         "id": "geo:conflict:a59ee23b9a",
         "pillar": "geo",
         "category": "conflict",
         "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
         "category_en": "Armed conflict",
-        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+        "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
         "severity": 30.0,
-        "score": 27.4,
+        "score": 25.4,
         "countries": [
           "russia",
           "ukraine"
@@ -27,7 +71,7 @@
         "article_count": 3,
         "links": [
           "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+          "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss"
         ],
         "refs": [
           {
@@ -35,7 +79,7 @@
             "source": "BBC World"
           },
           {
-            "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
             "source": "Al Jazeera"
           }
         ],
@@ -44,7 +88,426 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-31T19:57:35Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:715ad508ce": {
+        "id": "geo:missile_strike:715ad508ce",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+        "severity": 55.0,
+        "score": 55.0,
+        "countries": [
+          "sudan",
+          "ethiopia"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "article_count": 3,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+          "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdlpvSmE1ZWJFRW1faXV2Rm9kZWF5d2tBS1FVX181OXNVbmt5OXY2RnZ1dlZ6VmQtRndvSzgxRzJUcm9xN3ZqSmx6Z1YxeGtqNkRyUjIyMXVhbG1iUEFRYU80dGRHaGMzLVRXaFVuVDAyWGNoVURWamExMG9YMTZpeUtjZ2MwS1luT2RmbHZXdmE4WjhfcUdSNjZnVTg1NVBULVdVQ1dNdmwyX25BR01PS3NEcw?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdlpvSmE1ZWJFRW1faXV2Rm9kZWF5d2tBS1FVX181OXNVbmt5OXY2RnZ1dlZ6VmQtRndvSzgxRzJUcm9xN3ZqSmx6Z1YxeGtqNkRyUjIyMXVhbG1iUEFRYU80dGRHaGMzLVRXaFVuVDAyWGNoVURWamExMG9YMTZpeUtjZ2MwS1luT2RmbHZXdmE4WjhfcUdSNjZnVTg1NVBULVdVQ1dNdmwyX25BR01PS3NEcw?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2027-01-01T07:10:06Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:9aec35c79b": {
+        "id": "geo:conflict:9aec35c79b",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Resident investigated after eight killed in German building collapse",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "germany"
+        ],
+        "sources": [
+          "BBC World"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-30T19:41:31Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:missile_strike:08a019c1df": {
+        "id": "geo:missile_strike:08a019c1df",
+        "pillar": "geo",
+        "category": "missile_strike",
+        "category_th": "การโจมตีทางอากาศ/ขีปนาวุธ",
+        "category_en": "Air / missile strikes",
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "severity": 55.0,
+        "score": 55.0,
+        "countries": [
+          "cuba",
+          "north korea",
+          "united states"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "article_count": 4,
+        "links": [
+          "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+          "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World"
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "BBC World",
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2027-01-01T07:10:06Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:c4e7ac099d": {
+        "id": "geo:conflict:c4e7ac099d",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "cuba"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World"
+        ],
+        "article_count": 2,
+        "links": [
+          "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-29T07:20:28Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:afa09db868": {
+        "id": "geo:sanctions:afa09db868",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Trump announces 15 percent tariff on copper imports to US",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [
+          "united states"
+        ],
+        "sources": [
+          "Al Jazeera"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2027-01-01T07:10:06Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:077f7a1738": {
+        "id": "geo:conflict:077f7a1738",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+        "severity": 30.0,
+        "score": 24.0,
+        "countries": [
+          "iran",
+          "india"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "article_count": 3,
+        "links": [
+          "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNjkwVjR1WlJ1UHBoMVhwRldHbjRaY1hSbDNRMFZ3TlZUSk1xa29QVUd0ZUZ6UVhZNURsbFJIVmMzUDhCc2dxQlp2SnFyMFd1Tnh3VkYySWtRZjNSM2JaV3pabFRfSTVxTUR2bFR2US05WWZxcVVlektGcTJSdGFWLWhGYkRfdHA3SW1PSTQ3UFJZQVdCaVBzUG1TZ0gtWkZrN3czM0RFQlREUEVPMEZfUS1xWk84VlFOSEFQZDZnT3Vwdw?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+            "source": "Al Jazeera"
+          },
+          {
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNjkwVjR1WlJ1UHBoMVhwRldHbjRaY1hSbDNRMFZ3TlZUSk1xa29QVUd0ZUZ6UVhZNURsbFJIVmMzUDhCc2dxQlp2SnFyMFd1Tnh3VkYySWtRZjNSM2JaV3pabFRfSTVxTUR2bFR2US05WWZxcVVlektGcTJSdGFWLWhGYkRfdHA3SW1PSTQ3UFJZQVdCaVBzUG1TZ0gtWkZrN3czM0RFQlREUEVPMEZfUS1xWk84VlFOSEFQZDZnT3Vwdw?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera",
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2027-01-01T07:10:06Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:conflict:6179c355b9": {
+        "id": "geo:conflict:6179c355b9",
+        "pillar": "geo",
+        "category": "conflict",
+        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
+        "category_en": "Armed conflict",
+        "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+        "severity": 30.0,
+        "score": 18.0,
+        "countries": [
+          "dr congo"
+        ],
+        "sources": [
+          "Al Jazeera",
+          "BBC World",
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss"
+        ],
+        "refs": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+            "source": "Al Jazeera"
+          }
+        ],
+        "link_sources": [
+          "Al Jazeera"
+        ],
+        "first_seen": "2026-12-20T21:44:19Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:45e8122411": {
+        "id": "geo:sanctions:45e8122411",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-31T19:57:35Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:6c5208db46": {
+        "id": "geo:sanctions:6c5208db46",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2026-12-31T19:57:35Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:aca2de1512": {
+        "id": "geo:sanctions:aca2de1512",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "Trump hits refined copper imports with 15% tariff - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2027-01-01T07:10:06Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "geo:sanctions:f0f4405489": {
+        "id": "geo:sanctions:f0f4405489",
+        "pillar": "geo",
+        "category": "sanctions",
+        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
+        "category_en": "Sanctions / trade war",
+        "title": "What do Trump's new copper tariffs cover and who supplies the US? - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlhLQUVoWV9fa0RkREZMUjg4OXNVNnVUNjdVMWdfZzJtUVJJX2thRXJ2enZ1dGtUbmUwZEtfX1lNZXFjX0lVWlNNN0tBUDhNaEVQOG5Rd1c3b3EwSGNSUzF1LTViUjBZcWpvNngxekp1Tk1zcGdBREZiazhRZkdlaEM1NW9uWnBqY2psc0RTcDVNbTNhRVprQl96MlpudEZ6akE?oc=5"
+        ],
+        "refs": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlhLQUVoWV9fa0RkREZMUjg4OXNVNnVUNjdVMWdfZzJtUVJJX2thRXJ2enZ1dGtUbmUwZEtfX1lNZXFjX0lVWlNNN0tBUDhNaEVQOG5Rd1c3b3EwSGNSUzF1LTViUjBZcWpvNngxekp1Tk1zcGdBREZiazhRZkdlaEM1NW9uWnBqY2psc0RTcDVNbTNhRVprQl96MlpudEZ6akE?oc=5",
+            "source": "Reuters (Google News)"
+          }
+        ],
+        "link_sources": [
+          "Reuters (Google News)"
+        ],
+        "first_seen": "2027-01-01T07:10:06Z",
+        "last_seen": "2027-01-01T07:10:06Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -129,41 +592,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-31T06:43:36Z",
-        "last_seen": "2026-12-31T19:57:35Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:9aec35c79b": {
-        "id": "geo:conflict:9aec35c79b",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Resident investigated after eight killed in German building collapse",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "germany"
-        ],
-        "sources": [
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-30T19:41:31Z",
         "last_seen": "2026-12-31T19:57:35Z",
         "is_local": false,
         "location": null,
@@ -274,108 +702,6 @@
         ],
         "link_sources": [
           "Al Jazeera"
-        ],
-        "first_seen": "2026-12-31T19:57:35Z",
-        "last_seen": "2026-12-31T19:57:35Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:45e8122411": {
-        "id": "geo:sanctions:45e8122411",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-31T19:57:35Z",
-        "last_seen": "2026-12-31T19:57:35Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:6c5208db46": {
-        "id": "geo:sanctions:6c5208db46",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-31T19:57:35Z",
-        "last_seen": "2026-12-31T19:57:35Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:sanctions:a65295dd0b": {
-        "id": "geo:sanctions:a65295dd0b",
-        "pillar": "geo",
-        "category": "sanctions",
-        "category_th": "มาตรการคว่ำบาตร/สงครามการค้า",
-        "category_en": "Sanctions / trade war",
-        "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028 - Reuters",
-        "severity": 40.0,
-        "score": 24.0,
-        "countries": [
-          "china",
-          "canada"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1kxZEU2Y3dhRHB0N0pvOUhITno0dE5ESzBjSHVib1AxRE1tc2NRaWZaUW15c09OLXdJX1RaOXNVUV9DS1hZZkJaQ09LdjdFRHVDaTEzV1ZuSzVVNmZBVU5QcFdKd0RkbHJfYkVHMEs0ZVBqWjdtdGl2R04wTlBReWZ3X2wtMEN3eWl4M1ZFa0tDS0R4akd1WldwVTlHR1ZDbFotcFcySmpXUHFhTU9zd2poZllTZw?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1kxZEU2Y3dhRHB0N0pvOUhITno0dE5ESzBjSHVib1AxRE1tc2NRaWZaUW15c09OLXdJX1RaOXNVUV9DS1hZZkJaQ09LdjdFRHVDaTEzV1ZuSzVVNmZBVU5QcFdKd0RkbHJfYkVHMEs0ZVBqWjdtdGl2R04wTlBReWZ3X2wtMEN3eWl4M1ZFa0tDS0R4akd1WldwVTlHR1ZDbFotcFcySmpXUHFhTU9zd2poZllTZw?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
         ],
         "first_seen": "2026-12-31T19:57:35Z",
         "last_seen": "2026-12-31T19:57:35Z",
@@ -752,48 +1078,6 @@
         ],
         "first_seen": "2026-12-29T07:20:28Z",
         "last_seen": "2026-12-30T19:41:31Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:c4e7ac099d": {
-        "id": "geo:conflict:c4e7ac099d",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-        "severity": 30.0,
-        "score": 24.0,
-        "countries": [
-          "cuba"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World"
-        ],
-        "article_count": 3,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          },
-          {
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "BBC World",
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-29T07:20:28Z",
-        "last_seen": "2026-12-30T06:45:24Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -2040,43 +2324,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:6179c355b9": {
-        "id": "geo:conflict:6179c355b9",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Ebola death toll surpasses 7,000 in DR Congo",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "dr congo"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-20T21:44:19Z",
-        "last_seen": "2026-12-26T13:23:25Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:mobilization:c4e7ac099d": {
         "id": "geo:mobilization:c4e7ac099d",
         "pillar": "geo",
@@ -2822,44 +3069,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:3ab9380fa2": {
-        "id": "geo:conflict:3ab9380fa2",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "China reportedly weighs rare earth ban, raising the risk of a chip-war boomerang - Digg",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "china"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "BBC World",
-          "Reuters (Google News)",
-          "thenews.com.pk"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FR0Q5bmxITENBNWc0U0lONk13YWxHdUhmWXltWDFld3lNVTBBelBlRlQyY2RFQldXYjNqdzZUTC1JaFdkcHdmLVVCUHU4VE9KOHc?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FR0Q5bmxITENBNWc0U0lONk13YWxHdUhmWXltWDFld3lNVTBBelBlRlQyY2RFQldXYjNqdzZUTC1JaFdkcHdmLVVCUHU4VE9KOHc?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-06T07:45:50Z",
-        "last_seen": "2026-12-24T06:19:51Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:missile_strike:3662c2795f": {
         "id": "geo:missile_strike:3662c2795f",
         "pillar": "geo",
@@ -2934,77 +3143,6 @@
         "location_en": null,
         "raw_score": null
       },
-      "geo:conflict:b6a18e0a51": {
-        "id": "geo:conflict:b6a18e0a51",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Nepal bids tearful farewell to four peacekeepers killed in Israeli strike in Syria",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "israel",
-          "syria"
-        ],
-        "sources": [
-          "Al Jazeera",
-          "kenya-today.com",
-          "southeastasiapost.com"
-        ],
-        "article_count": 1,
-        "links": [
-          "http://www.southeastasiapost.com/news/279521146/nepal-bids-tearful-farewell-to-four-peacekeepers-killed-in-israeli-strike-in-syria"
-        ],
-        "refs": [
-          {
-            "url": "http://www.southeastasiapost.com/news/279521146/nepal-bids-tearful-farewell-to-four-peacekeepers-killed-in-israeli-strike-in-syria",
-            "source": "southeastasiapost.com"
-          }
-        ],
-        "link_sources": [
-          "southeastasiapost.com"
-        ],
-        "first_seen": "2026-12-17T06:03:36Z",
-        "last_seen": "2026-12-23T23:11:34Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:d941bf48c2": {
-        "id": "geo:conflict:d941bf48c2",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Dozens killed in second deadly mudslide in Peru in a week",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [],
-        "sources": [
-          "BBC World"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World"
-          }
-        ],
-        "link_sources": [
-          "BBC World"
-        ],
-        "first_seen": "2026-12-23T13:59:46Z",
-        "last_seen": "2026-12-23T23:11:34Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
       "geo:missile_strike:2ccc9c3da2": {
         "id": "geo:missile_strike:2ccc9c3da2",
         "pillar": "geo",
@@ -3071,41 +3209,6 @@
           "Al Jazeera"
         ],
         "first_seen": "2026-12-20T21:44:19Z",
-        "last_seen": "2026-12-23T23:11:34Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
-      },
-      "geo:conflict:1da6317f78": {
-        "id": "geo:conflict:1da6317f78",
-        "pillar": "geo",
-        "category": "conflict",
-        "category_th": "การสู้รบ/ความขัดแย้งด้วยอาวุธ",
-        "category_en": "Armed conflict",
-        "title": "Six killed in South Africa by lightning strike during football match",
-        "severity": 30.0,
-        "score": 18.0,
-        "countries": [
-          "south africa"
-        ],
-        "sources": [
-          "Al Jazeera"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss"
-        ],
-        "refs": [
-          {
-            "url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
-            "source": "Al Jazeera"
-          }
-        ],
-        "link_sources": [
-          "Al Jazeera"
-        ],
-        "first_seen": "2026-12-23T23:11:34Z",
         "last_seen": "2026-12-23T23:11:34Z",
         "is_local": false,
         "location": null,
@@ -3534,41 +3637,6 @@
         "location": null,
         "location_en": null,
         "raw_score": null
-      },
-      "geo:chokepoint:7a3d474ec2": {
-        "id": "geo:chokepoint:7a3d474ec2",
-        "pillar": "geo",
-        "category": "chokepoint",
-        "category_th": "การปิด/คุกคามช่องแคบเดินเรือ",
-        "category_en": "Shipping chokepoint threat",
-        "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
-        "severity": 85.0,
-        "score": 51.0,
-        "countries": [
-          "iraq"
-        ],
-        "sources": [
-          "Reuters (Google News)"
-        ],
-        "article_count": 1,
-        "links": [
-          "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5"
-        ],
-        "refs": [
-          {
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
-            "source": "Reuters (Google News)"
-          }
-        ],
-        "link_sources": [
-          "Reuters (Google News)"
-        ],
-        "first_seen": "2026-12-16T21:11:59Z",
-        "last_seen": "2026-12-17T22:13:28Z",
-        "is_local": false,
-        "location": null,
-        "location_en": null,
-        "raw_score": null
       }
     },
     "bio_infra": {
@@ -3601,7 +3669,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-20T21:44:19Z",
-        "last_seen": "2026-12-31T19:57:35Z",
+        "last_seen": "2027-01-01T07:10:06Z",
         "is_local": true,
         "location": "จีน",
         "location_en": "China",
@@ -3638,7 +3706,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-07T08:29:36Z",
-        "last_seen": "2026-12-31T19:57:35Z",
+        "last_seen": "2027-01-01T07:10:06Z",
         "is_local": true,
         "location": "อินเดีย",
         "location_en": "India",
@@ -3673,7 +3741,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-31T19:57:35Z",
+        "last_seen": "2027-01-01T07:10:06Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3710,7 +3778,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-12-19T05:25:04Z",
-        "last_seen": "2026-12-31T19:57:35Z",
+        "last_seen": "2027-01-01T07:10:06Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3747,7 +3815,7 @@
           "WHO DON"
         ],
         "first_seen": "2026-11-02T06:11:14Z",
-        "last_seen": "2026-12-31T19:57:35Z",
+        "last_seen": "2027-01-01T07:10:06Z",
         "is_local": true,
         "location": "คองโก",
         "location_en": "DR Congo",
@@ -3780,7 +3848,7 @@
           "CISA"
         ],
         "first_seen": "2026-12-31T19:57:35Z",
-        "last_seen": "2026-12-31T19:57:35Z",
+        "last_seen": "2027-01-01T07:10:06Z",
         "is_local": false,
         "location": null,
         "location_en": null,
@@ -3794,7 +3862,7 @@
         "category_en": "Actual cyber incident",
         "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
         "severity": 40.0,
-        "score": 25.0,
+        "score": 24.0,
         "countries": [
           "australia"
         ],
@@ -3803,31 +3871,58 @@
           "BBC World",
           "Reuters (Google News)"
         ],
-        "article_count": 2,
+        "article_count": 1,
         "links": [
-          "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-          "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmh0RTVPN2N6VF95Rm55SlJkX09fd2dDZllrV3RUZlVheDJQSVB5QlZHMzkteFBrNkxBd21jX0M3RXZzNlBJT0tNV2lwTEFJQ0pNRGtqZWZHMEtHSUlTdVl1UXFkVDRrUGFSUjB2a0YwVGhJcHFxT0F6WDNYRzBibndkRWlLa0tJRWJGZmMwRlIxOXRmUmhKaHpGZmJZM2MxRVlTRFV6VWVsd25IYzI4NmRVbi0wM3FMb3FDMnU4NzBjeG5u?oc=5"
+          "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
         ],
         "refs": [
           {
             "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
             "source": "BBC World"
-          },
+          }
+        ],
+        "link_sources": [
+          "BBC World"
+        ],
+        "first_seen": "2026-12-09T11:38:48Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
+      },
+      "bio_infra:cyber_incident:dfbcbc4b41": {
+        "id": "bio_infra:cyber_incident:dfbcbc4b41",
+        "pillar": "bio_infra",
+        "category": "cyber_incident",
+        "category_th": "การโจมตีไซเบอร์ที่เกิดขึ้นจริง",
+        "category_en": "Actual cyber incident",
+        "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say - Reuters",
+        "severity": 40.0,
+        "score": 24.0,
+        "countries": [],
+        "sources": [
+          "Reuters (Google News)"
+        ],
+        "article_count": 1,
+        "links": [
+          "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5"
+        ],
+        "refs": [
           {
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmh0RTVPN2N6VF95Rm55SlJkX09fd2dDZllrV3RUZlVheDJQSVB5QlZHMzkteFBrNkxBd21jX0M3RXZzNlBJT0tNV2lwTEFJQ0pNRGtqZWZHMEtHSUlTdVl1UXFkVDRrUGFSUjB2a0YwVGhJcHFxT0F6WDNYRzBibndkRWlLa0tJRWJGZmMwRlIxOXRmUmhKaHpGZmJZM2MxRVlTRFV6VWVsd25IYzI4NmRVbi0wM3FMb3FDMnU4NzBjeG5u?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5",
             "source": "Reuters (Google News)"
           }
         ],
         "link_sources": [
-          "BBC World",
           "Reuters (Google News)"
         ],
-        "first_seen": "2026-12-09T11:38:48Z",
-        "last_seen": "2026-12-31T19:57:35Z",
-        "is_local": true,
-        "location": "ออสเตรเลีย",
-        "location_en": "Australia",
-        "raw_score": 32.0
+        "first_seen": "2027-01-01T07:10:06Z",
+        "last_seen": "2027-01-01T07:10:06Z",
+        "is_local": false,
+        "location": null,
+        "location_en": null,
+        "raw_score": null
       },
       "bio_infra:cyber_incident:20568bb402": {
         "id": "bio_infra:cyber_incident:20568bb402",
@@ -4445,61 +4540,61 @@
   },
   "last_valid": {
     "econ": {
-      "score": 32.5,
-      "as_of": "2026-12-31T19:57:35Z"
+      "score": 31.3,
+      "as_of": "2027-01-01T07:10:06Z"
     },
     "geo": {
-      "score": 77.2,
-      "as_of": "2026-12-31T19:57:35Z"
+      "score": 75.9,
+      "as_of": "2027-01-01T07:10:06Z"
     },
     "nat": {
-      "score": 7.7,
-      "as_of": "2026-12-31T19:57:35Z"
+      "score": 7.3,
+      "as_of": "2027-01-01T07:10:06Z"
     },
     "bio_infra": {
-      "score": 46.0,
-      "as_of": "2026-12-31T19:57:35Z"
+      "score": 44.3,
+      "as_of": "2027-01-01T07:10:06Z"
     }
   },
   "econ_indicators": {
     "vix": {
-      "last": 18.459999084472656,
-      "change_pct": 17.73,
-      "drawdown_pct": -48.57,
+      "last": 17.690000534057617,
+      "change_pct": 12.82,
+      "drawdown_pct": -50.71,
       "last_date": "2026-12-31",
-      "as_of": "2026-12-31T19:57:35Z",
+      "as_of": "2027-01-01T07:10:06Z",
       "provider": "yfinance"
     },
     "brent": {
-      "last": 90.25,
-      "change_pct": -0.44,
-      "drawdown_pct": -23.74,
+      "last": 90.33000183105469,
+      "change_pct": -0.35,
+      "drawdown_pct": -23.68,
       "last_date": "2026-12-31",
-      "as_of": "2026-12-31T19:57:35Z",
+      "as_of": "2027-01-01T07:10:06Z",
       "provider": "yfinance"
     },
     "gold": {
-      "last": 3590.300048828125,
-      "change_pct": -0.78,
-      "drawdown_pct": -32.49,
+      "last": 3596.699951171875,
+      "change_pct": -0.61,
+      "drawdown_pct": -32.37,
       "last_date": "2026-12-31",
-      "as_of": "2026-12-31T19:57:35Z",
+      "as_of": "2027-01-01T07:10:06Z",
       "provider": "yfinance"
     },
     "spx": {
-      "last": 7249.77978515625,
-      "change_pct": -1.74,
-      "drawdown_pct": -7.28,
+      "last": 7265.60986328125,
+      "change_pct": -1.53,
+      "drawdown_pct": -7.08,
       "last_date": "2026-12-31",
-      "as_of": "2026-12-31T19:57:35Z",
+      "as_of": "2027-01-01T07:10:06Z",
       "provider": "yfinance"
     },
     "soxx": {
-      "last": 134.94369506835938,
-      "change_pct": -5.72,
-      "drawdown_pct": -38.19,
+      "last": 135.6699981689453,
+      "change_pct": -5.21,
+      "drawdown_pct": -37.86,
       "last_date": "2026-12-31",
-      "as_of": "2026-12-31T19:57:35Z",
+      "as_of": "2027-01-01T07:10:06Z",
       "provider": "yfinance"
     }
   },
@@ -4507,29 +4602,30 @@
     "source": "gemini",
     "model": "gemini-2.5-flash",
     "prompt_version": 4,
-    "events_hash": "d73760172212b5d6",
+    "events_hash": "27be218a5fa25721",
     "event_ids": [
       "geo:chokepoint:73ae71ea05",
       "geo:chokepoint:e074138d45",
       "geo:energy_infra:8dfd5ff85f",
       "geo:great_power:5eac72d88e",
+      "geo:missile_strike:08a019c1df",
       "geo:missile_strike:38384a8522",
       "geo:missile_strike:51b7069180",
+      "geo:missile_strike:715ad508ce",
       "geo:missile_strike:a59ee23b9a",
       "geo:missile_strike:aa3802e483",
-      "geo:missile_strike:b6a18e0a51",
       "geo:missile_strike:c4e7ac099d",
-      "geo:missile_strike:d48f9ad5c9"
+      "geo:sanctions:a65295dd0b"
     ],
-    "econ_score": 32.5,
+    "econ_score": 31.3,
     "summary": {
-      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความตึงเครียดทางภูมิรัฐศาสตร์และการโจมตีโครงสร้างพื้นฐานด้านพลังงาน โดยเฉพาะการโจมตีเรือและสถานที่น้ำมันในตะวันออกกลาง รวมถึงการโจมตีด้วยขีปนาวุธในยูเครน ซึ่งส่งผลให้ตลาดหุ้นสหรัฐฯ ปรับตัวลดลงและดัชนีความผันผวน VIX พุ่งสูงขึ้น",
+      "executive_summary_th": "ความเสี่ยงระดับโลกในขณะนี้ขับเคลื่อนโดยความขัดแย้งทางภูมิรัฐศาสตร์ โดยเฉพาะการโจมตีทางอากาศและภัยคุกคามต่อจุดยุทธศาสตร์การเดินเรือในตะวันออกกลาง รวมถึงมาตรการภาษีการค้าของสหรัฐฯ ขณะที่ตลาดการเงินสะท้อนความผันผวนจากสถานการณ์ดังกล่าว",
       "early_warnings_th": [
         {
-          "title": "ภัยคุกคามต่อจุดคอขวดการเดินเรือและพลังงานในตะวันออกกลาง",
-          "signal_strength": "สูง",
+          "title": "ความเสี่ยงต่อการขนส่งทางเรือและพลังงานในตะวันออกกลาง",
+          "signal_strength": "ปานกลาง",
           "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "กลุ่มฮูทิอ้างว่าได้โจมตีสถานที่ของซาอุดีอาระเบียสี่แห่ง หลังจากมีเรือบรรทุกน้ำมันถูกโจมตีที่โรงกลั่นอ Aramco และเหตุการณ์โดรนโจมตีทำให้ลูกเรือชาวอินเดียเสียชีวิตในช่องแคบฮอร์มุซ",
+          "evidence_summary": "เรือบรรทุกน้ำมันในช่องแคบฮอร์มุซเกิดเพลิงไหม้ และกลุ่มฮูตีอ้างว่ามีการโจมตีสถานที่ด้านพลังงานของซาอุดีอาระเบีย",
           "refs": [
             {
               "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
@@ -4546,55 +4642,38 @@
           ]
         },
         {
-          "title": "ความขัดแย้งและการโจมตีทางอากาศในยุโรปตะวันออกและคิวบา",
-          "signal_strength": "ปานกลาง",
-          "timeframe": "1-4 สัปดาห์",
-          "evidence_summary": "รัสเซียได้ยิงขีปนาวุธประมาณ 55 ลูกและโดรน 350 ลำโจมตียูเครน ขณะที่สหรัฐฯ ดำเนินการโจมตีคิวบาซึ่งสร้างความกังวลในพื้นที่",
+          "title": "การยกระดับมาตรการภาษีและการค้าของสหรัฐฯ",
+          "signal_strength": "เฝ้าระวัง",
+          "timeframe": "1-3 เดือน",
+          "evidence_summary": "ทรัมป์ขึ้นภาษีรถยนต์สหรัฐฯ กับแคนาดาและประกาศภาษีนำเข้าทองแดงร้อยละ 15",
           "refs": [
             {
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
-              "source": "Reuters (Google News)"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ]
-        },
-        {
-          "title": "มาตรการคว่ำบาตรและสงครามการค้าส่งผลต่อตลาดสินค้าโภคภัณฑ์",
-          "signal_strength": "เฝ้าระวัง",
-          "timeframe": "1-3 เดือน",
-          "evidence_summary": "ทรัมป์ประกาศใช้ภาษีนำเข้าทองแดงบริสุทธิ์ ส่งผลให้ราคาน้ำมันและทองแดงปรับตัวสูงขึ้นในขณะที่หุ้นสหรัฐฯ ปรับตัวลดลง",
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
-              "source": "Reuters (Google News)"
+              "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+              "source": "Al Jazeera"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-              "source": "Reuters (Google News)"
+              "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+              "source": "Al Jazeera"
             }
           ]
         }
       ],
       "local_notes_th": [
-        "รายงานการระบาดของโรคความเสี่ยงสูง ได้แก่ โรคทางเดินหายใจตะวันออกกลาง (MERS) ในประเทศจีน",
-        "การตรวจพบการติดเชื้อไวรัสนิปาห์ (Nipah virus) ในประเทศอินเดีย",
-        "รายงานการระบาดของโรคไข้เหลืองและโรคอีโบลาที่เกิดจากไวรัสบันดิบุกโย (Bundibugyo virus) ในสาธารณรัฐประชาธิปไตยคองโก",
-        "เหตุการณ์ทางไซเบอร์ที่ส่งผลกระทบต่อซูเปอร์มาร์เก็ตยักษ์ใหญ่ Woolworths ในประเทศออสเตรเลีย ด้วยมูลค่าความเสียหาย 647 ล้านดอลลาร์"
+        "การเฝ้าระวังโรคติดต่ออันตรายรวมถึงโรคทางเดินหายใจตะวันออกกลาง (MERS) ในประเทศจีน",
+        "การติดตามการแพร่ระบาดของเชื้อไวรัสนิปาห์ในประเทศอินเดีย",
+        "รายงานการแพร่ระบาดของโรคติดเชื้อไวรัสอีโบลาสายพันธุ์ Bundibugyo ในสาธารณรัฐประชาธิปไตยคองโก"
       ],
-      "executive_summary_en": "Global risk is currently driven by geopolitical tensions and attacks on energy infrastructure, specifically tanker and oil site strikes in the Middle East alongside missile strikes in Ukraine, which have resulted in a pullback in US stocks and a surge in the VIX volatility index.",
+      "executive_summary_en": "Global risk is currently driven by geopolitical conflicts, notably air strikes and shipping chokepoint threats in the Middle East, alongside US trade tariff escalations, while financial markets reflect volatility from these developments.",
       "early_warnings_en": [
         {
-          "title": "Threats to Maritime Chokepoints and Energy Infrastructure in the Middle East",
-          "signal_strength": "สูง",
+          "title": "Middle East Shipping and Energy Infrastructure Risks",
+          "signal_strength": "ปานกลาง",
           "timeframe": "1-4 weeks",
-          "evidence_summary": "Houthis claimed they attacked four Saudi sites after a tanker was struck at the Aramco refinery, and a drone attack killed an Indian seafarer in the Strait of Hormuz.",
+          "evidence_summary": "Tankers in the Strait of Hormuz are ablaze and the Houthis claimed attacks on Saudi energy sites.",
           "refs": [
             {
               "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
@@ -4611,51 +4690,34 @@
           ]
         },
         {
-          "title": "Conflicts and Airstrikes in Eastern Europe and Cuba",
-          "signal_strength": "ปานกลาง",
-          "timeframe": "1-4 weeks",
-          "evidence_summary": "Russia launched around 55 missiles and 350 drones at Ukraine, while the US conducted strikes on Cuba that raised local concerns.",
+          "title": "Escalation of US Trade Tariffs",
+          "signal_strength": "เฝ้าระวัง",
+          "timeframe": "1-3 months",
+          "evidence_summary": "Trump raises US auto tariffs on Canada and announces a 15 percent tariff on copper imports.",
           "refs": [
             {
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
-              "source": "Reuters (Google News)"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
               "source": "BBC World"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-              "source": "Reuters (Google News)"
-            }
-          ]
-        },
-        {
-          "title": "Sanctions and Trade Wars Impacting Commodity Markets",
-          "signal_strength": "เฝ้าระวัง",
-          "timeframe": "1-3 months",
-          "evidence_summary": "Trump announced tariffs on refined copper imports, causing oil and copper to jump while US stocks pulled back.",
-          "refs": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
-              "source": "Reuters (Google News)"
+              "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+              "source": "Al Jazeera"
             },
             {
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-              "source": "Reuters (Google News)"
+              "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+              "source": "Al Jazeera"
             }
           ]
         }
       ],
       "local_notes_en": [
-        "High-consequence disease outbreak reported regarding Middle East respiratory syndrome (MERS) in China.",
-        "Detection of Nipah virus infection in India.",
-        "Disease outbreak reports of Yellow fever and Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo.",
-        "An actual cyber incident reported that cost the Australian supermarket giant Woolworths $647m."
+        "Surveillance of high-consequence diseases including Middle East respiratory syndrome (MERS) in China.",
+        "Monitoring of Nipah virus infection outbreaks in India.",
+        "Reports of Ebola disease caused by Bundibugyo virus in the Democratic Republic of the Congo."
       ]
     },
-    "generated_at": "2026-12-31T19:57:35Z"
+    "generated_at": "2027-01-01T07:10:06Z"
   },
-  "updated_at": "2026-12-31T19:57:35Z",
+  "updated_at": "2027-01-01T07:10:06Z",
   "version": 1
 }
